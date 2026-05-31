@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #080b14;
+  --surface: #0a0e1a;
+  --card: #0f1628;
+  --elevated: #131b2e;
+  --border: rgba(255, 255, 255, 0.07);
+  --accent-blue: #4f8ef7;
+  --accent-purple: #7c6af5;
+  --accent-green: #10d9a0;
+  --accent-red: #ff4d6a;
+  --text-primary: #f0f4ff;
+  --text-secondary: #8899bb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 2px;
+}
+
+/* Focus ring */
+*:focus-visible {
+  outline: 2px solid var(--accent-blue);
+  outline-offset: 2px;
+}

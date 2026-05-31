@@ -1,0 +1,440 @@
+{
+  "en": {
+    "types": [
+      {
+        "type": "morning",
+        "desc": "You wake up early and feel most active in the morning."
+      },
+      {
+        "type": "evening",
+        "desc": "You stay up late and feel most active in the evening."
+      },
+      {
+        "type": "intermediate",
+        "desc": "You have no strong preference, adapting to different schedules."
+      }
+    ],
+    "questions": [
+      {
+        "no": 1,
+        "type": "time",
+        "desc": "What time do you naturally wake up on workdays (without an alarm)?"
+      },
+      {
+        "no": 2,
+        "type": "time",
+        "desc": "What time do you naturally wake up on free days?"
+      },
+      {
+        "no": 3,
+        "type": "time",
+        "desc": "What time do you usually go to bed on workdays?"
+      },
+      {
+        "no": 4,
+        "type": "time",
+        "desc": "What time do you usually go to bed on free days?"
+      },
+      {
+        "no": 5,
+        "type": "likert",
+        "desc": "How alert do you feel in the first hour after waking up?",
+        "options": ["Very sleepy", "Sleepy", "Neutral", "Alert", "Very alert"]
+      },
+      {
+        "no": 6,
+        "type": "likert",
+        "desc": "How much energy do you have in the afternoon (1-3 PM)?",
+        "options": ["Very low", "Low", "Neutral", "High", "Very high"]
+      },
+      {
+        "no": 7,
+        "type": "likert",
+        "desc": "How much energy do you have in the evening (6-9 PM)?",
+        "options": ["Very low", "Low", "Neutral", "High", "Very high"]
+      },
+      {
+        "no": 8,
+        "type": "likert",
+        "desc": "How easy is it for you to wake up early in the morning?",
+        "options": [
+          "Very difficult",
+          "Difficult",
+          "Neutral",
+          "Easy",
+          "Very easy"
+        ]
+      },
+      {
+        "no": 9,
+        "type": "likert",
+        "desc": "How easy is it for you to stay awake late at night?",
+        "options": [
+          "Very difficult",
+          "Difficult",
+          "Neutral",
+          "Easy",
+          "Very easy"
+        ]
+      },
+      {
+        "no": 10,
+        "type": "time",
+        "desc": "If you could choose, what time would you prefer to start your daily work/study?"
+      },
+      {
+        "no": 11,
+        "type": "time",
+        "desc": "If you could choose, what time would you prefer to end your daily work/study?"
+      },
+      {
+        "no": 12,
+        "type": "likert",
+        "desc": "How often do you feel tired after lunch?",
+        "options": ["Never", "Rarely", "Sometimes", "Often", "Always"]
+      },
+      {
+        "no": 13,
+        "type": "likert",
+        "desc": "Do you feel more productive in the morning or evening?",
+        "options": ["Morning", "Evening", "Both", "Neither"]
+      },
+      {
+        "no": 14,
+        "type": "likert",
+        "desc": "Do you experience difficulty sleeping at night?",
+        "options": ["Never", "Rarely", "Sometimes", "Often", "Always"]
+      },
+      {
+        "no": 15,
+        "type": "likert",
+        "desc": "Do you feel an energy crash in the early evening (5-7 PM)?",
+        "options": ["Never", "Rarely", "Sometimes", "Often", "Always"]
+      },
+      {
+        "no": 16,
+        "type": "likert",
+        "desc": "Do you need an alarm to wake up on workdays?",
+        "options": ["Never", "Rarely", "Sometimes", "Often", "Always"]
+      },
+      {
+        "no": 17,
+        "type": "likert",
+        "desc": "Do you need an alarm to wake up on free days?",
+        "options": ["Never", "Rarely", "Sometimes", "Often", "Always"]
+      },
+      {
+        "no": 18,
+        "type": "likert",
+        "desc": "Do you feel  weak or unsteady when waking up?",
+        "options": ["Never", "Rarely", "Sometimes", "Often", "Always"]
+      },
+      {
+        "no": 19,
+        "type": "likert",
+        "desc": "Would you describe yourself as a 'night owl' or 'morning lark'?",
+        "options": ["Morning lark", "Night owl", "Neither"]
+      },
+      {
+        "no": 20,
+        "type": "likert",
+        "desc": "When do you feel your best during the day?",
+        "options": [
+          "Early morning",
+          "Late morning",
+          "Afternoon",
+          "Evening",
+          "Late night"
+        ]
+      }
+    ]
+  },
+  "ko": {
+    "types": [
+      {
+        "type": "morning",
+        "desc": "당신은 아침 일찍 일어나며 아침에 가장 활기차다고 느낍니다."
+      },
+      {
+        "type": "evening",
+        "desc": "당신은 늦게까지 깨어 있으며 저녁에 가장 활기차다고 느낍니다."
+      },
+      {
+        "type": "intermediate",
+        "desc": "당신은 특정 시간대에 대한 강한 선호 없이 다양한 일정에 적응할 수 있습니다."
+      }
+    ],
+    "questions": [
+      {
+        "no": 1,
+        "type": "time",
+        "desc": "알람 없이 자연스럽게 일어나는 출근일/평일 시간은 언제인가요?"
+      },
+      {
+        "no": 2,
+        "type": "time",
+        "desc": "알람 없이 자연스럽게 일어나는 자유로운 날(휴일) 시간은 언제인가요?"
+      },
+      {
+        "no": 3,
+        "type": "time",
+        "desc": "평일에 보통 몇 시에 잠자리에 드나요?"
+      },
+      {
+        "no": 4,
+        "type": "time",
+        "desc": "자유로운 날(휴일)에 보통 몇 시에 잠자리에 드나요?"
+      },
+      {
+        "no": 5,
+        "type": "likert",
+        "desc": "일어난 후 첫 한 시간 동안 얼마나 개운한가요?",
+        "options": ["매우 졸림", "졸림", "보통", "개운함", "매우 개운함"]
+      },
+      {
+        "no": 6,
+        "type": "likert",
+        "desc": "오후 (1~3시) 동안 에너지가 얼마나 높나요?",
+        "options": ["매우 낮음", "낮음", "보통", "높음", "매우 높음"]
+      },
+      {
+        "no": 7,
+        "type": "likert",
+        "desc": "저녁 (6~9시) 동안 에너지가 얼마나 높나요?",
+        "options": ["매우 낮음", "낮음", "보통", "높음", "매우 높음"]
+      },
+      {
+        "no": 8,
+        "type": "likert",
+        "desc": "아침 일찍 일어나는 것이 얼마나 쉬운가요?",
+        "options": ["매우 어렵다", "어렵다", "보통", "쉽다", "매우 쉽다"]
+      },
+      {
+        "no": 9,
+        "type": "likert",
+        "desc": "밤 늦게까지 깨어 있는 것이 얼마나 쉬운가요?",
+        "options": ["매우 어렵다", "어렵다", "보통", "쉽다", "매우 쉽다"]
+      },
+      {
+        "no": 10,
+        "type": "time",
+        "desc": "선택할 수 있다면, 하루 일/공부를 몇 시에 시작하고 싶나요?"
+      },
+      {
+        "no": 11,
+        "type": "time",
+        "desc": "선택할 수 있다면, 하루 일/공부를 몇 시에 마치고 싶나요?"
+      },
+      {
+        "no": 12,
+        "type": "likert",
+        "desc": "점심을 먹고 난 후 피곤함을 얼마나 자주 느끼나요?",
+        "options": ["전혀 없음", "거의 없음", "가끔", "자주", "항상"]
+      },
+      {
+        "no": 13,
+        "type": "likert",
+        "desc": "아침과 저녁 중 언제 더 생산적이라고 느끼나요?",
+        "options": ["아침", "저녁", "둘 다", "둘 다 아님"]
+      },
+      {
+        "no": 14,
+        "type": "likert",
+        "desc": "밤에 잠드는 데 어려움을 겪나요?",
+        "options": ["전혀 없음", "거의 없음", "가끔", "자주", "항상"]
+      },
+      {
+        "no": 15,
+        "type": "likert",
+        "desc": "이른 저녁 (5~7시)에 에너지가 급격히 떨어지는 느낌이 있나요?",
+        "options": ["전혀 없음", "거의 없음", "가끔", "자주", "항상"]
+      },
+      {
+        "no": 16,
+        "type": "likert",
+        "desc": "출근일/평일에 알람 없이 일어날 수 있나요?",
+        "options": ["전혀 없음", "거의 없음", "가끔", "자주", "항상"]
+      },
+      {
+        "no": 17,
+        "type": "likert",
+        "desc": "자유로운 날(휴일)에 알람 없이 일어날 수 있나요?",
+        "options": ["전혀 없음", "거의 없음", "가끔", "자주", "항상"]
+      },
+      {
+        "no": 18,
+        "type": "likert",
+        "desc": "아침에 일어났을 때 몸이 약하거나 휘청거리는 느낌이 드나요?",
+        "options": ["전혀 없음", "거의 없음", "가끔", "자주", "항상"]
+      },
+      {
+        "no": 19,
+        "type": "likert",
+        "desc": "자신을 '올빼미형'인가요, '아침형 인간'인가요?",
+        "options": ["아침형 인간", "올빼미형", "둘 다 아님"]
+      },
+      {
+        "no": 20,
+        "type": "likert",
+        "desc": "하루 중 언제 가장 기분이 좋은가요?",
+        "options": ["이른 아침", "늦은 아침", "오후", "저녁", "밤늦게"]
+      }
+    ]
+  },
+  "ru": {
+    "types": [
+      {
+        "type": "morning",
+        "desc": "Вы просыпаетесь рано и наиболее активны утром."
+      },
+      {
+        "type": "evening",
+        "desc": "Вы ложитесь спать поздно и наиболее активны вечером."
+      },
+      {
+        "type": "intermediate",
+        "desc": "У вас нет ярко выраженных предпочтений, вы адаптируетесь к разным режимам."
+      }
+    ],
+    "questions": [
+      {
+        "no": 1,
+        "type": "time",
+        "desc": "Во сколько вы просыпаетесь в рабочие дни без будильника?"
+      },
+      {
+        "no": 2,
+        "type": "time",
+        "desc": "Во сколько вы просыпаетесь в выходные дни?"
+      },
+      {
+        "no": 3,
+        "type": "time",
+        "desc": "Во сколько вы обычно ложитесь спать в рабочие дни?"
+      },
+      {
+        "no": 4,
+        "type": "time",
+        "desc": "Во сколько вы обычно ложитесь спать в выходные дни?"
+      },
+      {
+        "no": 5,
+        "type": "likert",
+        "desc": "Насколько бодро вы чувствуете себя в первый час после пробуждения?",
+        "options": [
+          "Очень сонный",
+          "Сонный",
+          "Нейтрально",
+          "Бодрый",
+          "Очень бодрый"
+        ]
+      },
+      {
+        "no": 6,
+        "type": "likert",
+        "desc": "Сколько у вас энергии днем (13:00-15:00)?",
+        "options": ["Очень мало", "Мало", "Нейтрально", "Много", "Очень много"]
+      },
+      {
+        "no": 7,
+        "type": "likert",
+        "desc": "Сколько у вас энергии вечером (18:00-21:00)?",
+        "options": ["Очень мало", "Мало", "Нейтрально", "Много", "Очень много"]
+      },
+      {
+        "no": 8,
+        "type": "likert",
+        "desc": "Насколько легко вам вставать рано утром?",
+        "options": [
+          "Очень трудно",
+          "Трудно",
+          "Нейтрально",
+          "Легко",
+          "Очень легко"
+        ]
+      },
+      {
+        "no": 9,
+        "type": "likert",
+        "desc": "Насколько легко вам бодрствовать поздно ночью?",
+        "options": [
+          "Очень трудно",
+          "Трудно",
+          "Нейтрально",
+          "Легко",
+          "Очень легко"
+        ]
+      },
+      {
+        "no": 10,
+        "type": "time",
+        "desc": "Если бы у вас был выбор, во сколько бы вы начинали работу/учёбу?"
+      },
+      {
+        "no": 11,
+        "type": "time",
+        "desc": "Если бы у вас был выбор, во сколько бы вы заканчивали работу/учёбу?"
+      },
+      {
+        "no": 12,
+        "type": "likert",
+        "desc": "Как часто вы чувствуете усталость после обеда?",
+        "options": ["Никогда", "Редко", "Иногда", "Часто", "Всегда"]
+      },
+      {
+        "no": 13,
+        "type": "likert",
+        "desc": "Вы более продуктивны утром или вечером?",
+        "options": ["Утром", "Вечером", "Оба", "Ни одно"]
+      },
+      {
+        "no": 14,
+        "type": "likert",
+        "desc": "Вы испытываете трудности со сном ночью?",
+        "options": ["Никогда", "Редко", "Иногда", "Часто", "Всегда"]
+      },
+      {
+        "no": 15,
+        "type": "likert",
+        "desc": "Вы испытываете спад энергии в ранний вечер (17:00-19:00)?",
+        "options": ["Никогда", "Редко", "Иногда", "Часто", "Всегда"]
+      },
+      {
+        "no": 16,
+        "type": "likert",
+        "desc": "Вам нужен будильник, чтобы проснуться в рабочие дни?",
+        "options": ["Никогда", "Редко", "Иногда", "Часто", "Всегда"]
+      },
+      {
+        "no": 17,
+        "type": "likert",
+        "desc": "Вам нужен будильник, чтобы проснуться в выходные дни?",
+        "options": ["Никогда", "Редко", "Иногда", "Часто", "Всегда"]
+      },
+      {
+        "no": 18,
+        "type": "likert",
+        "desc": "Вы чувствуете слабость или неустойчивость после пробуждения?",
+        "options": ["Никогда", "Редко", "Иногда", "Часто", "Всегда"]
+      },
+      {
+        "no": 19,
+        "type": "likert",
+        "desc": "Как бы вы описали себя?",
+        "options": ["Жаворонок", "Сова", "Ни одно"]
+      },
+      {
+        "no": 20,
+        "type": "likert",
+        "desc": "В какое время дня вы чувствуете себя лучше всего?",
+        "options": [
+          "Раннее утро",
+          "Позднее утро",
+          "День",
+          "Вечер",
+          "Поздняя ночь"
+        ]
+      }
+    ]
+  }
+}

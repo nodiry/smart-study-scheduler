@@ -1,0 +1,114 @@
+[
+  {
+    "mbti": "infp",
+    "ocean": {
+      "1": "OceAN",
+      "2": "OceaN"
+    }
+  },
+  {
+    "mbti": "infj",
+    "ocean": {
+      "1": "OCeAN",
+      "2": "OCeAn"
+    }
+  },
+  {
+    "mbti": "intp",
+    "ocean": {
+      "1": "OceaN",
+      "2": "oceaN"
+    }
+  },
+  {
+    "mbti": "intj",
+    "ocean": {
+      "1": "OCean",
+      "2": "oCean"
+    }
+  },
+  {
+    "mbti": "isfp",
+    "ocean": {
+      "1": "oceAN",
+      "2": "OceAN"
+    }
+  },
+  {
+    "mbti": "isfj",
+    "ocean": {
+      "1": "oCeAN",
+      "2": "oCeAn"
+    }
+  },
+  {
+    "mbti": "istp",
+    "ocean": {
+      "1": "oceaN",
+      "2": "oCeaN"
+    }
+  },
+  {
+    "mbti": "istj",
+    "ocean": {
+      "1": "oCean",
+      "2": "oCEan"
+    }
+  },
+  {
+    "mbti": "enfp",
+    "ocean": {
+      "1": "OcEAN",
+      "2": "OcEaN"
+    }
+  },
+  {
+    "mbti": "enfj",
+    "ocean": {
+      "1": "OCEAN",
+      "2": "OCEAn"
+    }
+  },
+  {
+    "mbti": "entp",
+    "ocean": {
+      "1": "OcEan",
+      "2": "OcEaN"
+    }
+  },
+  {
+    "mbti": "entj",
+    "ocean": {
+      "1": "OCEan",
+      "2": "OcEan"
+    }
+  },
+  {
+    "mbti": "esfp",
+    "ocean": {
+      "1": "ocEAN",
+      "2": "oceAN"
+    }
+  },
+  {
+    "mbti": "esfj",
+    "ocean": {
+      "1": "oCEAN",
+      "2": "oCEAn"
+    }
+  },
+  {
+    "mbti": "estp",
+    "ocean": {
+      "1": "ocEan",
+      "2": "ocEaN"
+    }
+  },
+  {
+    "mbti": "estj",
+    "ocean": {
+      "1": "oCEan",
+      "2": "oCEaN"
+    }
+  }
+]

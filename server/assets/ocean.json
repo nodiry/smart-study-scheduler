@@ -1,0 +1,4094 @@
+{
+  "questions": {
+    "en": {
+      "choices": {
+        "plus": [
+          {
+            "text": "Very Inaccurate",
+            "score": 1,
+            "color": 1
+          },
+          {
+            "text": "Moderately Inaccurate",
+            "score": 2,
+            "color": 2
+          },
+          {
+            "text": "Neither Accurate Nor Inaccurate",
+            "score": 3,
+            "color": 3
+          },
+          {
+            "text": "Moderately Accurate",
+            "score": 4,
+            "color": 4
+          },
+          {
+            "text": "Very Accurate",
+            "score": 5,
+            "color": 5
+          }
+        ],
+        "minus": [
+          {
+            "text": "Very Inaccurate",
+            "score": 5,
+            "color": 1
+          },
+          {
+            "text": "Moderately Inaccurate",
+            "score": 4,
+            "color": 2
+          },
+          {
+            "text": "Neither Accurate Nor Inaccurate",
+            "score": 3,
+            "color": 3
+          },
+          {
+            "text": "Moderately Accurate",
+            "score": 2,
+            "color": 4
+          },
+          {
+            "text": "Very Accurate",
+            "score": 1,
+            "color": 5
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "43c98ce8-a07a-4dc2-80f6-c1b2a2485f06",
+          "text": "Worry about things",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 1
+        },
+        {
+          "id": "d50a597f-632b-4f7b-89e6-6d85b50fd1c9",
+          "text": "Make friends easily",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 1
+        },
+        {
+          "id": "888dd864-7449-4e96-8d5c-7a439603ea91",
+          "text": "Have a vivid imagination",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 1
+        },
+        {
+          "id": "ce2fbbf8-7a97-4199-bda5-117e4ecdf3b6",
+          "text": "Trust others",
+          "keyed": "plus",
+          "domain": "A",
+          "facet": 1
+        },
+        {
+          "id": "c7f53c3c-2e77-432f-bb71-7470b67d3aa9",
+          "text": "Complete tasks successfully",
+          "keyed": "plus",
+          "domain": "C",
+          "facet": 1
+        },
+        {
+          "id": "48ad12ce-470e-4339-90ac-ea8c43a0103e",
+          "text": "Get angry easily",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 2
+        },
+        {
+          "id": "458f3957-2359-4077-ade1-34525d633063",
+          "text": "Love large parties",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 2
+        },
+        {
+          "id": "58d571e5-d725-4cf8-a438-32c16ee28eb6",
+          "text": "Believe in the importance of art",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 2
+        },
+        {
+          "id": "0cf79e27-e702-45c2-9471-04ac96b58e0e",
+          "text": "Use others for my own ends",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 2
+        },
+        {
+          "id": "cda1ca17-b599-4561-a6cd-ff9d36062d27",
+          "text": "Like to tidy up",
+          "keyed": "plus",
+          "domain": "C",
+          "facet": 2
+        },
+        {
+          "id": "5e8550d7-b8ef-4905-950a-f81d735d39e2",
+          "text": "Often feel blue",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 3
+        },
+        {
+          "id": "8af754f2-68e9-48f3-8c5d-2e6633d4472c",
+          "text": "Take charge",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 3
+        },
+        {
+          "id": "0727def6-3d18-4221-bf38-86b58f9f3eed",
+          "text": "Experience my emotions intensely",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 3
+        },
+        {
+          "id": "ccf3a5c8-fb50-4bd4-8e7a-22af3d657279",
+          "text": "Love to help others",
+          "keyed": "plus",
+          "domain": "A",
+          "facet": 3
+        },
+        {
+          "id": "73d84e5d-cbf5-47f0-b8cb-4d2159a52e32",
+          "text": "Keep my promises",
+          "keyed": "plus",
+          "domain": "C",
+          "facet": 3
+        },
+        {
+          "id": "b2d9ef74-73f5-4ea8-b00c-7aaca15937df",
+          "text": "Find it difficult to approach others",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 4
+        },
+        {
+          "id": "48a761ef-438e-409b-ae59-ea2ce8f84414",
+          "text": "Am always busy",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 4
+        },
+        {
+          "id": "cae55842-8957-4e3b-83b3-ceff98fb9dcf",
+          "text": "Prefer variety to routine",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 4
+        },
+        {
+          "id": "e2028ad3-b128-4f76-be57-398bfe2aff22",
+          "text": "Love a good fight",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 4
+        },
+        {
+          "id": "b7fc949b-02b6-4cb9-a3e2-dbb3d824b55f",
+          "text": "Work hard",
+          "keyed": "plus",
+          "domain": "C",
+          "facet": 4
+        },
+        {
+          "id": "481efd08-c810-43b1-a952-f8ac9052f96b",
+          "text": "Go on binges",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 5
+        },
+        {
+          "id": "987efee2-899f-4a65-b9b5-1589ef0460d7",
+          "text": "Love excitement",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 5
+        },
+        {
+          "id": "e1e804c7-4a1d-498f-8610-f95147af9d1d",
+          "text": "Love to read challenging material",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 5
+        },
+        {
+          "id": "71029381-3908-4c68-91e1-e41fb45542a2",
+          "text": "Believe that I am better than others",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 5
+        },
+        {
+          "id": "f6076eea-56ae-4b46-97f1-5f94a7676c96",
+          "text": "Am always prepared",
+          "keyed": "plus",
+          "domain": "C",
+          "facet": 5
+        },
+        {
+          "id": "2f519935-92e8-48ad-9746-4a0f8b38466a",
+          "text": "Panic easily",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 6
+        },
+        {
+          "id": "899c3f66-51d0-46ea-963a-6fc36d3b3cb9",
+          "text": "Radiate joy",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 6
+        },
+        {
+          "id": "79186f48-e7fa-4df4-b74b-b0627ee244e1",
+          "text": "Tend to vote for liberal political candidates",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 6
+        },
+        {
+          "id": "fd50e1ca-d9e0-4037-a7a1-a191d4db2d96",
+          "text": "Sympathize with the homeless",
+          "keyed": "plus",
+          "domain": "A",
+          "facet": 6
+        },
+        {
+          "id": "bd9eec0a-b68b-472c-8803-7db29c308cdb",
+          "text": "Jump into things without thinking",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 6
+        },
+        {
+          "id": "7f92ab2c-265c-4b84-8c74-09f9bb9d41a7",
+          "text": "Fear for the worst",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 1
+        },
+        {
+          "id": "af55f014-788c-4b6e-92c4-b2b59dc8a28d",
+          "text": "Feel comfortable around people",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 1
+        },
+        {
+          "id": "08ff6dca-02a5-4aeb-aaa4-2ecf2526f143",
+          "text": "Enjoy wild flights of fantasy",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 1
+        },
+        {
+          "id": "6f66cdc0-9044-457b-b40d-501ecae15ee7",
+          "text": "Believe that others have good intentions",
+          "keyed": "plus",
+          "domain": "A",
+          "facet": 1
+        },
+        {
+          "id": "f110fc66-2e9e-413c-920b-19f05e63d7ac",
+          "text": "Excel in what I do",
+          "keyed": "plus",
+          "domain": "C",
+          "facet": 1
+        },
+        {
+          "id": "7dab2a37-8635-4fc7-86b7-0abf13c183c9",
+          "text": "Get irritated easily",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 2
+        },
+        {
+          "id": "28ab59a0-e7cd-4fce-94e3-bba2ecc023b6",
+          "text": "Talk to a lot of different people at parties",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 2
+        },
+        {
+          "id": "b5919f2f-cded-4745-a9ce-c02703cee807",
+          "text": "See beauty in things that others might not notice",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 2
+        },
+        {
+          "id": "5a5fa975-d024-4ac8-8845-2823f957c21b",
+          "text": "Cheat to get ahead",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 2
+        },
+        {
+          "id": "adf33f9f-45bd-43e3-af25-4c491176d97f",
+          "text": "Often forget to put things back in their proper place",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 2
+        },
+        {
+          "id": "f0a14e16-d726-47e9-a2c1-647fd3d7d52e",
+          "text": "Dislike myself",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 3
+        },
+        {
+          "id": "0b38e3d3-c15c-454c-b034-f4eb7ae1580a",
+          "text": "Try to lead others",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 3
+        },
+        {
+          "id": "5631b856-ff34-4f76-a0cd-edc7104c3bfa",
+          "text": "Feel others' emotions",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 3
+        },
+        {
+          "id": "ada867af-4db1-4e3d-a604-2b695c1806e5",
+          "text": "Am concerned about others",
+          "keyed": "plus",
+          "domain": "A",
+          "facet": 3
+        },
+        {
+          "id": "c55e3958-00c4-4fc3-9118-47d8f31bfde1",
+          "text": "Tell the truth",
+          "keyed": "plus",
+          "domain": "C",
+          "facet": 3
+        },
+        {
+          "id": "acd8fadc-5399-4a67-b5ff-9d1ada049c01",
+          "text": "Am afraid to draw attention to myself",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 4
+        },
+        {
+          "id": "d07b6c67-0d02-4948-a997-bb84ac234cd8",
+          "text": "Am always on the go",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 4
+        },
+        {
+          "id": "33b81fd0-7e32-4cd8-a13a-d5f5f754f998",
+          "text": "Prefer to stick with things that I know",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 4
+        },
+        {
+          "id": "d9a9a180-29c9-4ec5-8621-2256d411def7",
+          "text": "Yell at people",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 4
+        },
+        {
+          "id": "f12c3d9d-1d12-4aa6-ad2e-009cd0651cbb",
+          "text": "Do more than what's expected of me",
+          "keyed": "plus",
+          "domain": "C",
+          "facet": 4
+        },
+        {
+          "id": "9891b7ba-a494-4307-aafe-301d8db506c6",
+          "text": "Rarely overindulge",
+          "keyed": "minus",
+          "domain": "N",
+          "facet": 5
+        },
+        {
+          "id": "f1675af6-88bf-4376-a946-0281e762b39c",
+          "text": "Seek adventure",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 5
+        },
+        {
+          "id": "95a3f20c-f933-4d19-a2c1-a7dbdf63c562",
+          "text": "Avoid philosophical discussions",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 5
+        },
+        {
+          "id": "7df44711-4cd4-4b05-8830-73fcc3ebdab5",
+          "text": "Think highly of myself",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 5
+        },
+        {
+          "id": "9d3cb5c7-955c-43a4-b6c7-b07ed01dcbd9",
+          "text": "Carry out my plans",
+          "keyed": "plus",
+          "domain": "C",
+          "facet": 5
+        },
+        {
+          "id": "13c58810-3864-42ba-aa87-d4166f858756",
+          "text": "Become overwhelmed by events",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 6
+        },
+        {
+          "id": "961376e0-16a1-4c14-b059-789e63d11b63",
+          "text": "Have a lot of fun",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 6
+        },
+        {
+          "id": "f08e1b27-3673-4898-9cae-896482d0d9f9",
+          "text": "Believe that there is no absolute right and wrong",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 6
+        },
+        {
+          "id": "c2038c12-7a37-47a8-9983-831bd6692aab",
+          "text": "Feel sympathy for those who are worse off than myself",
+          "keyed": "plus",
+          "domain": "A",
+          "facet": 6
+        },
+        {
+          "id": "956f3e17-ff17-4af5-a52f-9222b8968106",
+          "text": "Make rash decisions",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 6
+        },
+        {
+          "id": "4d81238b-5407-47d4-88e5-dc0e38aa14f5",
+          "text": "Am afraid of many things",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 1
+        },
+        {
+          "id": "9f9166f0-fa94-4c14-a91d-3eecd8395794",
+          "text": "Avoid contacts with others",
+          "keyed": "minus",
+          "domain": "E",
+          "facet": 1
+        },
+        {
+          "id": "23a1034f-fab7-4887-a66e-5ef4eaafb25e",
+          "text": "Love to daydream",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 1
+        },
+        {
+          "id": "c63e6121-c3ed-40cc-abc2-c1e6ea1e0858",
+          "text": "Trust what people say",
+          "keyed": "plus",
+          "domain": "A",
+          "facet": 1
+        },
+        {
+          "id": "02ee1930-36a7-4caa-b10c-c93efb682a44",
+          "text": "Handle tasks smoothly",
+          "keyed": "plus",
+          "domain": "C",
+          "facet": 1
+        },
+        {
+          "id": "da8e6ed1-2296-4c58-8fdb-66f2f591989b",
+          "text": "Lose my temper",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 2
+        },
+        {
+          "id": "03c10b30-b88f-4c63-8acc-71251ca24615",
+          "text": "Prefer to be alone",
+          "keyed": "minus",
+          "domain": "E",
+          "facet": 2
+        },
+        {
+          "id": "751a04bc-5adf-485a-8ea4-4308406ae85b",
+          "text": "Do not like poetry",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 2
+        },
+        {
+          "id": "982e83c2-d34e-48da-9c71-78494ab05c85",
+          "text": "Take advantage of others",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 2
+        },
+        {
+          "id": "f4891687-0ff0-47af-a4f6-d1202c8f6676",
+          "text": "Leave a mess in my room",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 2
+        },
+        {
+          "id": "743d8973-1de1-4485-91b4-8a5cf63e7d44",
+          "text": "Am often down in the dumps",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 3
+        },
+        {
+          "id": "2452f034-8273-4f71-9122-a40f5ead31ba",
+          "text": "Take control of things",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 3
+        },
+        {
+          "id": "2a300001-6e05-4c79-b8b5-2ccae4c3d463",
+          "text": "Rarely notice my emotional reactions",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 3
+        },
+        {
+          "id": "cd54bd76-ca9c-4030-b325-bb8d896bcb3f",
+          "text": "Am indifferent to the feelings of others",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 3
+        },
+        {
+          "id": "4e6e3a34-176f-4e6e-8730-1341611f972b",
+          "text": "Break rules",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 3
+        },
+        {
+          "id": "20062533-a33d-4c1e-9cd9-bff868015b3f",
+          "text": "Only feel comfortable with friends",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 4
+        },
+        {
+          "id": "b2a077d5-1fe0-4b06-ab63-35455e001e54",
+          "text": "Do a lot in my spare time",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 4
+        },
+        {
+          "id": "0d2e65ab-95d9-482f-beb4-3239a3a4944a",
+          "text": "Dislike changes",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 4
+        },
+        {
+          "id": "0de0f900-cede-4538-9c00-5da4f830b028",
+          "text": "Insult people",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 4
+        },
+        {
+          "id": "a9c97d6b-6721-4150-8d84-64ef3082f164",
+          "text": "Do just enough work to get by",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 4
+        },
+        {
+          "id": "9f2e7f90-0ca5-4ed0-9fe5-e060238a9b5e",
+          "text": "Easily resist temptations",
+          "keyed": "minus",
+          "domain": "N",
+          "facet": 5
+        },
+        {
+          "id": "7dd6cf2d-5c14-48c2-8ae5-633a7a596c71",
+          "text": "Enjoy being reckless",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 5
+        },
+        {
+          "id": "fecc35f7-681e-4889-a404-4a973a3dfef0",
+          "text": "Have difficulty understanding abstract ideas",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 5
+        },
+        {
+          "id": "1d686958-6fe7-432f-85e6-186b99e4e232",
+          "text": "Have a high opinion of myself",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 5
+        },
+        {
+          "id": "c7db0ed8-df7d-49bf-942f-59e46ef743c4",
+          "text": "Waste my time",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 5
+        },
+        {
+          "id": "b7e0e393-9b21-4e0d-adf3-8f28fb5b9d87",
+          "text": "Feel that I'm unable to deal with things",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 6
+        },
+        {
+          "id": "79d956e8-1118-402a-a0e2-9380af18243e",
+          "text": "Love life",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 6
+        },
+        {
+          "id": "96ba77b2-1a44-4dfd-95f9-ae4d1f714460",
+          "text": "Tend to vote for conservative political candidates",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 6
+        },
+        {
+          "id": "77f54ab4-0fba-4efb-8700-066c7490eb87",
+          "text": "Am not interested in other people's problems",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 6
+        },
+        {
+          "id": "a354cf7c-8d11-46ac-acc5-da90d2048637",
+          "text": "Rush into things",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 6
+        },
+        {
+          "id": "43b03992-3f32-4ed1-a6f8-5d6d3e7ed246",
+          "text": "Get stressed out easily",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 1
+        },
+        {
+          "id": "41702602-08e4-4e2b-9a19-291d9efc581a",
+          "text": "Keep others at a distance",
+          "keyed": "minus",
+          "domain": "E",
+          "facet": 1
+        },
+        {
+          "id": "935a7413-abac-4f54-9169-d1fbd39da752",
+          "text": "Like to get lost in thought",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 1
+        },
+        {
+          "id": "432dbde8-8756-4ff0-80d5-f47018235139",
+          "text": "Distrust people",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 1
+        },
+        {
+          "id": "5727c93f-317b-4af1-a686-77fc9fbc5033",
+          "text": "Know how to get things done",
+          "keyed": "plus",
+          "domain": "C",
+          "facet": 1
+        },
+        {
+          "id": "d32bd062-4eb2-401b-99b2-e7afea39ca9b",
+          "text": "Am not easily annoyed",
+          "keyed": "minus",
+          "domain": "N",
+          "facet": 2
+        },
+        {
+          "id": "9a47184f-6046-4e68-a61b-3d9b357b86ea",
+          "text": "Avoid crowds",
+          "keyed": "minus",
+          "domain": "E",
+          "facet": 2
+        },
+        {
+          "id": "87c5b27e-59a8-4c48-8ba8-f5413d735693",
+          "text": "Do not enjoy going to art museums",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 2
+        },
+        {
+          "id": "11b20adb-abed-4363-894c-3dd823ae0540",
+          "text": "Obstruct others' plans",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 2
+        },
+        {
+          "id": "50418d86-712c-45d9-adc4-ea0231c93cf5",
+          "text": "Leave my belongings around",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 2
+        },
+        {
+          "id": "f40e421f-6c24-4be2-bd9f-28d33358d8c6",
+          "text": "Feel comfortable with myself",
+          "keyed": "minus",
+          "domain": "N",
+          "facet": 3
+        },
+        {
+          "id": "8791f37b-686f-47c3-9db7-74c009951321",
+          "text": "Wait for others to lead the way",
+          "keyed": "minus",
+          "domain": "E",
+          "facet": 3
+        },
+        {
+          "id": "4fd25155-9cc2-4cd6-8852-3e0ca2d5e95d",
+          "text": "Don't understand people who get emotional",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 3
+        },
+        {
+          "id": "b68af20d-24f9-4c27-85cc-fe0858994888",
+          "text": "Take no time for others",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 3
+        },
+        {
+          "id": "54423933-0ebb-44a7-bdd9-2a9b100c70f2",
+          "text": "Break my promises",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 3
+        },
+        {
+          "id": "7317848c-3e1b-422f-bb16-02efc504f677",
+          "text": "Am not bothered by difficult social situations",
+          "keyed": "minus",
+          "domain": "N",
+          "facet": 4
+        },
+        {
+          "id": "7d93e1ca-46e8-4a30-9623-42a80c9b420c",
+          "text": "Like to take it easy",
+          "keyed": "minus",
+          "domain": "E",
+          "facet": 4
+        },
+        {
+          "id": "a7f43928-8982-4ed5-8656-7a80346fe979",
+          "text": "Am attached to conventional ways",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 4
+        },
+        {
+          "id": "17910a55-a64a-4ed0-8b46-293e2fa2fe03",
+          "text": "Get back at others",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 4
+        },
+        {
+          "id": "3890bb43-2695-4b8d-b289-ee10d11cc884",
+          "text": "Put little time and effort into my work",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 4
+        },
+        {
+          "id": "49a85680-53aa-4208-86b5-dccc7a6f8e37",
+          "text": "Am able to control my cravings",
+          "keyed": "minus",
+          "domain": "N",
+          "facet": 5
+        },
+        {
+          "id": "10f90fa9-649c-4631-ac4c-3dd3f751597d",
+          "text": "Act wild and crazy",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 5
+        },
+        {
+          "id": "b86de003-c3c4-4cc8-9385-5ac8a0142c34",
+          "text": "Am not interested in theoretical discussions",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 5
+        },
+        {
+          "id": "80c1d149-7050-481a-9953-aefb441642e7",
+          "text": "Boast about my virtues",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 5
+        },
+        {
+          "id": "51403620-968c-42fa-a772-65ba5ad8396f",
+          "text": "Have difficulty starting tasks",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 5
+        },
+        {
+          "id": "88a3c2fe-3aa4-4f46-9322-da656332268a",
+          "text": "Remain calm under pressure",
+          "keyed": "minus",
+          "domain": "N",
+          "facet": 6
+        },
+        {
+          "id": "e7b31bdc-5f6b-40ec-ba91-f5919b0f170e",
+          "text": "Look at the bright side of life",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 6
+        },
+        {
+          "id": "580b08d1-3c94-46e9-9d07-d6d80c698127",
+          "text": "Believe that we should be tough on crime",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 6
+        },
+        {
+          "id": "48bee420-60c0-45cd-be43-3893dbc1969a",
+          "text": "Try not to think about the needy",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 6
+        },
+        {
+          "id": "ea3327ea-3529-4be4-8e2d-2174731ae4d7",
+          "text": "Act without thinking",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 6
+        }
+      ]
+    },
+
+    "ru": {
+      "choices": {
+        "plus": [
+          {
+            "text": "Очень Неточно",
+            "score": 1,
+            "color": 1
+          },
+          {
+            "text": "Умеренно Неточно",
+            "score": 2,
+            "color": 2
+          },
+          {
+            "text": "Ни Точно, Ни Неточно",
+            "score": 3,
+            "color": 3
+          },
+          {
+            "text": "Умеренно Точно",
+            "score": 4,
+            "color": 4
+          },
+          {
+            "text": "Очень Точно",
+            "score": 5,
+            "color": 5
+          }
+        ],
+        "minus": [
+          {
+            "text": "Очень Неточно",
+            "score": 5,
+            "color": 1
+          },
+          {
+            "text": "Умеренно Неточно",
+            "score": 4,
+            "color": 2
+          },
+          {
+            "text": "Ни Точно, Ни Неточно",
+            "score": 3,
+            "color": 3
+          },
+          {
+            "text": "Умеренно Точно",
+            "score": 2,
+            "color": 4
+          },
+          {
+            "text": "Очень Точно",
+            "score": 1,
+            "color": 5
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "43c98ce8-a07a-4dc2-80f6-c1b2a2485f06",
+          "text": "Переживаю о разном",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 1
+        },
+        {
+          "id": "d50a597f-632b-4f7b-89e6-6d85b50fd1c9",
+          "text": "С легкостью завожу друзей",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 1
+        },
+        {
+          "id": "888dd864-7449-4e96-8d5c-7a439603ea91",
+          "text": "Имею яркое воображение",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 1
+        },
+        {
+          "id": "ce2fbbf8-7a97-4199-bda5-117e4ecdf3b6",
+          "text": "Доверяю другим",
+          "keyed": "plus",
+          "domain": "A",
+          "facet": 1
+        },
+        {
+          "id": "c7f53c3c-2e77-432f-bb71-7470b67d3aa9",
+          "text": "Завершаю задачи успешно",
+          "keyed": "plus",
+          "domain": "C",
+          "facet": 1
+        },
+        {
+          "id": "48ad12ce-470e-4339-90ac-ea8c43a0103e",
+          "text": "Легко начинаю злиться",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 2
+        },
+        {
+          "id": "458f3957-2359-4077-ade1-34525d633063",
+          "text": "Люблю большие вечеринки",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 2
+        },
+        {
+          "id": "58d571e5-d725-4cf8-a438-32c16ee28eb6",
+          "text": "Верю в важность искусства",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 2
+        },
+        {
+          "id": "0cf79e27-e702-45c2-9471-04ac96b58e0e",
+          "text": "Использую других ради личных целей",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 2
+        },
+        {
+          "id": "cda1ca17-b599-4561-a6cd-ff9d36062d27",
+          "text": "Люблю прибраться",
+          "keyed": "plus",
+          "domain": "C",
+          "facet": 2
+        },
+        {
+          "id": "5e8550d7-b8ef-4905-950a-f81d735d39e2",
+          "text": "Часто грущу",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 3
+        },
+        {
+          "id": "8af754f2-68e9-48f3-8c5d-2e6633d4472c",
+          "text": "Беру на себя ответственность",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 3
+        },
+        {
+          "id": "0727def6-3d18-4221-bf38-86b58f9f3eed",
+          "text": "Сильно эмоционален",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 3
+        },
+        {
+          "id": "ccf3a5c8-fb50-4bd4-8e7a-22af3d657279",
+          "text": "Люблю помогать другим",
+          "keyed": "plus",
+          "domain": "A",
+          "facet": 3
+        },
+        {
+          "id": "73d84e5d-cbf5-47f0-b8cb-4d2159a52e32",
+          "text": "Сдерживаю обещания",
+          "keyed": "plus",
+          "domain": "C",
+          "facet": 3
+        },
+        {
+          "id": "b2d9ef74-73f5-4ea8-b00c-7aaca15937df",
+          "text": "Нахожу трудным обращаться к людям",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 4
+        },
+        {
+          "id": "48a761ef-438e-409b-ae59-ea2ce8f84414",
+          "text": "Всегда занят",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 4
+        },
+        {
+          "id": "cae55842-8957-4e3b-83b3-ceff98fb9dcf",
+          "text": "Предпочитаю разнообразие рутине",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 4
+        },
+        {
+          "id": "e2028ad3-b128-4f76-be57-398bfe2aff22",
+          "text": "Люблю хорошую потасовку",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 4
+        },
+        {
+          "id": "b7fc949b-02b6-4cb9-a3e2-dbb3d824b55f",
+          "text": "Много работаю",
+          "keyed": "plus",
+          "domain": "C",
+          "facet": 4
+        },
+        {
+          "id": "481efd08-c810-43b1-a952-f8ac9052f96b",
+          "text": "Могу чрезмерно увлечься",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 5
+        },
+        {
+          "id": "987efee2-899f-4a65-b9b5-1589ef0460d7",
+          "text": "Люблю эмоциональное волнение",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 5
+        },
+        {
+          "id": "e1e804c7-4a1d-498f-8610-f95147af9d1d",
+          "text": "Люблю читать что-то посложнее",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 5
+        },
+        {
+          "id": "71029381-3908-4c68-91e1-e41fb45542a2",
+          "text": "Считаю, что я лучше других",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 5
+        },
+        {
+          "id": "f6076eea-56ae-4b46-97f1-5f94a7676c96",
+          "text": "Всегда готов",
+          "keyed": "plus",
+          "domain": "C",
+          "facet": 5
+        },
+        {
+          "id": "2f519935-92e8-48ad-9746-4a0f8b38466a",
+          "text": "Легко паникую",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 6
+        },
+        {
+          "id": "899c3f66-51d0-46ea-963a-6fc36d3b3cb9",
+          "text": "Излучаю позитив",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 6
+        },
+        {
+          "id": "79186f48-e7fa-4df4-b74b-b0627ee244e1",
+          "text": "Склоняюсь голосовать за либеральных политических кандидатов",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 6
+        },
+        {
+          "id": "fd50e1ca-d9e0-4037-a7a1-a191d4db2d96",
+          "text": "Сопереживаю бездомным",
+          "keyed": "plus",
+          "domain": "A",
+          "facet": 6
+        },
+        {
+          "id": "bd9eec0a-b68b-472c-8803-7db29c308cdb",
+          "text": "Начинаю разные вещи не подумав",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 6
+        },
+        {
+          "id": "7f92ab2c-265c-4b84-8c74-09f9bb9d41a7",
+          "text": "Опасаюсь худшего",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 1
+        },
+        {
+          "id": "af55f014-788c-4b6e-92c4-b2b59dc8a28d",
+          "text": "Чувствую себя комфортно в окружении людей",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 1
+        },
+        {
+          "id": "08ff6dca-02a5-4aeb-aaa4-2ecf2526f143",
+          "text": "Наслаждаюсь необузданными полетами фантазии",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 1
+        },
+        {
+          "id": "6f66cdc0-9044-457b-b40d-501ecae15ee7",
+          "text": "Верю в хорошие намерения людей",
+          "keyed": "plus",
+          "domain": "A",
+          "facet": 1
+        },
+        {
+          "id": "f110fc66-2e9e-413c-920b-19f05e63d7ac",
+          "text": "Превосходен в своем деле",
+          "keyed": "plus",
+          "domain": "C",
+          "facet": 1
+        },
+        {
+          "id": "7dab2a37-8635-4fc7-86b7-0abf13c183c9",
+          "text": "Легко раздражаюсь",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 2
+        },
+        {
+          "id": "28ab59a0-e7cd-4fce-94e3-bba2ecc023b6",
+          "text": "Разговариваю с разными людьми на вечеринках",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 2
+        },
+        {
+          "id": "b5919f2f-cded-4745-a9ce-c02703cee807",
+          "text": "Вижу красоту там, где другие не видят",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 2
+        },
+        {
+          "id": "5a5fa975-d024-4ac8-8845-2823f957c21b",
+          "text": "Готов обмануть, чтобы продвинуться вперед",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 2
+        },
+        {
+          "id": "adf33f9f-45bd-43e3-af25-4c491176d97f",
+          "text": "Часто забываю класть вещи на место",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 2
+        },
+        {
+          "id": "f0a14e16-d726-47e9-a2c1-647fd3d7d52e",
+          "text": "Не люблю себя",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 3
+        },
+        {
+          "id": "0b38e3d3-c15c-454c-b034-f4eb7ae1580a",
+          "text": "Стараюсь быть лидером",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 3
+        },
+        {
+          "id": "5631b856-ff34-4f76-a0cd-edc7104c3bfa",
+          "text": "Сопереживаю другим людям",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 3
+        },
+        {
+          "id": "ada867af-4db1-4e3d-a604-2b695c1806e5",
+          "text": "Беспокоюсь за других людей",
+          "keyed": "plus",
+          "domain": "A",
+          "facet": 3
+        },
+        {
+          "id": "c55e3958-00c4-4fc3-9118-47d8f31bfde1",
+          "text": "Говорю правду",
+          "keyed": "plus",
+          "domain": "C",
+          "facet": 3
+        },
+        {
+          "id": "acd8fadc-5399-4a67-b5ff-9d1ada049c01",
+          "text": "Боюсь привлекать внимание к себе",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 4
+        },
+        {
+          "id": "d07b6c67-0d02-4948-a997-bb84ac234cd8",
+          "text": "Всегда куда-то бегу",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 4
+        },
+        {
+          "id": "33b81fd0-7e32-4cd8-a13a-d5f5f754f998",
+          "text": "Предпочитаю заниматься тем, что уже знаю",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 4
+        },
+        {
+          "id": "d9a9a180-29c9-4ec5-8621-2256d411def7",
+          "text": "Кричу на людей",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 4
+        },
+        {
+          "id": "f12c3d9d-1d12-4aa6-ad2e-009cd0651cbb",
+          "text": "Делаю больше, чем от меня ожидают",
+          "keyed": "plus",
+          "domain": "C",
+          "facet": 4
+        },
+        {
+          "id": "9891b7ba-a494-4307-aafe-301d8db506c6",
+          "text": "Редко злоупотребляю чем-либо",
+          "keyed": "minus",
+          "domain": "N",
+          "facet": 5
+        },
+        {
+          "id": "f1675af6-88bf-4376-a946-0281e762b39c",
+          "text": "Ищу приключений",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 5
+        },
+        {
+          "id": "95a3f20c-f933-4d19-a2c1-a7dbdf63c562",
+          "text": "Избегаю философских рассуждений",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 5
+        },
+        {
+          "id": "7df44711-4cd4-4b05-8830-73fcc3ebdab5",
+          "text": "Очень высоко ставлю себя",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 5
+        },
+        {
+          "id": "9d3cb5c7-955c-43a4-b6c7-b07ed01dcbd9",
+          "text": "Придерживаюсь своих планов",
+          "keyed": "plus",
+          "domain": "C",
+          "facet": 5
+        },
+        {
+          "id": "13c58810-3864-42ba-aa87-d4166f858756",
+          "text": "Легко подавляем событиями",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 6
+        },
+        {
+          "id": "961376e0-16a1-4c14-b059-789e63d11b63",
+          "text": "Много веселюсь",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 6
+        },
+        {
+          "id": "f08e1b27-3673-4898-9cae-896482d0d9f9",
+          "text": "Верю, что нет абсолютного правильного и неправильного",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 6
+        },
+        {
+          "id": "c2038c12-7a37-47a8-9983-831bd6692aab",
+          "text": "Сопереживаю тем, кому хуже, чем мне",
+          "keyed": "plus",
+          "domain": "A",
+          "facet": 6
+        },
+        {
+          "id": "956f3e17-ff17-4af5-a52f-9222b8968106",
+          "text": "Принимаю поспешные решения",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 6
+        },
+        {
+          "id": "4d81238b-5407-47d4-88e5-dc0e38aa14f5",
+          "text": "Многого боюсь",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 1
+        },
+        {
+          "id": "9f9166f0-fa94-4c14-a91d-3eecd8395794",
+          "text": "Избегаю контактов с другими",
+          "keyed": "minus",
+          "domain": "E",
+          "facet": 1
+        },
+        {
+          "id": "23a1034f-fab7-4887-a66e-5ef4eaafb25e",
+          "text": "Люблю помечтать",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 1
+        },
+        {
+          "id": "c63e6121-c3ed-40cc-abc2-c1e6ea1e0858",
+          "text": "Доверяю тому, что люди говорят мне",
+          "keyed": "plus",
+          "domain": "A",
+          "facet": 1
+        },
+        {
+          "id": "02ee1930-36a7-4caa-b10c-c93efb682a44",
+          "text": "Справлюсь с задачами без проблем",
+          "keyed": "plus",
+          "domain": "C",
+          "facet": 1
+        },
+        {
+          "id": "da8e6ed1-2296-4c58-8fdb-66f2f591989b",
+          "text": "Легко теряю самообладание",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 2
+        },
+        {
+          "id": "03c10b30-b88f-4c63-8acc-71251ca24615",
+          "text": "Предпочитаю быть одному",
+          "keyed": "minus",
+          "domain": "E",
+          "facet": 2
+        },
+        {
+          "id": "751a04bc-5adf-485a-8ea4-4308406ae85b",
+          "text": "Не люблю поэзию",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 2
+        },
+        {
+          "id": "982e83c2-d34e-48da-9c71-78494ab05c85",
+          "text": "Использую других людей при возможности",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 2
+        },
+        {
+          "id": "f4891687-0ff0-47af-a4f6-d1202c8f6676",
+          "text": "Оставляю комнату в беспорядке",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 2
+        },
+        {
+          "id": "743d8973-1de1-4485-91b4-8a5cf63e7d44",
+          "text": "Часто бывает очень грустно",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 3
+        },
+        {
+          "id": "2452f034-8273-4f71-9122-a40f5ead31ba",
+          "text": "Беру контроль",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 3
+        },
+        {
+          "id": "2a300001-6e05-4c79-b8b5-2ccae4c3d463",
+          "text": "Редко замечаю свои эмоциальные реакции",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 3
+        },
+        {
+          "id": "cd54bd76-ca9c-4030-b325-bb8d896bcb3f",
+          "text": "Безразличен к чувствам других",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 3
+        },
+        {
+          "id": "4e6e3a34-176f-4e6e-8730-1341611f972b",
+          "text": "Нарушаю правила",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 3
+        },
+        {
+          "id": "20062533-a33d-4c1e-9cd9-bff868015b3f",
+          "text": "Чувствую себя комфортно только с друзьями",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 4
+        },
+        {
+          "id": "b2a077d5-1fe0-4b06-ab63-35455e001e54",
+          "text": "В свободное время занимаюсь много чем",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 4
+        },
+        {
+          "id": "0d2e65ab-95d9-482f-beb4-3239a3a4944a",
+          "text": "Не люблю перемены",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 4
+        },
+        {
+          "id": "0de0f900-cede-4538-9c00-5da4f830b028",
+          "text": "Оскорбляю людей",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 4
+        },
+        {
+          "id": "a9c97d6b-6721-4150-8d84-64ef3082f164",
+          "text": "Делаю лишь столько, сколько достаточно",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 4
+        },
+        {
+          "id": "9f2e7f90-0ca5-4ed0-9fe5-e060238a9b5e",
+          "text": "Легко противостою соблазнам",
+          "keyed": "minus",
+          "domain": "N",
+          "facet": 5
+        },
+        {
+          "id": "7dd6cf2d-5c14-48c2-8ae5-633a7a596c71",
+          "text": "Наслаждаюсь опрометчивостью",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 5
+        },
+        {
+          "id": "fecc35f7-681e-4889-a404-4a973a3dfef0",
+          "text": "С трудом понимаю абстрактные идеи",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 5
+        },
+        {
+          "id": "1d686958-6fe7-432f-85e6-186b99e4e232",
+          "text": "О себе высокого мнения",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 5
+        },
+        {
+          "id": "c7db0ed8-df7d-49bf-942f-59e46ef743c4",
+          "text": "Трачу время понапрасну",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 5
+        },
+        {
+          "id": "b7e0e393-9b21-4e0d-adf3-8f28fb5b9d87",
+          "text": "Чувствую себя неспособным справляться с делами",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 6
+        },
+        {
+          "id": "79d956e8-1118-402a-a0e2-9380af18243e",
+          "text": "Люблю жизнь",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 6
+        },
+        {
+          "id": "96ba77b2-1a44-4dfd-95f9-ae4d1f714460",
+          "text": "Склоняюсь голосовать за консервативных политических кандидатов",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 6
+        },
+        {
+          "id": "77f54ab4-0fba-4efb-8700-066c7490eb87",
+          "text": "Не интересуют проблемы других людей",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 6
+        },
+        {
+          "id": "a354cf7c-8d11-46ac-acc5-da90d2048637",
+          "text": "Поспешно начинаю дела не обдумав",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 6
+        },
+        {
+          "id": "43b03992-3f32-4ed1-a6f8-5d6d3e7ed246",
+          "text": "Легко впадаю в стресс",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 1
+        },
+        {
+          "id": "41702602-08e4-4e2b-9a19-291d9efc581a",
+          "text": "Держу других на дистанции",
+          "keyed": "minus",
+          "domain": "E",
+          "facet": 1
+        },
+        {
+          "id": "935a7413-abac-4f54-9169-d1fbd39da752",
+          "text": "Люблю потеряться в мыслях",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 1
+        },
+        {
+          "id": "432dbde8-8756-4ff0-80d5-f47018235139",
+          "text": "Не доверяю людям",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 1
+        },
+        {
+          "id": "5727c93f-317b-4af1-a686-77fc9fbc5033",
+          "text": "Знаю, как доводить дела до конца",
+          "keyed": "plus",
+          "domain": "C",
+          "facet": 1
+        },
+        {
+          "id": "d32bd062-4eb2-401b-99b2-e7afea39ca9b",
+          "text": "Не раздражаюсь легко",
+          "keyed": "minus",
+          "domain": "N",
+          "facet": 2
+        },
+        {
+          "id": "9a47184f-6046-4e68-a61b-3d9b357b86ea",
+          "text": "Избегаю толпу",
+          "keyed": "minus",
+          "domain": "E",
+          "facet": 2
+        },
+        {
+          "id": "87c5b27e-59a8-4c48-8ba8-f5413d735693",
+          "text": "Не наслаждаюсь музеями искусства",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 2
+        },
+        {
+          "id": "11b20adb-abed-4363-894c-3dd823ae0540",
+          "text": "Мешаю планам других людей",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 2
+        },
+        {
+          "id": "50418d86-712c-45d9-adc4-ea0231c93cf5",
+          "text": "Оставляю вещи где попало",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 2
+        },
+        {
+          "id": "f40e421f-6c24-4be2-bd9f-28d33358d8c6",
+          "text": "Чувствую себя комфортно с самим собой",
+          "keyed": "minus",
+          "domain": "N",
+          "facet": 3
+        },
+        {
+          "id": "8791f37b-686f-47c3-9db7-74c009951321",
+          "text": "Жду, что другие покажут мне путь",
+          "keyed": "minus",
+          "domain": "E",
+          "facet": 3
+        },
+        {
+          "id": "4fd25155-9cc2-4cd6-8852-3e0ca2d5e95d",
+          "text": "Не понимаю эмоциональных людей",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 3
+        },
+        {
+          "id": "b68af20d-24f9-4c27-85cc-fe0858994888",
+          "text": "Не уделяю времени другим людям",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 3
+        },
+        {
+          "id": "54423933-0ebb-44a7-bdd9-2a9b100c70f2",
+          "text": "Нарушаю мои обещания",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 3
+        },
+        {
+          "id": "7317848c-3e1b-422f-bb16-02efc504f677",
+          "text": "Проблемные социальные ситуации не беспокоят меня",
+          "keyed": "minus",
+          "domain": "N",
+          "facet": 4
+        },
+        {
+          "id": "7d93e1ca-46e8-4a30-9623-42a80c9b420c",
+          "text": "Люблю ничего не принимать близко к сердцу",
+          "keyed": "minus",
+          "domain": "E",
+          "facet": 4
+        },
+        {
+          "id": "a7f43928-8982-4ed5-8656-7a80346fe979",
+          "text": "Придерживаюсь старых устоев",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 4
+        },
+        {
+          "id": "17910a55-a64a-4ed0-8b46-293e2fa2fe03",
+          "text": "Мстителен",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 4
+        },
+        {
+          "id": "3890bb43-2695-4b8d-b289-ee10d11cc884",
+          "text": "Вкладываю мало времени и стараний в то, что делаю",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 4
+        },
+        {
+          "id": "49a85680-53aa-4208-86b5-dccc7a6f8e37",
+          "text": "Способен контролировать свои желания",
+          "keyed": "minus",
+          "domain": "N",
+          "facet": 5
+        },
+        {
+          "id": "10f90fa9-649c-4631-ac4c-3dd3f751597d",
+          "text": "Веду себя дико и безумно",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 5
+        },
+        {
+          "id": "b86de003-c3c4-4cc8-9385-5ac8a0142c34",
+          "text": "Не заинтересован в теоретических рассуждениях",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 5
+        },
+        {
+          "id": "80c1d149-7050-481a-9953-aefb441642e7",
+          "text": "Хвастаюсь своими достоинствами",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 5
+        },
+        {
+          "id": "51403620-968c-42fa-a772-65ba5ad8396f",
+          "text": "С трудом что-либо начинаю",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 5
+        },
+        {
+          "id": "88a3c2fe-3aa4-4f46-9322-da656332268a",
+          "text": "Сохраняю самообладание в стрессовых ситуациях",
+          "keyed": "minus",
+          "domain": "N",
+          "facet": 6
+        },
+        {
+          "id": "e7b31bdc-5f6b-40ec-ba91-f5919b0f170e",
+          "text": "Смотрю на положительную сторону жизни",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 6
+        },
+        {
+          "id": "580b08d1-3c94-46e9-9d07-d6d80c698127",
+          "text": "Считаю, что наказания за преступления должны быть жестче",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 6
+        },
+        {
+          "id": "48bee420-60c0-45cd-be43-3893dbc1969a",
+          "text": "Стараюсь не думать о нуждающихся",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 6
+        },
+        {
+          "id": "ea3327ea-3529-4be4-8e2d-2174731ae4d7",
+          "text": "Действую необдуманно",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 6
+        }
+      ]
+    },
+
+    "ko": {
+      "choices": {
+        "plus": [
+          {
+            "text": "매우 그렇지 않다",
+            "score": 1,
+            "color": 1
+          },
+          {
+            "text": "그렇지 않다",
+            "score": 2,
+            "color": 2
+          },
+          {
+            "text": "보통이다",
+            "score": 3,
+            "color": 3
+          },
+          {
+            "text": "그렇다",
+            "score": 4,
+            "color": 4
+          },
+          {
+            "text": "매우 그렇다",
+            "score": 5,
+            "color": 5
+          }
+        ],
+        "minus": [
+          {
+            "text": "매우 그렇지 않다",
+            "score": 5,
+            "color": 1
+          },
+          {
+            "text": "그렇지 않다",
+            "score": 4,
+            "color": 2
+          },
+          {
+            "text": "보통이다",
+            "score": 3,
+            "color": 3
+          },
+          {
+            "text": "그렇다",
+            "score": 2,
+            "color": 4
+          },
+          {
+            "text": "매우 그렇다",
+            "score": 1,
+            "color": 5
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "43c98ce8-a07a-4dc2-80f6-c1b2a2485f06",
+          "text": "나는 걱정이 많은 편이다.",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 1
+        },
+        {
+          "id": "d50a597f-632b-4f7b-89e6-6d85b50fd1c9",
+          "text": "나는 쉽게 친구를 사귀는 편이다.",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 1
+        },
+        {
+          "id": "888dd864-7449-4e96-8d5c-7a439603ea91",
+          "text": "나는 상상력이 풍부한 편이다.",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 1
+        },
+        {
+          "id": "ce2fbbf8-7a97-4199-bda5-117e4ecdf3b6",
+          "text": "나는 다른 사람들을 신뢰하는 편이다.",
+          "keyed": "plus",
+          "domain": "A",
+          "facet": 1
+        },
+        {
+          "id": "c7f53c3c-2e77-432f-bb71-7470b67d3aa9",
+          "text": "나는 일을 제대로 끝 마치는 편이다.",
+          "keyed": "plus",
+          "domain": "C",
+          "facet": 1
+        },
+        {
+          "id": "48ad12ce-470e-4339-90ac-ea8c43a0103e",
+          "text": "나는 쉽게 화를 내는 편이다.",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 2
+        },
+        {
+          "id": "458f3957-2359-4077-ade1-34525d633063",
+          "text": "나는 다른 사람들이 많은 파티를 좋아하는 편이다.",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 2
+        },
+        {
+          "id": "58d571e5-d725-4cf8-a438-32c16ee28eb6",
+          "text": "나는 예술이 중요하다고 믿는 편이다.",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 2
+        },
+        {
+          "id": "0cf79e27-e702-45c2-9471-04ac96b58e0e",
+          "text": "나는 내 목적을 위해 다른 사람들을 이용하는 편이다.",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 2
+        },
+        {
+          "id": "cda1ca17-b599-4561-a6cd-ff9d36062d27",
+          "text": "나는 정리하는 것을 좋아하는 편이다.",
+          "keyed": "plus",
+          "domain": "C",
+          "facet": 2
+        },
+        {
+          "id": "5e8550d7-b8ef-4905-950a-f81d735d39e2",
+          "text": "나는 종종 우울함을 느끼는 편이다.",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 3
+        },
+        {
+          "id": "8af754f2-68e9-48f3-8c5d-2e6633d4472c",
+          "text": "나는 리더로서 자질을 가졌다고 생각하는 편이다.",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 3
+        },
+        {
+          "id": "0727def6-3d18-4221-bf38-86b58f9f3eed",
+          "text": "나는 종종 감정에 지배당하는 편이다.",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 3
+        },
+        {
+          "id": "ccf3a5c8-fb50-4bd4-8e7a-22af3d657279",
+          "text": "나는 남을 돕는 것을 좋아하는 편이다.",
+          "keyed": "plus",
+          "domain": "A",
+          "facet": 3
+        },
+        {
+          "id": "73d84e5d-cbf5-47f0-b8cb-4d2159a52e32",
+          "text": "나는 약속을 잘 지키는 편이다.",
+          "keyed": "plus",
+          "domain": "C",
+          "facet": 3
+        },
+        {
+          "id": "b2d9ef74-73f5-4ea8-b00c-7aaca15937df",
+          "text": "나는 다른 사람에게 다가가는 것을 어려워하는 편이다.",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 4
+        },
+        {
+          "id": "48a761ef-438e-409b-ae59-ea2ce8f84414",
+          "text": "나는 항상 바쁜 편이다.",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 4
+        },
+        {
+          "id": "cae55842-8957-4e3b-83b3-ceff98fb9dcf",
+          "text": "나는 틀에 박히지 않은 것을 좋아하는 편이다.",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 4
+        },
+        {
+          "id": "e2028ad3-b128-4f76-be57-398bfe2aff22",
+          "text": "나는 건강한 논쟁을 즐기는 편이다.",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 4
+        },
+        {
+          "id": "b7fc949b-02b6-4cb9-a3e2-dbb3d824b55f",
+          "text": "나는 열심히 일하는 편이다.",
+          "keyed": "plus",
+          "domain": "C",
+          "facet": 4
+        },
+        {
+          "id": "481efd08-c810-43b1-a952-f8ac9052f96b",
+          "text": "나는 폭식을 하는 편이다.",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 5
+        },
+        {
+          "id": "987efee2-899f-4a65-b9b5-1589ef0460d7",
+          "text": "나는 신나는 걸 좋아하는 편이다.",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 5
+        },
+        {
+          "id": "e1e804c7-4a1d-498f-8610-f95147af9d1d",
+          "text": "나는 도전적인 자료를 읽는 것을 좋아하는 편이다.",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 5
+        },
+        {
+          "id": "71029381-3908-4c68-91e1-e41fb45542a2",
+          "text": "나는 내가 다른 사람보다 낫다고 믿는 편이다.",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 5
+        },
+        {
+          "id": "f6076eea-56ae-4b46-97f1-5f94a7676c96",
+          "text": "나는 항상 준비되어있는 편이다.",
+          "keyed": "plus",
+          "domain": "C",
+          "facet": 5
+        },
+        {
+          "id": "2f519935-92e8-48ad-9746-4a0f8b38466a",
+          "text": "나는 공황 상태에 쉽게 빠지는 편이다.",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 6
+        },
+        {
+          "id": "899c3f66-51d0-46ea-963a-6fc36d3b3cb9",
+          "text": "나는 기쁠 때, 티내는 편이다.",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 6
+        },
+        {
+          "id": "79186f48-e7fa-4df4-b74b-b0627ee244e1",
+          "text": "나는 진보적인 정치가에게 투표하는 경향이 있는 편이다.",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 6
+        },
+        {
+          "id": "fd50e1ca-d9e0-4037-a7a1-a191d4db2d96",
+          "text": "나는 노숙자들에게 동정을 느끼는 편이다.",
+          "keyed": "plus",
+          "domain": "A",
+          "facet": 6
+        },
+        {
+          "id": "bd9eec0a-b68b-472c-8803-7db29c308cdb",
+          "text": "나는 앞뒤 생각 없이 뛰어드는 경향이 있는 편이다.",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 6
+        },
+        {
+          "id": "7f92ab2c-265c-4b84-8c74-09f9bb9d41a7",
+          "text": "나는 안 좋은 일에 대해 두려워하는 편이다.",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 1
+        },
+        {
+          "id": "af55f014-788c-4b6e-92c4-b2b59dc8a28d",
+          "text": "나는 다른 사람들 주변에 있을 때, 편안함을 느끼는 편이다.",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 1
+        },
+        {
+          "id": "08ff6dca-02a5-4aeb-aaa4-2ecf2526f143",
+          "text": "나는 공상의 나래를 즐기는 편이다.",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 1
+        },
+        {
+          "id": "6f66cdc0-9044-457b-b40d-501ecae15ee7",
+          "text": "나는 다른 사람들이 좋은 의도를 가지고 있다고 믿는 편이다.",
+          "keyed": "plus",
+          "domain": "A",
+          "facet": 1
+        },
+        {
+          "id": "f110fc66-2e9e-413c-920b-19f05e63d7ac",
+          "text": "나는 내가 하는 일에 대해 남들보다 뛰어난 편이다.",
+          "keyed": "plus",
+          "domain": "C",
+          "facet": 1
+        },
+        {
+          "id": "7dab2a37-8635-4fc7-86b7-0abf13c183c9",
+          "text": "나는 쉽게 짜증을 내는 편이다.",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 2
+        },
+        {
+          "id": "28ab59a0-e7cd-4fce-94e3-bba2ecc023b6",
+          "text": "나는 파티에서 많은 다른 사람들과 이야기를 하는 편이다.",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 2
+        },
+        {
+          "id": "b5919f2f-cded-4745-a9ce-c02703cee807",
+          "text": "나는 다른 사람들이 알아차리지 못하는 것에서 아름다움을 보는 편이다.",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 2
+        },
+        {
+          "id": "5a5fa975-d024-4ac8-8845-2823f957c21b",
+          "text": "나는 원하는 것을 얻기 위해 부정 행위를 하는 편이다.",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 2
+        },
+        {
+          "id": "adf33f9f-45bd-43e3-af25-4c491176d97f",
+          "text": "나는 물건을 제자리에 놓는 것을 종종 잊어버리는 편이다.",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 2
+        },
+        {
+          "id": "f0a14e16-d726-47e9-a2c1-647fd3d7d52e",
+          "text": "나는 내 자신을 싫어하는 편이다.",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 3
+        },
+        {
+          "id": "0b38e3d3-c15c-454c-b034-f4eb7ae1580a",
+          "text": "나는 다른 사람들을 이끄려고 노력하는 편이다.",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 3
+        },
+        {
+          "id": "5631b856-ff34-4f76-a0cd-edc7104c3bfa",
+          "text": "나는 다른 사람들의 감정에 공감하는 편이다.",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 3
+        },
+        {
+          "id": "ada867af-4db1-4e3d-a604-2b695c1806e5",
+          "text": "나는 다른 사람들을 걱정하는 편이다.",
+          "keyed": "plus",
+          "domain": "A",
+          "facet": 3
+        },
+        {
+          "id": "c55e3958-00c4-4fc3-9118-47d8f31bfde1",
+          "text": "나는 진실대로 말하는 편이다.",
+          "keyed": "plus",
+          "domain": "C",
+          "facet": 3
+        },
+        {
+          "id": "acd8fadc-5399-4a67-b5ff-9d1ada049c01",
+          "text": "나는 나에 대해 관심을 가지는 것을 두려워하는 편이다.",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 4
+        },
+        {
+          "id": "d07b6c67-0d02-4948-a997-bb84ac234cd8",
+          "text": "나는 언제나 바쁘게 움직이는 편이다.",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 4
+        },
+        {
+          "id": "33b81fd0-7e32-4cd8-a13a-d5f5f754f998",
+          "text": "나는 내가 아는 것에 생각하는 것을 선호하는 편이다.",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 4
+        },
+        {
+          "id": "d9a9a180-29c9-4ec5-8621-2256d411def7",
+          "text": "나는 다른 사람들에게 호통치는 편이다.",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 4
+        },
+        {
+          "id": "f12c3d9d-1d12-4aa6-ad2e-009cd0651cbb",
+          "text": "나는 내게 기대했던 것 보다 더 많은 일을 하는 편이다.",
+          "keyed": "plus",
+          "domain": "C",
+          "facet": 4
+        },
+        {
+          "id": "9891b7ba-a494-4307-aafe-301d8db506c6",
+          "text": "나는 과식을 하지 않는 편이다.",
+          "keyed": "minus",
+          "domain": "N",
+          "facet": 5
+        },
+        {
+          "id": "f1675af6-88bf-4376-a946-0281e762b39c",
+          "text": "나는 무언가 색다른 일을 찾아 다니는 편이다.",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 5
+        },
+        {
+          "id": "95a3f20c-f933-4d19-a2c1-a7dbdf63c562",
+          "text": "나는 철학적인 논쟁을 피하는 편이다.",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 5
+        },
+        {
+          "id": "7df44711-4cd4-4b05-8830-73fcc3ebdab5",
+          "text": "나는 내 자신을 높게 평가하는 편이다.",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 5
+        },
+        {
+          "id": "9d3cb5c7-955c-43a4-b6c7-b07ed01dcbd9",
+          "text": "나는 내 계획들을 잘 실행하는 편이다.",
+          "keyed": "plus",
+          "domain": "C",
+          "facet": 5
+        },
+        {
+          "id": "13c58810-3864-42ba-aa87-d4166f858756",
+          "text": "나는 어떤 일 때문에 어쩔 줄 모르게 되는 편이다.",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 6
+        },
+        {
+          "id": "961376e0-16a1-4c14-b059-789e63d11b63",
+          "text": "나는 재미있는 사람인 편이다.",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 6
+        },
+        {
+          "id": "f08e1b27-3673-4898-9cae-896482d0d9f9",
+          "text": "나는 절대적으로 옮고 그름은 없다고 믿는 편이다.",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 6
+        },
+        {
+          "id": "c2038c12-7a37-47a8-9983-831bd6692aab",
+          "text": "나는 나보다 가난한 사람에게 동정을 느끼는 편이다.",
+          "keyed": "plus",
+          "domain": "A",
+          "facet": 6
+        },
+        {
+          "id": "956f3e17-ff17-4af5-a52f-9222b8968106",
+          "text": "나는 성급하게 결정을 내리는 편이다.",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 6
+        },
+        {
+          "id": "4d81238b-5407-47d4-88e5-dc0e38aa14f5",
+          "text": "나는 많은 것들을 두려워하는 편이다.",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 1
+        },
+        {
+          "id": "9f9166f0-fa94-4c14-a91d-3eecd8395794",
+          "text": "나는 다른 사람들과 접촉을 피하는 편이다.",
+          "keyed": "minus",
+          "domain": "E",
+          "facet": 1
+        },
+        {
+          "id": "23a1034f-fab7-4887-a66e-5ef4eaafb25e",
+          "text": "나는 몽상을 좋아하는 편이다.",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 1
+        },
+        {
+          "id": "c63e6121-c3ed-40cc-abc2-c1e6ea1e0858",
+          "text": "나는 다른 사람들이 말하는 것을 믿는 편이다.",
+          "keyed": "plus",
+          "domain": "A",
+          "facet": 1
+        },
+        {
+          "id": "02ee1930-36a7-4caa-b10c-c93efb682a44",
+          "text": "나는 일을 매끄럽게 처리하는 편이다.",
+          "keyed": "plus",
+          "domain": "C",
+          "facet": 1
+        },
+        {
+          "id": "da8e6ed1-2296-4c58-8fdb-66f2f591989b",
+          "text": "나는 화가날 때 평정을 유지하기 어려운 편이다.",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 2
+        },
+        {
+          "id": "03c10b30-b88f-4c63-8acc-71251ca24615",
+          "text": "나는 혼자 있는게 더 좋은 편이다.",
+          "keyed": "minus",
+          "domain": "E",
+          "facet": 2
+        },
+        {
+          "id": "751a04bc-5adf-485a-8ea4-4308406ae85b",
+          "text": "나는 시를 좋아하지 않는 편이다.",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 2
+        },
+        {
+          "id": "982e83c2-d34e-48da-9c71-78494ab05c85",
+          "text": "나는 다른 사람들을 이용하는 편이다.",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 2
+        },
+        {
+          "id": "f4891687-0ff0-47af-a4f6-d1202c8f6676",
+          "text": "나는 내 방을 어지르는 편이다.",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 2
+        },
+        {
+          "id": "743d8973-1de1-4485-91b4-8a5cf63e7d44",
+          "text": "나는 자주 의기소침하는 편이다.",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 3
+        },
+        {
+          "id": "2452f034-8273-4f71-9122-a40f5ead31ba",
+          "text": "나는 일을 내가 원하는대로 추진하려고 하는 편이다.",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 3
+        },
+        {
+          "id": "2a300001-6e05-4c79-b8b5-2ccae4c3d463",
+          "text": "나는 내 감정에 대해 둔한 편이다.",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 3
+        },
+        {
+          "id": "cd54bd76-ca9c-4030-b325-bb8d896bcb3f",
+          "text": "나는 다른 사람들의 감정에 대해 무관심한 편이다.",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 3
+        },
+        {
+          "id": "4e6e3a34-176f-4e6e-8730-1341611f972b",
+          "text": "나는 규칙을 어기는 편이다.",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 3
+        },
+        {
+          "id": "20062533-a33d-4c1e-9cd9-bff868015b3f",
+          "text": "나는 친구들과 함께 있을 때 편안함을 느끼는 편이다.",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 4
+        },
+        {
+          "id": "b2a077d5-1fe0-4b06-ab63-35455e001e54",
+          "text": "나는 여가 시간에 많은 것을 하는 편이다.",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 4
+        },
+        {
+          "id": "0d2e65ab-95d9-482f-beb4-3239a3a4944a",
+          "text": "나는 변화가 싫은 편이다.",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 4
+        },
+        {
+          "id": "0de0f900-cede-4538-9c00-5da4f830b028",
+          "text": "나는 다른 사람들을 욕하는 편이다.",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 4
+        },
+        {
+          "id": "a9c97d6b-6721-4150-8d84-64ef3082f164",
+          "text": "나는 그럭 저럭 살아갈 만큼 일하는 편이다.",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 4
+        },
+        {
+          "id": "9f2e7f90-0ca5-4ed0-9fe5-e060238a9b5e",
+          "text": "나는 유혹에 잘 빠져들지 않는 편이다.",
+          "keyed": "minus",
+          "domain": "N",
+          "facet": 5
+        },
+        {
+          "id": "7dd6cf2d-5c14-48c2-8ae5-633a7a596c71",
+          "text": "나는 앞 뒤 재지 않고 행동하는 편이다.",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 5
+        },
+        {
+          "id": "fecc35f7-681e-4889-a404-4a973a3dfef0",
+          "text": "나는 추상적인 개념을 이해하는 것이 어려운 편이다.",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 5
+        },
+        {
+          "id": "1d686958-6fe7-432f-85e6-186b99e4e232",
+          "text": "나는 나 자신이 괜찮은 사람이라 생각하는 편이다.",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 5
+        },
+        {
+          "id": "c7db0ed8-df7d-49bf-942f-59e46ef743c4",
+          "text": "나는 내 시간을 낭비하는 편이다.",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 5
+        },
+        {
+          "id": "b7e0e393-9b21-4e0d-adf3-8f28fb5b9d87",
+          "text": "나는 내가 일을 감당할 수 없다고 느끼는 편이다.",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 6
+        },
+        {
+          "id": "79d956e8-1118-402a-a0e2-9380af18243e",
+          "text": "나는 살아있는게 좋은 편이다.",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 6
+        },
+        {
+          "id": "96ba77b2-1a44-4dfd-95f9-ae4d1f714460",
+          "text": "나는 보수적인 정치인에게 투표하는 경향이 있는 편이다.",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 6
+        },
+        {
+          "id": "77f54ab4-0fba-4efb-8700-066c7490eb87",
+          "text": "나는 남들의 문제에 관심이 없는 편이다.",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 6
+        },
+        {
+          "id": "a354cf7c-8d11-46ac-acc5-da90d2048637",
+          "text": "나는 서둘러 일을 처리하는 편이다.",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 6
+        },
+        {
+          "id": "43b03992-3f32-4ed1-a6f8-5d6d3e7ed246",
+          "text": "나는 쉽게 스트레스를 받는 편이다.",
+          "keyed": "plus",
+          "domain": "N",
+          "facet": 1
+        },
+        {
+          "id": "41702602-08e4-4e2b-9a19-291d9efc581a",
+          "text": "나는 남과 거리를 두는 편이다.",
+          "keyed": "minus",
+          "domain": "E",
+          "facet": 1
+        },
+        {
+          "id": "935a7413-abac-4f54-9169-d1fbd39da752",
+          "text": "나는 사색에 잠기는 것을 즐기는 편이다.",
+          "keyed": "plus",
+          "domain": "O",
+          "facet": 1
+        },
+        {
+          "id": "432dbde8-8756-4ff0-80d5-f47018235139",
+          "text": "나는 다른 사람들을 잘 믿지 않는 편이다.",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 1
+        },
+        {
+          "id": "5727c93f-317b-4af1-a686-77fc9fbc5033",
+          "text": "나는 일을 어떻게 해나가야하는지 잘 아는 편이다.",
+          "keyed": "plus",
+          "domain": "C",
+          "facet": 1
+        },
+        {
+          "id": "d32bd062-4eb2-401b-99b2-e7afea39ca9b",
+          "text": "나는 쉽게 짜증 내지 않는 편이다.",
+          "keyed": "minus",
+          "domain": "N",
+          "facet": 2
+        },
+        {
+          "id": "9a47184f-6046-4e68-a61b-3d9b357b86ea",
+          "text": "나는 다른 사람들이 많은 곳을 피하는 편이다.",
+          "keyed": "minus",
+          "domain": "E",
+          "facet": 2
+        },
+        {
+          "id": "87c5b27e-59a8-4c48-8ba8-f5413d735693",
+          "text": "나는 미술관에 가는 것을 좋아하지 않는 편이다.",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 2
+        },
+        {
+          "id": "11b20adb-abed-4363-894c-3dd823ae0540",
+          "text": "나는 다른 사람들의 계획을 방해하는 편이다.",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 2
+        },
+        {
+          "id": "50418d86-712c-45d9-adc4-ea0231c93cf5",
+          "text": "나는 내 물건을 잘 잃어버리는 편이다.",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 2
+        },
+        {
+          "id": "f40e421f-6c24-4be2-bd9f-28d33358d8c6",
+          "text": "나는 내 자신에 대해 편안함을 느끼는 편이다.",
+          "keyed": "minus",
+          "domain": "N",
+          "facet": 3
+        },
+        {
+          "id": "8791f37b-686f-47c3-9db7-74c009951321",
+          "text": "나는 남들이 앞서길 기다리는 편이다.",
+          "keyed": "minus",
+          "domain": "E",
+          "facet": 3
+        },
+        {
+          "id": "4fd25155-9cc2-4cd6-8852-3e0ca2d5e95d",
+          "text": "나는 감정적인 사람들이 이해 못 하는 편이다.",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 3
+        },
+        {
+          "id": "b68af20d-24f9-4c27-85cc-fe0858994888",
+          "text": "나는 남을 위해 시간을 들이지 않는 편이다.",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 3
+        },
+        {
+          "id": "54423933-0ebb-44a7-bdd9-2a9b100c70f2",
+          "text": "나는 약속을 어기는 편이다.",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 3
+        },
+        {
+          "id": "7317848c-3e1b-422f-bb16-02efc504f677",
+          "text": "나는 어려운 사회 상황에 개의치 않는 편이다.",
+          "keyed": "minus",
+          "domain": "N",
+          "facet": 4
+        },
+        {
+          "id": "7d93e1ca-46e8-4a30-9623-42a80c9b420c",
+          "text": "나는 느긋하게 지내는 것을 좋아하는 편이다.",
+          "keyed": "minus",
+          "domain": "E",
+          "facet": 4
+        },
+        {
+          "id": "a7f43928-8982-4ed5-8656-7a80346fe979",
+          "text": "나는 전통적인 방식에 대해 애착을 가지고 있는 편이다.",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 4
+        },
+        {
+          "id": "17910a55-a64a-4ed0-8b46-293e2fa2fe03",
+          "text": "나는 당한 것에 대해 남들에게 (앙)갚는 편이다.",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 4
+        },
+        {
+          "id": "3890bb43-2695-4b8d-b289-ee10d11cc884",
+          "text": "나는 내 일에 시간과 노력을 들이지 않는 편이다.",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 4
+        },
+        {
+          "id": "49a85680-53aa-4208-86b5-dccc7a6f8e37",
+          "text": "나는 내 갈망을 조절 할 수 있는 편이다.",
+          "keyed": "minus",
+          "domain": "N",
+          "facet": 5
+        },
+        {
+          "id": "10f90fa9-649c-4631-ac4c-3dd3f751597d",
+          "text": "나는 미친 듯이 행동하는 편이다.",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 5
+        },
+        {
+          "id": "b86de003-c3c4-4cc8-9385-5ac8a0142c34",
+          "text": "나는 이론적인 토론에 대해 관심이 없는 편이다.",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 5
+        },
+        {
+          "id": "80c1d149-7050-481a-9953-aefb441642e7",
+          "text": "나는 내 선행에 대해 자랑하는 편이다.",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 5
+        },
+        {
+          "id": "51403620-968c-42fa-a772-65ba5ad8396f",
+          "text": "나는 작업을 시작하는데 어려움이 있는 편이다.",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 5
+        },
+        {
+          "id": "88a3c2fe-3aa4-4f46-9322-da656332268a",
+          "text": "나는 중압감 속에서 침착함을 유지하는 편이다.",
+          "keyed": "minus",
+          "domain": "N",
+          "facet": 6
+        },
+        {
+          "id": "e7b31bdc-5f6b-40ec-ba91-f5919b0f170e",
+          "text": "나는 인생을 긍정적으로 바라보는 편이다.",
+          "keyed": "plus",
+          "domain": "E",
+          "facet": 6
+        },
+        {
+          "id": "580b08d1-3c94-46e9-9d07-d6d80c698127",
+          "text": "나는 우리가 범죄에 엄격해야한다고 믿는 편이다.",
+          "keyed": "minus",
+          "domain": "O",
+          "facet": 6
+        },
+        {
+          "id": "48bee420-60c0-45cd-be43-3893dbc1969a",
+          "text": "나는 가난한 사람에 대해 별로 생각하고 싶지 않아하는 편이다.",
+          "keyed": "minus",
+          "domain": "A",
+          "facet": 6
+        },
+        {
+          "id": "ea3327ea-3529-4be4-8e2d-2174731ae4d7",
+          "text": "나는 별 생각 없이 행동하는 편이다.",
+          "keyed": "minus",
+          "domain": "C",
+          "facet": 6
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "en": {
+      "domains": [
+        {
+          "domain": "A",
+          "title": "Agreeableness",
+          "shortDescription": "Agreeableness reflects individual differences in concern with cooperation and social harmony. Agreeable individuals value getting along with others.",
+          "description": "They are therefore considerate, friendly, generous, helpful, and willing to compromise their interests with others. Agreeable people also have an optimistic view of human nature. They believe people are basically honest, decent, and trustworthy. <br /><br /> Disagreeable individuals place self-interest above getting along with others. They are generally unconcerned with others' well-being, and therefore are unlikely to extend themselves for other people. Sometimes their skepticism about others' motives causes them to be suspicious, unfriendly, and uncooperative. <br /><br /> Agreeableness is obviously advantageous for attaining and maintaining popularity. Agreeable people are better liked than disagreeable people. On the other hand, agreeableness is not useful in situations that require tough or absolute objective decisions. Disagreeable people can make excellent scientists, critics, or soldiers.",
+          "results": [
+            {
+              "score": "low",
+              "text": "Your score on Agreeableness is low, indicating less concern with others' needs than with your own. People see you as tough, critical, and uncompromising."
+            },
+            {
+              "score": "neutral",
+              "text": "Your level of Agreeableness is average, indicating some concern with others' Needs, but, generally, unwillingness to sacrifice yourself for others."
+            },
+            {
+              "score": "high",
+              "text": "Your high level of Agreeableness indicates a strong interest in others' needs and well-being. You are pleasant, sympathetic, and cooperative."
+            }
+          ],
+          "facets": [
+            {
+              "facet": 1,
+              "title": "Trust",
+              "text": "A person with high trust assumes that most people are fair, honest, and have good intentions. Persons low in trust see others as selfish, devious, and potentially dangerous."
+            },
+            {
+              "facet": 2,
+              "title": "Morality",
+              "text": "High scorers on this scale see no need for pretense or manipulation when dealing with others and are therefore candid, frank, and sincere. Low scorers believe that a certain amount of deception in social relationships is necessary. People find it relatively easy to relate to the straightforward high-scorers on this scale. They generally find it more difficult to relate to the unstraightforward low-scorers on this scale. It should be made clear that low scorers are not unprincipled or immoral; they are simply more guarded and less willing to openly reveal the whole truth."
+            },
+            {
+              "facet": 3,
+              "title": "Altruism",
+              "text": "Altruistic people find helping other people genuinely rewarding. Consequently, they are generally willing to assist those who are in need. Altruistic people find that doing things for others is a form of self-fulfillment rather than self-sacrifice. Low scorers on this scale do not particularly like helping those in need. Requests for help feel like an imposition rather than an opportunity for self-fulfillment."
+            },
+            {
+              "facet": 4,
+              "title": "Cooperation",
+              "text": "Individuals who score high on this scale dislike confrontations. They are perfectly willing to compromise or to deny their own needs in order to get along with others. Those who score low on this scale are more likely to intimidate others to get their way."
+            },
+            {
+              "facet": 5,
+              "title": "Modesty",
+              "text": "High scorers on this scale do not like to claim that they are better than other people. In some cases this attitude may derive from low self-confidence or self-esteem. Nonetheless, some people with high self-esteem find immodesty unseemly. Those who are willing to describe themselves as superior tend to be seen as disagreeably arrogant by other people."
+            },
+            {
+              "facet": 6,
+              "title": "Sympathy",
+              "text": "People who score high on this scale are tenderhearted and compassionate. They feel the pain of others vicariously and are easily moved to pity. Low scorers are not affected strongly by human suffering. They pride themselves on making objective judgments based on reason. They are more concerned with truth and impartial justice than with mercy."
+            }
+          ]
+        },
+
+        {
+          "domain": "C",
+          "title": "Conscientiousness",
+          "shortDescription": "Conscientiousness concerns the way in which we control, regulate, and direct our impulses.",
+          "description": "Impulses are not inherently bad;  occasionally time constraints require a snap decision, and acting on our first impulse can be an effective response. Also, in times of play rather than work, acting spontaneously and impulsively can be fun. Impulsive individuals can be seen by others as colorful, fun-to-be-with, and zany. <br /><br /> Nonetheless, acting on impulse can lead to trouble in a number of ways. Some impulses are antisocial. Uncontrolled antisocial acts not only harm other members of society, but also can result in retribution toward the perpetrator of such impulsive acts. Another problem with impulsive acts is that they often produce immediate rewards but undesirable, long-term consequences. Examples include excessive socializing that leads to being fired from one's job, hurling an insult that causes the breakup of an important relationship, or using pleasure-inducing drugs that eventually destroy one's health. <br /><br /> Impulsive behavior, even when not seriously destructive, diminishes a person's effectiveness in significant ways. Acting impulsively disallows contemplating alternative courses of action, some of which would have been wiser than the impulsive choice. Impulsivity also sidetracks people during projects that require organized sequences of steps or stages. Accomplishments of an impulsive person are therefore small, scattered, and inconsistent. <br /><br /> A hallmark of intelligence, what potentially separates human beings from earlier life forms, is the ability to think about future consequences before acting on an impulse. Intelligent activity involves contemplation of long-range goals, organizing and planningroutes to these goals, and persisting toward one's goals in the face of short-lived impulses to the contrary. The idea that intelligence involves impulse control is nicely captured by the term prudence, an alternative label for the Conscientiousness domain. Prudent means both wise and cautious. <br /><br/> Persons who score high on the Conscientiousness scale are, in fact, perceived by others as intelligent. The benefits of high conscientiousness are obvious. Conscientious individuals avoid trouble and achieve high levels of success through purposeful planning and persistence. They are also positively regarded by others as intelligent and reliable. On the negative side, they can be compulsive perfectionists and workaholics. Furthermore, extremely conscientious individuals might be regarded as stuffy and boring. <br /><br /> Unconscientious people may be criticized for their unreliability, lack of ambition, and failure to stay within the lines, but they will experience many short-lived pleasures and they will never be called stuffy.",
+          "results": [
+            {
+              "score": "low",
+              "text": "Your score on Conscientiousness is low, indicating you like to live for the moment and do what feels good now. Your work tends to be careless and disorganized."
+            },
+            {
+              "score": "neutral",
+              "text": "Your score on Conscientiousness is average. This means you are reasonably reliable, organized, and self-controlled."
+            },
+            {
+              "score": "high",
+              "text": "Your score on Conscientiousness is high. This means you set clear goals and pursue them with determination. People regard you as reliable and hard-working."
+            }
+          ],
+          "facets": [
+            {
+              "facet": 1,
+              "title": "Self-Efficacy",
+              "text": "Self-Efficacy describes confidence in one's ability to accomplish things. High scorers believe they have the intelligence (common sense), drive, and self-control necessary for achieving success. Low scorers do not feel effective, and may have a sense that they are not in control of their lives."
+            },
+            {
+              "facet": 2,
+              "title": "Orderliness",
+              "text": "Persons with high scores on orderliness are well-organized. They like to live according to routines and schedules. They keep lists and make plans. Low scorers tend to be disorganized and scattered."
+            },
+            {
+              "facet": 3,
+              "title": "Dutifulness",
+              "text": "This scale reflects the strength of a person's sense of duty and obligation. Those who score high on this scale have a strong sense of moral obligation. Low scorers find contracts, rules, and regulations overly confining. They are likely to be seen as unreliable or even irresponsible."
+            },
+            {
+              "facet": 4,
+              "title": "Achievement-Striving",
+              "text": "Individuals who score high on this scale strive hard to achieve excellence. Their drive to be recognized as successful keeps them on track toward their lofty goals. They often have a strong sense of direction in life, but extremely high scores may be too single-minded and obsessed with their work. Low scorers are content to get by with a minimal amount of work, and might be seen by others as lazy."
+            },
+            {
+              "facet": 5,
+              "title": "Self-Discipline",
+              "text": "Self-discipline-what many people call will-power-refers to the ability to persist at difficult or unpleasant tasks until they are completed. People who possess high self-discipline are able to overcome reluctance to begin tasks and stay on track despite distractions. Those with low self-discipline procrastinate and show poor follow-through, often failing to complete tasks-even tasks they want very much to complete."
+            },
+            {
+              "facet": 6,
+              "title": "Cautiousness",
+              "text": "Cautiousness describes the disposition to think through possibilities before acting. High scorers on the Cautiousness scale take their time when making decisions. Low scorers often say or do first thing that comes to mind without deliberating alternatives and the probable consequences of those alternatives."
+            }
+          ]
+        },
+
+        {
+          "domain": "E",
+          "title": "Extraversion",
+          "shortDescription": "Extraversion is marked by pronounced engagement with the external world.",
+          "description": "Extraverts enjoy being with people, are full of energy, and often experience positive emotions. They tend to be enthusiastic, action-oriented, individuals who are likely to say \"Yes!\" or \"Let's go!\" to opportunities for excitement. In groups they like to talk, assert themselves, and draw attention to themselves. <br /><br />Introverts lack the exuberance, energy, and activity levels of extraverts. They tend to be quiet, low-key, deliberate, and disengaged from the social world. Their lack of social involvement should not be interpreted as shyness or depression; the introvert simply needs less stimulation than an extravert and prefers to be alone. <br /><br />The independence and reserve of the introvert is sometimes mistaken as unfriendliness or arrogance. In reality, an introvert who scores high on the agreeableness dimension will not seek others out but will be quite pleasant when approached.",
+          "results": [
+            {
+              "score": "low",
+              "text": "Your score on Extraversion is low, indicating you are introverted, reserved, and quiet. You enjoy solitude and solitary activities. Your socialization tends to be restricted to a few close friends."
+            },
+            {
+              "score": "neutral",
+              "text": "Your score on Extraversion is average, indicating you are neither a subdued loner nor a jovial chatterbox. You enjoy time with others but also time alone."
+            },
+            {
+              "score": "high",
+              "text": "Your score on Extraversion is high, indicating you are sociable, outgoing, energetic, and lively. You prefer to be around people much of the time."
+            }
+          ],
+          "facets": [
+            {
+              "facet": 1,
+              "title": "Friendliness",
+              "text": "Friendly people genuinely like other people and openly demonstrate positive feelings toward others. They make friends quickly and it is easy for them to form close, intimate relationships. Low scorers on Friendliness are not necessarily cold and hostile, but they do not reach out to others and are perceived as distant and reserved."
+            },
+            {
+              "facet": 2,
+              "title": "Gregariousness",
+              "text": "Gregarious people find the company of others pleasantly stimulating and rewarding. They enjoy the excitement of crowds. Low scorers tend to feel overwhelmed by, and therefore actively avoid, large crowds. They do not necessarily dislike being with people sometimes, but their need for privacy and time to themselves is much greater than for individuals who score high on this scale."
+            },
+            {
+              "facet": 3,
+              "title": "Assertiveness",
+              "text": "High scorers Assertiveness like to speak out, take charge, and direct the activities of others. They tend to be leaders in groups. Low scorers tend not to talk much and let others control the activities of groups."
+            },
+            {
+              "facet": 4,
+              "title": "Activity Level",
+              "text": "Active individuals lead fast-paced, busy lives. They move about quickly, energetically, and vigorously, and they are involved in many activities. People who score low on this scale follow a slower and more leisurely, relaxed pace."
+            },
+            {
+              "facet": 5,
+              "title": "Excitement-Seeking",
+              "text": "High scorers on this scale are easily bored without high levels of stimulation. They love bright lights and hustle and bustle. They are likely to take risks and seek thrills. Low scorers are overwhelmed by noise and commotion and are adverse to thrill-seeking."
+            },
+            {
+              "facet": 6,
+              "title": "Cheerfulness",
+              "text": "This scale measures positive mood and feelings, not negative emotions (which are a part of the Neuroticism domain). Persons who score high on this scale typically experience a range of positive feelings, including happiness, enthusiasm, optimism, and joy. Low scorers are not as prone to such energetic, high spirits."
+            }
+          ]
+        },
+
+        {
+          "domain": "N",
+          "title": "Neuroticism",
+          "shortDescription": "Neuroticism refers to the tendency to experience negative feelings.",
+          "description": "Freud originally used the term neurosis to describe a condition marked by mental distress, emotional suffering, and an inability to cope effectively with the normal demands of life. He suggested that everyone shows some signs of neurosis, but that we differ in our degree of suffering and our specific symptoms of distress. Today neuroticism refers to the tendency to experience negative feelings. <br /><br />Those who score high on Neuroticism may experience primarily one specific negative feeling such as anxiety, anger, or depression, but are likely to experience several of these emotions. <br /><br />People high in neuroticism are emotionally reactive. They respond emotionally to events that would not affect most people, and their reactions tend to be more intense than normal. They are more likely to interpret ordinary situations as threatening, and minor frustrations as hopelessly difficult. <br /><br />Their negative emotional reactions tend to persist for unusually long periods of time, which means they are often in a bad mood. These problems in emotional regulation can diminish a neurotic's ability to think clearly, make decisions, and cope effectively with stress.",
+          "results": [
+            {
+              "score": "low",
+              "text": "Your score on Neuroticism is low, indicating that you are exceptionally calm, composed and unflappable. You do not react with intense emotions, even to situations that most people would describe as stressful."
+            },
+            {
+              "score": "neutral",
+              "text": "Your score on Neuroticism is average, indicating that your level of emotional reactivity is typical of the general population. Stressful and frustrating situations are somewhat upsetting to you, but you are generally able to get over these feelings and cope with these situations."
+            },
+            {
+              "score": "high",
+              "text": "Your score on Neuroticism is high, indicating that you are easily upset, even by what most people consider the normal demands of living. People consider you to be sensitive and emotional."
+            }
+          ],
+          "facets": [
+            {
+              "facet": 1,
+              "title": "Anxiety",
+              "text": "The \"fight-or-flight\" system of the brain of anxious individuals is too easily and too often engaged. Therefore, people who are high in anxiety often feel like something dangerous is about to happen. They may be afraid of specific situations or be just generally fearful. They feel tense, jittery, and nervous. Persons low in Anxiety are generally calm and fearless."
+            },
+            {
+              "facet": 2,
+              "title": "Anger",
+              "text": "Persons who score high in Anger feel enraged when things do not go their way. They are sensitive about being treated fairly and feel resentful and bitter when they feel they are being cheated. This scale measures the tendency to feel angry; whether or not the person expresses annoyance and hostility depends on the individual's level on Agreeableness. Low scorers do not get angry often or easily."
+            },
+            {
+              "facet": 3,
+              "title": "Depression",
+              "text": "This scale measures the tendency to feel sad, dejected, and discouraged. High scorers lack energy and have difficulty initiating activities. Low scorers tend to be free from these depressive feelings."
+            },
+            {
+              "facet": 4,
+              "title": "Self-Consciousness",
+              "text": "Self-conscious individuals are sensitive about what others think of them. Their concern about rejection and ridicule cause them to feel shy and uncomfortable around others. They are easily embarrassed and often feel ashamed. Their fears that others will criticize or make fun of them are exaggerated and unrealistic, but their awkwardness and discomfort may make these fears a self-fulfilling prophecy. Low scorers, in contrast, do not suffer from the mistaken impression that everyone is watching and judging them. They do not feel nervous in social situations."
+            },
+            {
+              "facet": 5,
+              "title": "Immoderation",
+              "text": "Immoderate individuals feel strong cravings and urges that they have difficulty resisting. They tend to be oriented toward short-term pleasures and rewards rather than long-term consequences. Low scorers do not experience strong, irresistible cravings and consequently do not find themselves tempted to overindulge."
+            },
+            {
+              "facet": 6,
+              "title": "Vulnerability",
+              "text": "High scorers on Vulnerability experience panic, confusion, and helplessness when under pressure or stress. Low scorers feel more poised, confident, and clear-thinking when stressed."
+            }
+          ]
+        },
+
+        {
+          "domain": "O",
+          "title": "Openness To Experience",
+          "shortDescription": "Openness to Experience describes a dimension of cognitive style that distinguishes imaginative, creative people from down-to-earth, conventional people.",
+          "description": "Open people are intellectually curious, appreciative of art, and sensitive to beauty. They tend to be, compared to closed people, more aware of their feelings. They tend to think and act in individualistic and nonconforming ways. Intellectuals typically score high on Openness to Experience; consequently, this factor has also been called Culture or Intellect. <br /><br />Nonetheless, Intellect is probably best regarded as one aspect of openness to experience. Scores on Openness to Experience are only modestly related to years of education and scores on standard intelligent tests. <br /><br />Another characteristic of the open cognitive style is a facility for thinking in symbols and abstractions far removed from concrete experience. Depending on the individual's specific intellectual abilities, this symbolic cognition may take the form of mathematical, logical, or geometric thinking, artistic and metaphorical use of language, music composition or performance, or one of the many visual or performing arts. <br /><br />People with low scores on openness to experience tend to have narrow, common interests. They prefer the plain, straightforward, and obvious over the complex, ambiguous, and subtle. They may regard the arts and sciences with suspicion, regarding these endeavors as abstruse or of no practical use. Closed people prefer familiarity over novelty; they are conservative and resistant to change. <br /><br />Openness is often presented as healthier or more mature by psychologists, who are often themselves open to experience. However, open and closed styles of thinking are useful in different environments. The intellectual style of the open person may serve a professor well, but research has shown that closed thinking is related to superior job performance in police work, sales, and a number of service occupations.",
+          "results": [
+            {
+              "score": "low",
+              "text": "Your score on Openness to Experience is low, indicating you like to think in plain and simple terms. Others describe you as down-to-earth, practical, and conservative."
+            },
+            {
+              "score": "neutral",
+              "text": "Your score on Openness to Experience is average, indicating you enjoy tradition but are willing to try new things. Your thinking is neither simple nor complex. To others you appear to be a well-educated person but not an intellectual."
+            },
+            {
+              "score": "high",
+              "text": "Your score on Openness to Experience is high, indicating you enjoy novelty, variety, and change. You are curious, imaginative, and creative."
+            }
+          ],
+          "facets": [
+            {
+              "facet": 1,
+              "title": "Imagination",
+              "text": "To imaginative individuals, the real world is often too plain and ordinary. High scorers on this scale use fantasy as a way of creating a richer, more interesting world. Low scorers are on this scale are more oriented to facts than fantasy."
+            },
+            {
+              "facet": 2,
+              "title": "Artistic Interests",
+              "text": "High scorers on this scale love beauty, both in art and in nature. They become easily involved and absorbed in artistic and natural events. They are not necessarily artistically trained nor talented, although many will be. The defining features of this scale are interest in, and appreciation of natural and artificial beauty. Low scorers lack aesthetic sensitivity and interest in the arts."
+            },
+            {
+              "facet": 3,
+              "title": "Emotionality",
+              "text": "Persons high on Emotionality have good access to and awareness of their own feelings. Low scorers are less aware of their feelings and tend not to express their emotions openly."
+            },
+            {
+              "facet": 4,
+              "title": "Adventurousness",
+              "text": "High scorers on adventurousness are eager to try new activities, travel to foreign lands, and experience different things. They find familiarity and routine boring, and will take a new route home just because it is different. Low scorers tend to feel uncomfortable with change and prefer familiar routines."
+            },
+            {
+              "facet": 5,
+              "title": "Intellect",
+              "text": "Intellect and artistic interests are the two most important, central aspects of openness to experience. High scorers on Intellect love to play with ideas. They are open-minded to new and unusual ideas, and like to debate intellectual issues. They enjoy riddles, puzzles, and brain teasers. Low scorers on Intellect prefer dealing with either people or things rather than ideas. They regard intellectual exercises as a waste of time. Intellect should not be equated with intelligence. Intellect is an intellectual style, not an intellectual ability, although high scorers on Intellect score slightly higher than low-Intellect individuals on standardized intelligence tests."
+            },
+            {
+              "facet": 6,
+              "title": "Liberalism",
+              "text": "Psychological liberalism refers to a readiness to challenge authority, convention, and traditional values. In its most extreme form, psychological liberalism can even represent outright hostility toward rules, sympathy for law-breakers, and love of ambiguity, chaos, and disorder. Psychological conservatives prefer the security and stability brought by conformity to tradition. Psychological liberalism and conservatism are not identical to political affiliation, but certainly incline individuals toward certain political parties."
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "type": "OCEAN",
+          "domains": "Exploratory, Organized, Extraverted, Compassionate, Sensitive",
+          "title": "The Sensitive Visionary",
+          "desc": "Creative and forward-thinking while maintaining structure and organization. Sociable and deeply empathetic, but can be emotionally reactive to criticism. Excels at innovative team leadership but may struggle with stress management."
+        },
+        {
+          "type": "OCEAn",
+          "domains": "Exploratory, Organized, Extraverted, Compassionate, Resilient",
+          "title": "The Dynamic Achiever",
+          "desc": "Combines creativity with disciplined execution. Socially confident and kind-hearted with emotional stability. Natural leaders who inspire others while remaining adaptable under pressure. Excel in roles requiring innovation, coordination, and people skills."
+        },
+        {
+          "type": "OCEaN",
+          "domains": "Exploratory, Organized, Extraverted, Independent, Sensitive",
+          "title": "The Anxious Organizer",
+          "desc": "Innovative and structured with social confidence. Direct in communication and goal-focused. Although emotionally sensitive, they push themselves to achieve ambitious targets. May struggle with criticism despite outward confidence."
+        },
+        {
+          "type": "OCEan",
+          "domains": "Exploratory, Organized, Extraverted, Independent, Resilient",
+          "title": "The Confident Director",
+          "desc": "Visionary leaders with exceptional execution abilities. Socially dominant and emotionally stable. Make decisive, sometimes tough decisions without being swayed by emotions. Natural entrepreneurs and executives who drive innovation."
+        },
+        {
+          "type": "OCeAN",
+          "domains": "Exploratory, Organized, Introverted, Compassionate, Sensitive",
+          "title": "The Sensitive Architect",
+          "desc": "Thoughtful innovators who prefer working behind the scenes. Combine creative thinking with systematic approaches. Kind-hearted but reserved, they may overthink social interactions. Excel in roles requiring deep, meaningful work."
+        },
+        {
+          "type": "OCeAn",
+          "domains": "Exploratory, Organized, Introverted, Compassionate, Resilient",
+          "title": "The Methodical Visionary",
+          "desc": "Quietly innovative with strong follow-through. Reserved but deeply caring. Their emotional stability helps them pursue long-term creative projects without being discouraged. Make excellent researchers, writers, and specialized experts."
+        },
+        {
+          "type": "OCeaN",
+          "domains": "Exploratory, Organized, Introverted, Independent, Sensitive",
+          "title": "The Focused Innovator",
+          "desc": "Creative thinkers who value structure and independence. Reserved and analytical, they may be emotionally sensitive to feedback about their work. Excel in specialized technical or creative fields where they can work autonomously."
+        },
+        {
+          "type": "OCean",
+          "domains": "Exploratory, Organized, Introverted, Independent, Resilient",
+          "title": "The Strategic Specialist",
+          "desc": "Independent visionaries with disciplined execution skills. Reserved but confident in their abilities. Their emotional resilience allows them to pursue unconventional ideas despite criticism. Natural researchers and specialized experts."
+        },
+        {
+          "type": "OcEAN",
+          "domains": "Exploratory, Flexible, Extraverted, Compassionate, Sensitive",
+          "title": "The Charismatic Free Spirit",
+          "desc": "Spontaneous creatives who thrive on social connection. Adaptable and empathetic but can be emotionally reactive. Natural entertainers and inspiring communicators who may struggle with follow-through and emotional regulation."
+        },
+        {
+          "type": "OcEAn",
+          "domains": "Exploratory, Flexible, Extraverted, Compassionate, Resilient",
+          "title": "The Inspiring Connector",
+          "desc": "Creative, adaptable, and socially magnetic. Their emotional stability makes them excellent at bringing people together around innovative ideas. Natural networkers and facilitators who inspire others while remaining levelheaded."
+        },
+
+        {
+          "type": "OcEaN",
+          "domains": "Exploratory, Flexible, Extraverted, Independent, Sensitive",
+          "title": "The Bold Experimenter",
+          "desc": "Innovative risk-takers with strong social presence. Adaptable and direct in their approach. Their emotional sensitivity gives them creative insight, but they may take criticism personally despite outward confidence."
+        },
+        {
+          "type": "OcEan",
+          "domains": "Exploratory, Flexible, Extraverted, Independent, Resilient",
+          "title": "The Charismatic Pioneer",
+          "desc": "Creative trailblazers with social magnetism and emotional stability. Adaptable and direct, they're natural entrepreneurs who thrive on change and challenge. Excel at mobilizing others around innovative visions without being deterred by obstacles."
+        },
+        {
+          "type": "OceAN",
+          "domains": "Exploratory, Flexible, Introverted, Compassionate, Sensitive",
+          "title": "The Thoughtful Dreamer",
+          "desc": "Creative and adaptable with a rich inner world. Reserved but deeply empathetic. Their emotional sensitivity enhances their creative insight but may lead to overthinking. Excel in artistic pursuits and roles requiring depth of understanding."
+        },
+        {
+          "type": "OceAn",
+          "domains": "Exploratory, Flexible, Introverted, Compassionate, Resilient",
+          "title": "The Gentle Innovator",
+          "desc": "Quietly creative and adaptable while maintaining inner calm. Reserved but caring, they bring fresh perspectives without imposing them on others. Their emotional stability allows them to navigate uncertainty while remaining centered."
+        },
+        {
+          "type": "OceaN",
+          "domains": "Exploratory, Flexible, Introverted, Independent, Sensitive",
+          "title": "The Independent Visionary",
+          "desc": "Creative free-thinkers who value autonomy. Reserved and analytical with emotional depth. May be sensitive to how their unconventional ideas are received. Excel in specialized creative fields where originality is valued."
+        },
+        {
+          "type": "Ocean",
+          "domains": "Exploratory, Flexible, Introverted, Independent, Resilient",
+          "title": "The Calm Explorer",
+          "desc": "Independent, adaptable thinkers with emotional stability. Reserved but confident in their unique perspective. Their resilience allows them to pursue unconventional paths without seeking external validation. Natural philosophers and innovators."
+        },
+        {
+          "type": "oCEAN",
+          "domains": "Practical, Organized, Extraverted, Compassionate, Sensitive",
+          "title": "The Reliable Host",
+          "desc": "Tradition-minded socialites with strong organizational skills. Deeply caring and attentive to others' emotional needs. May worry about social harmony. Excel in community leadership, hospitality, and roles requiring attention to detail and social coordination."
+        },
+        {
+          "type": "oCEAn",
+          "domains": "Practical, Organized, Extraverted, Compassionate, Resilient",
+          "title": "The Steadfast Connector",
+          "desc": "Grounded, structured individuals with strong social skills and emotional stability. Practical helpers who create reliable systems that benefit others. Excel in team management, community organization, and service-oriented leadership."
+        },
+        {
+          "type": "oCEaN",
+          "domains": "Practical, Organized, Extraverted, Independent, Sensitive",
+          "title": "The Assertive Manager",
+          "desc": "Practical administrators with social confidence and directness. Oriented toward tangible results while remaining aware of impact. May be sensitive to criticism despite outward confidence. Natural leaders in traditional business environments."
+        },
+        {
+          "type": "oCEan",
+          "domains": "Practical, Organized, Extraverted, Independent, Resilient",
+          "title": "The Efficient Director",
+          "desc": "Pragmatic, structured leaders with social dominance and emotional stability. Direct and results-focused without being swayed by emotions. Excel in executive roles requiring firm decision-making and traditional approaches."
+        },
+
+        {
+          "type": "oCeAN",
+          "domains": "Practical, Organized, Introverted, Compassionate, Sensitive",
+          "title": "The Dedicated Supporter",
+          "desc": "Detail-oriented traditionalists with deep empathy. Reserved but deeply caring, they create systems to support others. May worry about getting things perfectly right. Excel in behind-the-scenes roles requiring consistency and care."
+        },
+        {
+          "type": "oCeAn",
+          "domains": "Practical, Organized, Introverted, Compassionate, Resilient",
+          "title": "The Steadfast Guardian",
+          "desc": "Practical, methodical individuals who quietly support others. Reserved but reliable, they combine emotional stability with genuine care. Create sustainable systems that benefit others without seeking recognition."
+        },
+        {
+          "type": "oCeaN",
+          "domains": "Practical, Organized, Introverted, Independent, Sensitive",
+          "title": "The Meticulous Specialist",
+          "desc": "Detail-focused individuals who value structure and autonomy. Reserved and analytical, they may be sensitive to feedback about their work. Excel in specialized technical fields requiring precision and established methodologies."
+        },
+        {
+          "type": "oCean",
+          "domains": "Practical, Organized, Introverted, Independent, Resilient",
+          "title": "The Pragmatic Expert",
+          "desc": "Methodical specialists with emotional stability. Reserved but confident in their established expertise. Their resilience allows them to maintain high standards without being rattled by setbacks. Excel in technical fields requiring precision."
+        },
+        {
+          "type": "ocEAN",
+          "domains": "Practical, Flexible, Extraverted, Compassionate, Sensitive",
+          "title": "The Adaptable Helper",
+          "desc": "Socially-oriented traditionalists who adapt to others' needs. Responsive and empathetic, they may worry about social harmony. Their flexibility and practical nature make them excellent in supportive roles requiring situational adaptation."
+        },
+        {
+          "type": "ocEAn",
+          "domains": "Practical, Flexible, Extraverted, Compassionate, Resilient",
+          "title": "The Easygoing Facilitator",
+          "desc": "Practical, adaptive individuals with social warmth and emotional balance. Their combination of flexibility, groundedness and social skills makes them excellent mediators and team players who help groups navigate challenges."
+        },
+        {
+          "type": "ocEaN",
+          "domains": "Practical, Flexible, Extraverted, Independent, Sensitive",
+          "title": "The Practical Negotiator",
+          "desc": "Adaptable pragmatists with social confidence. Direct but responsive to situational needs. May be sensitive to how their directness affects others despite outward confidence. Excel in sales, negotiation, and practical problem-solving."
+        },
+        {
+          "type": "ocEan",
+          "domains": "Practical, Flexible, Extraverted, Independent, Resilient",
+          "title": "The Flexible Operator",
+          "desc": "Pragmatic adaptors with social confidence and emotional stability. Direct and responsive to immediate needs without being thrown by uncertainty. Excel in crisis management, sales, and roles requiring quick, practical decision-making."
+        },
+        {
+          "type": "oceAN",
+          "domains": "Practical, Flexible, Introverted, Compassionate, Sensitive",
+          "title": "The Gentle Realist",
+          "desc": "Adaptable traditionalists with a caring nature. Reserved but deeply empathetic, they respond to others' needs without imposing structure. May be emotionally affected by others' struggles. Excel in one-on-one supportive roles."
+        },
+        {
+          "type": "oceAn",
+          "domains": "Practical, Flexible, Introverted, Compassionate, Resilient",
+          "title": "The Quiet Adapter",
+          "desc": "Grounded, adaptable individuals with emotional stability. Reserved but caring, they bring a calming presence to changing situations. Their practicality and flexibility make them reliable support people who don't get flustered."
+        },
+        {
+          "type": "oceaN",
+          "domains": "Practical, Flexible, Introverted, Independent, Sensitive",
+          "title": "The Independent Pragmatist",
+          "desc": "Practical problem-solvers who value autonomy and adaptability. Reserved and analytical, they respond to immediate needs without rigid systems. May be sensitive to criticism despite their independence. Excel in specialized troubleshooting roles."
+        },
+        {
+          "type": "ocean",
+          "domains": "Practical, Flexible, Introverted, Independent, Resilient",
+          "title": "The Calm Realist",
+          "desc": "Grounded, adaptable individuals with emotional stability. Reserved and self-sufficient, they respond pragmatically to situations as they arise. Their combination of flexibility and resilience makes them excellent at handling uncertainty."
+        }
+      ]
+    },
+
+    "ru": {
+      "domains": [
+        {
+          "domain": "A",
+          "title": "Доброжелательность",
+          "shortDescription": "Доброжелательность отражает индивидуальные различия в стремлении к сотрудничеству и социальной гармонии. Доброжелательные люди ценят хорошие отношения с окружающими.",
+          "description": "Они внимательны, дружелюбны, щедры, готовы помочь и идти на компромиссы. Доброжелательные люди также имеют оптимистичный взгляд на человеческую природу. Они считают, что люди в основном честны, порядочны и заслуживают доверия. <br /><br /> Недоброжелательные люди ставят личные интересы выше хороших отношений с окружающими. Они, как правило, не заботятся о благополучии других и редко идут на уступки. Их скептицизм относительно мотивов окружающих может делать их подозрительными, недружелюбными и несговорчивыми. <br /><br /> Доброжелательность способствует популярности. Доброжелательных людей любят больше, чем недоброжелательных. Однако в ситуациях, требующих жесткости и объективных решений, доброжелательность может быть недостатком. Недоброжелательные люди могут быть отличными учеными, критиками или солдатами.",
+          "results": [
+            {
+              "score": "low",
+              "text": "Ваш уровень доброжелательности низкий, что указывает на меньшую заботу о нуждах других людей по сравнению с вашими собственными. Люди воспринимают вас как жесткого, критичного и бескомпромиссного человека."
+            },
+            {
+              "score": "neutral",
+              "text": "Ваш уровень доброжелательности средний, что означает, что вы проявляете некоторую заботу о нуждах других, но в целом не склонны жертвовать собой ради них."
+            },
+            {
+              "score": "high",
+              "text": "Ваш высокий уровень доброжелательности указывает на сильную заинтересованность в благополучии окружающих. Вы приятны в общении, сочувственны и готовы к сотрудничеству."
+            }
+          ],
+          "facets": [
+            {
+              "facet": 1,
+              "title": "Доверие",
+              "text": "Человек с высоким доверием полагает, что большинство людей честны и имеют добрые намерения. Люди с низким доверием считают окружающих эгоистичными, коварными и потенциально опасными."
+            },
+            {
+              "facet": 2,
+              "title": "Моральность",
+              "text": "Люди с высоким уровнем моральности считают, что нет необходимости в притворстве или манипуляциях при общении с окружающими, поэтому они откровенны и искренни. Люди с низким уровнем моральности полагают, что определенная степень обмана в социальных отношениях неизбежна. Их воспринимают как менее открытых, но это не значит, что они аморальны."
+            },
+            {
+              "facet": 3,
+              "title": "Альтруизм",
+              "text": "Альтруисты получают удовольствие от помощи другим. Они готовы поддерживать нуждающихся и воспринимают помощь как самореализацию, а не самопожертвование. Люди с низким уровнем альтруизма не испытывают особого желания помогать другим, воспринимая просьбы о помощи как обременительные."
+            },
+            {
+              "facet": 4,
+              "title": "Сотрудничество",
+              "text": "Люди с высоким уровнем сотрудничества избегают конфликтов и готовы пойти на компромисс ради мирных отношений. Люди с низким уровнем сотрудничества склонны запугивать окружающих, чтобы добиться своего."
+            },
+            {
+              "facet": 5,
+              "title": "Скромность",
+              "text": "Скромные люди не любят заявлять, что они лучше других. Иногда это связано с низкой самооценкой, но даже уверенные в себе люди могут находить хвастовство неуместным. Те, кто охотно описывает себя как превосходящих других, часто воспринимаются как высокомерные."
+            },
+            {
+              "facet": 6,
+              "title": "Сочувствие",
+              "text": "Люди с высоким уровнем сочувствия чувствительны к страданиям окружающих и легко испытывают сострадание. Люди с низким уровнем сочувствия меньше подвержены эмоциям других и склонны делать объективные суждения, основываясь на разуме, а не на эмоциях."
+            }
+          ]
+        },
+        {
+          "domain": "C",
+          "title": "Добросовестность",
+          "shortDescription": "Добросовестность связана с тем, как мы контролируем, регулируем и направляем свои импульсы.",
+          "description": "Импульсы не являются изначально плохими; иногда нехватка времени требует мгновенного решения, и следование первому импульсу может быть эффективным. Кроме того, в моменты отдыха, а не работы, спонтанность и импульсивность могут приносить удовольствие. Импульсивных людей окружающие могут воспринимать как ярких, веселых и эксцентричных личностей. <br /><br /> Тем не менее, следование импульсам может привести к проблемам. Некоторые импульсы являются антисоциальными. Неконтролируемые антисоциальные поступки не только вредят окружающим, но и могут привести к ответной реакции против их совершителя. Еще одна проблема заключается в том, что импульсивные поступки часто приносят немедленное удовлетворение, но имеют нежелательные долгосрочные последствия. Например, чрезмерное общение может привести к увольнению с работы, сказанное в порыве гнева оскорбление – к разрыву важного отношения, а употребление наркотиков ради удовольствия – к разрушению здоровья. <br /><br /> Импульсивное поведение, даже если оно не приводит к серьезным последствиям, снижает эффективность человека. Следование импульсам не позволяет рассмотреть альтернативные варианты действий, среди которых могли быть более мудрые решения. Также импульсивность мешает последовательному выполнению задач, требующих организованного подхода. Достижения импульсивных людей, как правило, малы, хаотичны и непоследовательны. <br /><br /> Отличительная черта интеллекта, то, что потенциально отличает людей от более ранних форм жизни, – это способность обдумывать последствия своих поступков перед их совершением. Интеллектуальная деятельность включает в себя постановку долгосрочных целей, организацию и планирование их достижения, а также настойчивость в их реализации, несмотря на кратковременные импульсы. Идея о том, что интеллект включает в себя контроль импульсов, хорошо отражена в понятии благоразумия, которое является альтернативным названием для фактора Добросовестности. Благоразумие означает как мудрость, так и осторожность. <br /><br/> Люди с высоким уровнем добросовестности воспринимаются окружающими как интеллектуальные и надежные. Преимущества высокой добросовестности очевидны: такие люди избегают проблем и добиваются успеха благодаря целенаправленному планированию и настойчивости. Их также ценят за надежность. Однако они могут быть чрезмерно перфекционистичными и трудоголиками. К тому же, чрезмерно добросовестные люди могут казаться скучными и чопорными. <br /><br /> Людей с низким уровнем добросовестности можно критиковать за ненадежность, отсутствие амбиций и неспособность следовать правилам. Однако они чаще наслаждаются мимолетными удовольствиями и никогда не будут казаться чопорными.",
+          "results": [
+            {
+              "score": "low",
+              "text": "Ваш уровень добросовестности низкий, что означает, что вы предпочитаете жить моментом и делать то, что приятно в данный момент. Ваша работа, как правило, небрежна и неорганизованна."
+            },
+            {
+              "score": "neutral",
+              "text": "Ваш уровень добросовестности средний. Это означает, что вы достаточно надежны, организованны и способны к самоконтролю."
+            },
+            {
+              "score": "high",
+              "text": "Ваш уровень добросовестности высокий. Это означает, что вы ставите четкие цели и упорно их добиваетесь. Окружающие считают вас надежным и трудолюбивым человеком."
+            }
+          ],
+          "facets": [
+            {
+              "facet": 1,
+              "title": "Самоэффективность",
+              "text": "Самоэффективность отражает уверенность человека в своих способностях. Люди с высокими показателями верят, что обладают достаточным интеллектом (здравым смыслом), мотивацией и самоконтролем для достижения успеха. Люди с низкими показателями не чувствуют себя эффективными и могут считать, что не контролируют свою жизнь."
+            },
+            {
+              "facet": 2,
+              "title": "Организованность",
+              "text": "Люди с высокими показателями организованности отличаются хорошей упорядоченностью. Они предпочитают жить по распорядку, следовать графикам, составлять списки и планировать. Люди с низкими показателями, напротив, склонны к хаосу и неорганизованности."
+            },
+            {
+              "facet": 3,
+              "title": "Долг",
+              "text": "Этот аспект отражает силу чувства долга и ответственности. Люди с высокими показателями имеют сильное чувство морального долга. Люди с низкими показателями считают контракты, правила и нормативы чрезмерно ограничивающими. Их могут воспринимать как ненадежных или даже безответственных."
+            },
+            {
+              "facet": 4,
+              "title": "Стремление к достижениям",
+              "text": "Люди с высокими показателями стремления к достижениям настойчиво добиваются успеха. Их желание быть признанными успешными помогает им следовать своим амбициозным целям. Они часто обладают четким направлением в жизни, но слишком высокие показатели могут свидетельствовать о чрезмерной зацикленности на работе. Люди с низкими показателями довольствуются минимальными усилиями и могут восприниматься как ленивые."
+            },
+            {
+              "facet": 5,
+              "title": "Самодисциплина",
+              "text": "Самодисциплина, или сила воли, – это способность упорно выполнять трудные или неприятные задачи до их завершения. Люди с высокой самодисциплиной могут преодолевать нежелание начинать работу и сохранять концентрацию, несмотря на отвлекающие факторы. Люди с низкой самодисциплиной склонны к прокрастинации и часто не доводят начатое до конца, даже если очень этого хотят."
+            },
+            {
+              "facet": 6,
+              "title": "Осторожность",
+              "text": "Осторожность отражает склонность тщательно обдумывать возможные последствия перед принятием решений. Люди с высокими показателями осторожности не торопятся с решениями. Люди с низкими показателями, напротив, часто говорят или делают первое, что приходит им в голову, не взвешивая альтернативы и их возможные последствия."
+            }
+          ]
+        },
+        {
+          "domain": "E",
+          "title": "Экстраверсия",
+          "shortDescription": "Экстраверсия характеризуется выраженной вовлеченностью во внешний мир.",
+          "description": "Экстраверты любят находиться среди людей, полны энергии и часто испытывают положительные эмоции. Они, как правило, энтузиасты, ориентированные на действие, и с готовностью говорят «Да!» или «Поехали!» в ответ на возможности для приключений. В группах они любят говорить, утверждать свое мнение и привлекать внимание к себе. <br /><br />Интроверты не обладают такой же жизнерадостностью, энергией и активностью, как экстраверты. Они, как правило, спокойные, сдержанные, вдумчивые и менее вовлеченные в социальную жизнь. Их низкая социальная активность не должна интерпретироваться как застенчивость или депрессия; интроверту просто требуется меньше стимуляции, чем экстраверту, и он предпочитает одиночество. <br /><br /> Независимость и замкнутость интроверта иногда ошибочно воспринимаются как недружелюбие или высокомерие. Однако на самом деле интроверт, обладающий высоким уровнем доброжелательности, сам не ищет общения, но будет очень приятен в общении, если к нему обратиться.",
+          "results": [
+            {
+              "score": "low",
+              "text": "Ваш уровень экстраверсии низкий, что означает, что вы интроверт, сдержанный и тихий. Вы наслаждаетесь одиночеством и индивидуальными занятиями. Ваше общение ограничено небольшим кругом близких друзей."
+            },
+            {
+              "score": "neutral",
+              "text": "Ваш уровень экстраверсии средний, что означает, что вы не являетесь ни замкнутым одиночкой, ни болтливым весельчаком. Вы одинаково цените как время, проведенное с другими, так и уединение."
+            },
+            {
+              "score": "high",
+              "text": "Ваш уровень экстраверсии высокий, что означает, что вы общительны, открыты, энергичны и жизнерадостны. Вы предпочитаете проводить время среди людей."
+            }
+          ],
+          "facets": [
+            {
+              "facet": 1,
+              "title": "Дружелюбие",
+              "text": "Дружелюбные люди искренне любят других людей и открыто выражают свои положительные чувства к ним. Они легко заводят друзей и им просто устанавливать тесные, доверительные отношения. Люди с низкими показателями по этому параметру не обязательно холодны и враждебны, но они не стремятся к общению и воспринимаются как отстраненные и сдержанные."
+            },
+            {
+              "facet": 2,
+              "title": "Общительность",
+              "text": "Общительные люди находят компанию других людей приятной и стимулирующей. Им нравится оживленная атмосфера и толпы. Люди с низкими показателями по этому параметру чувствуют себя подавленными в больших группах, поэтому сознательно их избегают. Это не означает, что они не любят компанию, но их потребность в уединении и личном пространстве выше, чем у экстравертов."
+            },
+            {
+              "facet": 3,
+              "title": "Напористость",
+              "text": "Люди с высокой напористостью любят высказываться, брать на себя лидерство и направлять действия других. Они часто становятся лидерами в группах. Люди с низкими показателями по этому параметру, напротив, не склонны к активным высказываниям и позволяют другим управлять ситуацией."
+            },
+            {
+              "facet": 4,
+              "title": "Активность",
+              "text": "Активные люди ведут насыщенную, динамичную жизнь. Они быстро двигаются, энергичны и вовлечены в множество дел. Люди с низкими показателями по этому параметру предпочитают более медленный, размеренный и расслабленный ритм жизни."
+            },
+            {
+              "facet": 5,
+              "title": "Жажда приключений",
+              "text": "Люди с высокими показателями по этому параметру легко скучают без сильных стимулов. Они любят яркие огни, оживленные места и стремятся к острым ощущениям. Люди с низкими показателями по этому параметру чувствуют себя перегруженными в шумной и суетной обстановке и не склонны искать острых ощущений."
+            },
+            {
+              "facet": 6,
+              "title": "Жизнерадостность",
+              "text": "Этот параметр измеряет уровень позитивного настроения и эмоций (но не негативных эмоций, которые относятся к нейротизму). Люди с высокими показателями по этому параметру часто испытывают радость, энтузиазм, оптимизм и счастье. Люди с низкими показателями менее склонны к таким ярким, жизнерадостным переживаниям."
+            }
+          ]
+        },
+        {
+          "domain": "N",
+          "title": "Нейротизм",
+          "shortDescription": "Нейротизм означает склонность испытывать негативные эмоции.",
+          "description": "Фрейд изначально использовал термин «невроз» для описания состояния, характеризующегося психическим напряжением, эмоциональными страданиями и неспособностью эффективно справляться с обычными жизненными трудностями. Он предполагал, что все люди в той или иной степени проявляют признаки невроза, но степень страданий и конкретные симптомы у каждого различны. Сегодня под нейротизмом понимают склонность испытывать негативные эмоции. <br /><br />Люди с высоким уровнем нейротизма могут чаще испытывать такие чувства, как тревожность, гнев или депрессию, а также их сочетание. <br /><br />Такие люди эмоционально реактивны. Они остро реагируют на ситуации, которые большинство людей не сочло бы значимыми, и их эмоции бывают более интенсивными. Они склонны воспринимать обычные ситуации как угрожающие, а незначительные неудачи — как катастрофические. <br /><br />Негативные эмоции у таких людей сохраняются дольше, чем обычно, из-за чего они часто пребывают в плохом настроении. Эти проблемы с эмоциональной регуляцией могут снижать их способность ясно мыслить, принимать решения и эффективно справляться со стрессом.",
+          "results": [
+            {
+              "score": "low",
+              "text": "Ваш уровень нейротизма низкий, что означает, что вы необычайно спокойны, уравновешены и невозмутимы. Вы не реагируете сильными эмоциями даже в стрессовых ситуациях."
+            },
+            {
+              "score": "neutral",
+              "text": "Ваш уровень нейротизма средний, что означает, что ваша эмоциональная реактивность типична для большинства людей. Стрессовые и раздражающие ситуации могут вас беспокоить, но вы, как правило, способны справляться с ними и быстро восстанавливаться."
+            },
+            {
+              "score": "high",
+              "text": "Ваш уровень нейротизма высокий, что означает, что вы легко расстраиваетесь даже из-за обычных жизненных трудностей. Вас считают чувствительным и эмоциональным человеком."
+            }
+          ],
+          "facets": [
+            {
+              "facet": 1,
+              "title": "Тревожность",
+              "text": "У тревожных людей система «бей или беги» слишком легко и часто активируется. Поэтому они часто чувствуют, что им грозит опасность. Они могут бояться конкретных ситуаций или испытывать общее чувство страха. Такие люди напряжены, нервничают и беспокоятся. Люди с низким уровнем тревожности, напротив, обычно спокойны и бесстрашны."
+            },
+            {
+              "facet": 2,
+              "title": "Гнев",
+              "text": "Люди с высоким уровнем гнева раздражаются, когда что-то идет не так, как им хотелось бы. Они чувствительны к справедливости и испытывают обиду и горечь, если считают, что их обманывают. Этот параметр измеряет склонность испытывать гнев, но его выражение зависит от уровня дружелюбия человека. Люди с низкими показателями редко испытывают злость."
+            },
+            {
+              "facet": 3,
+              "title": "Депрессия",
+              "text": "Этот параметр отражает склонность к чувству печали, подавленности и уныния. Люди с высокими показателями испытывают нехватку энергии и трудности с началом деятельности. Люди с низкими показателями, напротив, практически не подвержены таким состояниям."
+            },
+            {
+              "facet": 4,
+              "title": "Застенчивость",
+              "text": "Застенчивые люди беспокоятся о том, что о них подумают другие. Страх быть отвергнутыми или осмеянными делает их скованными и неуверенными в социальных ситуациях. Они легко смущаются и часто испытывают чувство стыда. Их опасения могут быть преувеличенными и нереалистичными, но их поведение может сделать эти страхи самореализующимися. Люди с низкими показателями по этому параметру, напротив, не испытывают беспокойства из-за мнения окружающих и не нервничают в обществе."
+            },
+            {
+              "facet": 5,
+              "title": "Несдержанность",
+              "text": "Несдержанные люди испытывают сильные желания и трудности с их контролем. Они ориентированы на краткосрочные удовольствия, а не на долгосрочные последствия. Люди с низкими показателями по этому параметру не подвержены сильным, неодолимым желаниям и, как правило, не склонны к излишествам."
+            },
+            {
+              "facet": 6,
+              "title": "Уязвимость",
+              "text": "Люди с высоким уровнем уязвимости испытывают панику, замешательство и беспомощность в стрессовых ситуациях. Люди с низкими показателями, напротив, сохраняют самообладание, уверенность и ясность мышления под давлением."
+            }
+          ]
+        },
+        {
+          "domain": "O",
+          "title": "Открытость Опыту",
+          "shortDescription": "Открытость опыту описывает стиль мышления, отличающий творческих людей от приземленных и консервативных.",
+          "description": "Открытые люди интеллектуально любознательны, ценят искусство и чувствительны к красоте. В сравнении с закрытыми людьми, они лучше осознают свои чувства. Они склонны мыслить и действовать индивидуалистично и нестандартно. Интеллектуалы, как правило, набирают высокие баллы по этому параметру, поэтому он также называется Культура или Интеллект. <br /><br />Однако интеллект — это лишь одна из граней открытости опыту. Результаты тестов показывают, что открытость лишь умеренно связана с уровнем образования и IQ. <br /><br />Еще одна характеристика открытого стиля мышления — способность мыслить символами и абстракциями, далекими от конкретного опыта. Это может проявляться в математическом, логическом или геометрическом мышлении, художественном и метафорическом использовании языка, в музыке, визуальном искусстве и театре. <br /><br />Люди с низкими показателями по этому параметру склонны к узким, традиционным интересам. Они предпочитают простое и очевидное, а не сложное и многозначное. Они могут с недоверием относиться к искусству и науке, считая их бесполезными. Такие люди предпочитают стабильность и рутину. <br /><br />Психологи часто описывают открытость как более зрелую и здоровую характеристику, но и закрытый стиль мышления может быть полезен в определенных условиях. Например, консервативные установки связаны с высокой эффективностью в таких сферах, как полиция, продажи и сервисные профессии.",
+          "results": [
+            {
+              "score": "low",
+              "text": "Ваш уровень открытости опыту низкий, что означает, что вы склонны мыслить простыми и понятными категориями. Вас описывают как приземленного, практичного и консервативного человека."
+            },
+            {
+              "score": "neutral",
+              "text": "Ваш уровень открытости опыту средний, что означает, что вы цените традиции, но готовы пробовать новое. Ваш стиль мышления не слишком простой, но и не чрезмерно сложный. Другие воспринимают вас как образованного человека, но не интеллектуала."
+            },
+            {
+              "score": "high",
+              "text": "Ваш уровень открытости опыту высокий, что означает, что вы любите новизну, разнообразие и перемены. Вы любопытны, креативны и обладаете богатым воображением."
+            }
+          ],
+          "facets": [
+            {
+              "facet": 1,
+              "title": "Воображение",
+              "text": "Для людей с развитым воображением реальный мир часто кажется слишком простым и обыденным. Люди с высокими показателями по этой шкале используют фантазию, чтобы создать более богатый и интересный мир. Люди с низкими показателями по этой шкале больше ориентированы на факты, чем на фантазию."
+            },
+            {
+              "facet": 2,
+              "title": "Художественные интересы",
+              "text": "Люди с высокими показателями по этой шкале любят красоту — как в искусстве, так и в природе. Они легко вовлекаются и погружаются в художественные и природные явления. Они не обязательно имеют художественное образование или талант, хотя многие обладают ими. Определяющими характеристиками этой шкалы являются интерес и восприятие естественной и искусственной красоты. Люди с низкими показателями не проявляют чувствительности к эстетике и не интересуются искусством."
+            },
+            {
+              "facet": 3,
+              "title": "Эмоциональность",
+              "text": "Люди с высокими показателями по этой шкале хорошо осознают и понимают свои чувства. Люди с низкими показателями менее осведомлены о своих эмоциях и, как правило, не выражают их открыто."
+            },
+            {
+              "facet": 4,
+              "title": "Любознательность",
+              "text": "Люди с высокими показателями по этой шкале стремятся пробовать новые занятия, путешествовать в дальние страны и получать новый опыт. Они находят привычные вещи и распорядок скучными и могут выбрать новый маршрут домой просто ради разнообразия. Люди с низкими показателями испытывают дискомфорт от перемен и предпочитают привычные рутины."
+            },
+            {
+              "facet": 5,
+              "title": "Интеллект",
+              "text": "Интеллект и художественные интересы — две ключевые составляющие открытости опыту. Люди с высокими показателями по этой шкале любят играть с идеями, открыты для новых и необычных концепций и любят обсуждать интеллектуальные вопросы. Они наслаждаются загадками, головоломками и логическими задачами. Люди с низкими показателями предпочитают взаимодействие с людьми или вещами, а не с абстрактными идеями. Они считают интеллектуальные упражнения пустой тратой времени. Интеллект в данном случае — это стиль мышления, а не уровень умственных способностей, хотя люди с высокими показателями немного лучше справляются со стандартными тестами на интеллект."
+            },
+            {
+              "facet": 6,
+              "title": "Либерализм",
+              "text": "Психологический либерализм подразумевает готовность бросать вызов авторитетам, традициям и установленным нормам. В своей крайней форме он может даже выражаться в открытой враждебности к правилам, сочувствии к нарушителям закона и стремлении к двусмысленности, хаосу и беспорядку. Психологические консерваторы, напротив, предпочитают безопасность и стабильность, которые обеспечивает приверженность традициям. Психологический либерализм и консерватизм не идентичны политической принадлежности, но, безусловно, склоняют людей к определённым политическим взглядам."
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "type": "OCEAN",
+          "domains": "Исследовательский, Организованный, Экстравертный, Сострадательный, Чувствительный",
+          "title": "Чувствительный Визионер",
+          "desc": "Творческий и ориентированный на будущее, но при этом поддерживающий структуру и порядок. Общительный и глубоко эмпатичный, но может эмоционально реагировать на критику. Превосходно справляется с инновационным управлением командой, но может испытывать трудности с управлением стрессом."
+        },
+        {
+          "type": "OCEAn",
+          "domains": "Исследовательский, Организованный, Экстравертный, Сострадательный, Устойчивый",
+          "title": "Динамичный Достигатель",
+          "desc": "Сочетает креативность с дисциплинированным выполнением задач. Социально уверенный и добросердечный, обладает эмоциональной устойчивостью. Прирожденный лидер, вдохновляющий других, оставаясь адаптивным под давлением. Прекрасно справляется с ролями, требующими инноваций, координации и навыков общения."
+        },
+        {
+          "type": "OCEaN",
+          "domains": "Исследовательский, Организованный, Экстравертный, Независимый, Чувствительный",
+          "title": "Тревожный Организатор",
+          "desc": "Инновационный и структурированный с уверенностью в общении. Прямолинеен в коммуникации и ориентирован на цели. Хотя эмоционально чувствителен, стремится к амбициозным достижениям. Может испытывать трудности с критикой, несмотря на внешнюю уверенность."
+        },
+        {
+          "type": "OCEan",
+          "domains": "Исследовательский, Организованный, Экстравертный, Независимый, Устойчивый",
+          "title": "Уверенный Директор",
+          "desc": "Визионерские лидеры с исключительными навыками выполнения задач. Социально доминирующие и эмоционально стабильные. Принимают решительные, порой жесткие решения, не поддаваясь эмоциям. Прирожденные предприниматели и руководители, движущие инновации."
+        },
+        {
+          "type": "OCeAN",
+          "domains": "Исследовательский, Организованный, Интровертный, Сострадательный, Чувствительный",
+          "title": "Чувствительный Архитектор",
+          "desc": "Вдумчивые новаторы, предпочитающие работать за кулисами. Сочетают креативное мышление с системным подходом. Добросердечные, но сдержанные, могут чрезмерно анализировать социальные взаимодействия. Прекрасно справляются с ролями, требующими глубокого и значимого труда."
+        },
+        {
+          "type": "OCeAn",
+          "domains": "Исследовательский, Организованный, Интровертный, Сострадательный, Устойчивый",
+          "title": "Методичный Визионер",
+          "desc": "Тихий новатор с сильной целеустремленностью. Сдержанный, но глубоко заботливый. Его эмоциональная устойчивость позволяет ему преследовать долгосрочные творческие проекты без разочарования. Прекрасно проявляет себя в исследовательской деятельности, письме и узкоспециализированных областях."
+        },
+        {
+          "type": "OCeaN",
+          "domains": "Исследовательский, Организованный, Интровертный, Независимый, Чувствительный",
+          "title": "Сосредоточенный Инноватор",
+          "desc": "Креативные мыслители, ценящие структуру и независимость. Сдержанные и аналитические, могут эмоционально реагировать на критику их работы. Превосходно справляются с узкоспециализированными техническими или творческими задачами, где могут работать автономно."
+        },
+        {
+          "type": "OCean",
+          "domains": "Исследовательский, Организованный, Интровертный, Независимый, Устойчивый",
+          "title": "Стратегический Специалист",
+          "desc": "Независимые визионеры с дисциплинированными навыками выполнения задач. Сдержанные, но уверенные в своих силах. Их эмоциональная устойчивость позволяет им продвигать нетрадиционные идеи, несмотря на критику. Прирожденные исследователи и эксперты в узких областях."
+        },
+        {
+          "type": "OcEAN",
+          "domains": "Исследовательский, Гибкий, Экстравертный, Сострадательный, Чувствительный",
+          "title": "Харизматичный Свободный Дух",
+          "desc": "Спонтанные творцы, процветающие в социальном взаимодействии. Адаптивны и эмпатичны, но могут эмоционально реагировать. Прирожденные артисты и вдохновляющие ораторы, которые могут испытывать трудности с доведением дел до конца и управлением эмоциями."
+        },
+        {
+          "type": "OcEAn",
+          "domains": "Исследовательский, Гибкий, Экстравертный, Сострадательный, Устойчивый",
+          "title": "Вдохновляющий Связующий",
+          "desc": "Творческий, адаптивный и социально харизматичный. Их эмоциональная устойчивость делает их прекрасными объединителями людей вокруг инновационных идей. Прирожденные нетворкеры и фасилитаторы, которые вдохновляют других, оставаясь уравновешенными."
+        },
+
+        {
+          "type": "OcEaN",
+          "domains": "Исследовательский, Гибкий, Экстравертный, Независимый, Чувствительный",
+          "title": "Смелый Экспериментатор",
+          "desc": "Инновационные авантюристы с ярким социальным присутствием. Адаптивные и прямолинейные в своих подходах. Их эмоциональная чувствительность дает им творческое видение, но они могут принимать критику слишком близко к сердцу, несмотря на внешнюю уверенность."
+        },
+        {
+          "type": "OcEan",
+          "domains": "Исследовательский, Гибкий, Экстравертный, Независимый, Устойчивый",
+          "title": "Харизматичный Первопроходец",
+          "desc": "Творческие новаторы с социальной притягательностью и эмоциональной устойчивостью. Адаптивные и прямолинейные, они — прирожденные предприниматели, которые процветают в условиях перемен и вызовов. Превосходно справляются с мобилизацией людей вокруг инновационных идей, не теряя уверенности перед препятствиями."
+        },
+        {
+          "type": "OceAN",
+          "domains": "Исследовательский, Гибкий, Интровертный, Сострадательный, Чувствительный",
+          "title": "Вдумчивый Мечтатель",
+          "desc": "Творческий и адаптивный с богатым внутренним миром. Сдержанный, но глубоко эмпатичный. Их эмоциональная чувствительность усиливает их творческое мышление, но может приводить к излишним размышлениям. Превосходно проявляют себя в искусстве и ролях, требующих глубины понимания."
+        },
+        {
+          "type": "OceAn",
+          "domains": "Исследовательский, Гибкий, Интровертный, Сострадательный, Устойчивый",
+          "title": "Мягкий Инноватор",
+          "desc": "Тихо творческий и адаптивный, сохраняя внутреннее спокойствие. Сдержанный, но заботливый, он предлагает свежие идеи, не навязывая их окружающим. Их эмоциональная устойчивость позволяет им уверенно преодолевать неопределенность."
+        },
+        {
+          "type": "OceaN",
+          "domains": "Исследовательский, Гибкий, Интровертный, Независимый, Чувствительный",
+          "title": "Независимый Визионер",
+          "desc": "Творческие мыслители, ценящие автономию. Сдержанные и аналитические, но с глубокой эмоциональностью. Могут болезненно воспринимать реакцию на их нестандартные идеи. Превосходно проявляют себя в узкоспециализированных творческих сферах, где оригинальность ценится превыше всего."
+        },
+        {
+          "type": "Ocean",
+          "domains": "Исследовательский, Гибкий, Интровертный, Независимый, Устойчивый",
+          "title": "Спокойный Исследователь",
+          "desc": "Независимые, адаптивные мыслители с эмоциональной стабильностью. Сдержанные, но уверенные в своей уникальной точке зрения. Их устойчивость позволяет им следовать нетрадиционным путям, не нуждаясь в внешнем одобрении. Прирожденные философы и инноваторы."
+        },
+        {
+          "type": "oCEAN",
+          "domains": "Практичный, Организованный, Экстравертный, Сострадательный, Чувствительный",
+          "title": "Надежный Хозяин",
+          "desc": "Приверженцы традиций с отличными организационными навыками. Глубоко заботливы и внимательны к эмоциональным потребностям окружающих. Могут беспокоиться о социальной гармонии. Превосходно справляются с лидерством в сообществе, гостеприимством и ролями, требующими внимания к деталям и социальной координации."
+        },
+        {
+          "type": "oCEAn",
+          "domains": "Практичный, Организованный, Экстравертный, Сострадательный, Устойчивый",
+          "title": "Непоколебимый Связующий",
+          "desc": "Устойчивые, структурированные личности с сильными социальными навыками и эмоциональной стабильностью. Практичные помощники, создающие надежные системы на благо других. Превосходно справляются с управлением командами, организацией сообществ и лидерством, ориентированным на помощь."
+        },
+        {
+          "type": "oCEaN",
+          "domains": "Практичный, Организованный, Экстравертный, Независимый, Чувствительный",
+          "title": "Напористый Менеджер",
+          "desc": "Практичные администраторы с социальной уверенностью и прямотой. Ориентированы на ощутимые результаты, при этом учитывают их влияние. Могут быть чувствительны к критике, несмотря на внешнюю уверенность. Прирожденные лидеры в традиционных бизнес-средах."
+        },
+        {
+          "type": "oCEan",
+          "domains": "Практичный, Организованный, Экстравертный, Независимый, Устойчивый",
+          "title": "Эффективный Директор",
+          "desc": "Прагматичные, структурированные лидеры с социальной доминантностью и эмоциональной устойчивостью. Прямолинейны и ориентированы на результат, не поддаваясь эмоциям. Прекрасно справляются с руководящими ролями, требующими твердого принятия решений и традиционного подхода."
+        },
+
+        {
+          "type": "oCeAN",
+          "domains": "Практичный, Организованный, Интровертный, Сострадательный, Чувствительный",
+          "title": "Преданный Поддерживающий",
+          "desc": "Внимательные к деталям традиционалисты с глубокой эмпатией. Сдержанные, но заботливые, они создают системы для поддержки окружающих. Могут беспокоиться о том, чтобы всё было сделано идеально. Превосходно справляются с закулисными ролями, требующими последовательности и заботы."
+        },
+        {
+          "type": "oCeAn",
+          "domains": "Практичный, Организованный, Интровертный, Сострадательный, Устойчивый",
+          "title": "Непоколебимый Опекун",
+          "desc": "Практичные, методичные личности, которые тихо поддерживают других. Сдержанные, но надежные, они сочетают эмоциональную устойчивость с искренней заботой. Создают устойчивые системы, приносящие пользу окружающим, не стремясь к признанию."
+        },
+        {
+          "type": "oCeaN",
+          "domains": "Практичный, Организованный, Интровертный, Независимый, Чувствительный",
+          "title": "Скрупулезный Специалист",
+          "desc": "Сосредоточенные на деталях люди, ценящие структуру и автономию. Сдержанные и аналитичные, они могут остро реагировать на обратную связь о своей работе. Превосходно проявляют себя в специализированных технических областях, требующих точности и устоявшихся методологий."
+        },
+        {
+          "type": "oCean",
+          "domains": "Практичный, Организованный, Интровертный, Независимый, Устойчивый",
+          "title": "Практичный Эксперт",
+          "desc": "Методичные специалисты с эмоциональной стабильностью. Сдержанные, но уверенные в своем опыте. Их устойчивость позволяет им поддерживать высокие стандарты, не поддаваясь стрессу от неудач. Превосходно работают в технических областях, требующих точности."
+        },
+        {
+          "type": "ocEAN",
+          "domains": "Практичный, Гибкий, Экстравертный, Сострадательный, Чувствительный",
+          "title": "Адаптивный Помощник",
+          "desc": "Ориентированные на людей традиционалисты, адаптирующиеся к потребностям окружающих. Чуткие и отзывчивые, могут беспокоиться о социальной гармонии. Их гибкость и практичность делают их превосходными в поддерживающих ролях, требующих ситуативной адаптации."
+        },
+        {
+          "type": "ocEAn",
+          "domains": "Практичный, Гибкий, Экстравертный, Сострадательный, Устойчивый",
+          "title": "Безмятежный Фасилитатор",
+          "desc": "Практичные, адаптивные личности с социальной теплотой и эмоциональным равновесием. Их сочетание гибкости, устойчивости и социальных навыков делает их отличными посредниками и командными игроками, помогающими группам справляться с вызовами."
+        },
+        {
+          "type": "ocEaN",
+          "domains": "Практичный, Гибкий, Экстравертный, Независимый, Чувствительный",
+          "title": "Практичный Переговорщик",
+          "desc": "Адаптивные прагматики с социальной уверенностью. Прямолинейные, но чуткие к ситуативным потребностям. Могут быть чувствительны к тому, как их прямолинейность воспринимается окружающими, несмотря на внешнюю уверенность. Преуспевают в продажах, переговорах и решении практических задач."
+        },
+        {
+          "type": "ocEan",
+          "domains": "Практичный, Гибкий, Экстравертный, Независимый, Устойчивый",
+          "title": "Гибкий Оператор",
+          "desc": "Прагматичные адаптеры с социальной уверенностью и эмоциональной устойчивостью. Прямолинейны и чутко реагируют на текущие нужды, не теряя самообладания перед неопределенностью. Превосходно справляются с управлением кризисами, продажами и ролями, требующими быстрых практических решений."
+        },
+        {
+          "type": "oceAN",
+          "domains": "Практичный, Гибкий, Интровертный, Сострадательный, Чувствительный",
+          "title": "Мягкий Реалист",
+          "desc": "Адаптивные традиционалисты с заботливой натурой. Сдержанные, но глубоко эмпатичные, они откликаются на потребности окружающих, не навязывая жестких рамок. Могут эмоционально переживать чужие трудности. Превосходно проявляют себя в индивидуальных поддерживающих ролях."
+        },
+        {
+          "type": "oceAn",
+          "domains": "Практичный, Гибкий, Интровертный, Сострадательный, Устойчивый",
+          "title": "Тихий Адаптер",
+          "desc": "Устойчивые, адаптивные личности с эмоциональной стабильностью. Сдержанные, но заботливые, они привносят спокойствие в изменяющиеся ситуации. Их практичность и гибкость делают их надежными помощниками, которые не поддаются панике."
+        },
+        {
+          "type": "oceaN",
+          "domains": "Практичный, Гибкий, Интровертный, Независимый, Чувствительный",
+          "title": "Независимый Прагматик",
+          "desc": "Практичные решатели проблем, ценящие автономию и адаптивность. Сдержанные и аналитичные, они реагируют на текущие нужды без жестких систем. Могут быть чувствительны к критике, несмотря на свою независимость. Превосходно проявляют себя в узкоспециализированных сферах, требующих быстрого поиска решений."
+        },
+        {
+          "type": "ocean",
+          "domains": "Практичный, Гибкий, Интровертный, Независимый, Устойчивый",
+          "title": "Спокойный Реалист",
+          "desc": "Устойчивые, адаптивные личности с эмоциональной стабильностью. Сдержанные и самодостаточные, они прагматично реагируют на возникающие ситуации. Их сочетание гибкости и устойчивости делает их превосходными в управлении неопределенностью."
+        }
+      ]
+    },
+
+    "ko": {
+      "domains": [
+        {
+          "domain": "A",
+          "title": "우호성",
+          "shortDescription": "우호성은 협력과 사회적 조화를 중시하는 정도의 개인 차이를 반영합니다. 우호적인 사람들은 타인과 잘 지내는 것을 중요하게 생각합니다.",
+          "description": "따라서 그들은 사려 깊고, 친절하며, 관대하고, 도움을 주는 것을 좋아하며, 자신의 이익을 타인과 기꺼이 타협합니다. 우호적인 사람들은 또한 인간 본성에 대해 낙관적인 관점을 가지고 있습니다. 그들은 사람들이 본래 정직하고, 도덕적이며, 신뢰할 수 있다고 믿습니다. <br /><br /> 반면, 비우호적인 사람들은 자기 이익을 타인과의 관계보다 우선시합니다. 이들은 일반적으로 타인의 복지에 관심이 적으며, 타인을 위해 희생하는 것을 꺼려합니다. 때때로 타인의 동기에 대한 회의적인 태도 때문에 의심이 많고, 불친절하며, 비협조적인 모습을 보이기도 합니다. <br /><br /> 우호성은 인기를 얻고 유지하는 데 명백한 장점을 가집니다. 우호적인 사람들은 비우호적인 사람들보다 더 호감을 얻는 경향이 있습니다. 그러나 우호성은 냉철하고 객관적인 결정을 요구하는 상황에서는 유용하지 않을 수 있습니다. 비우호적인 사람들은 뛰어난 과학자, 비평가, 혹은 군인이 될 수 있습니다.",
+          "results": [
+            {
+              "score": "low",
+              "text": "우호성 점수가 낮아, 타인의 필요보다 자신의 필요를 더 중시하는 경향이 있습니다. 사람들은 당신을 강인하고, 비판적이며, 타협하지 않는 성향으로 볼 수 있습니다."
+            },
+            {
+              "score": "neutral",
+              "text": "당신의 우호성 수준은 평균적이며, 타인의 필요를 어느 정도 고려하지만, 일반적으로 자신을 희생하는 것을 꺼리는 경향이 있습니다."
+            },
+            {
+              "score": "high",
+              "text": "당신의 높은 우호성 수준은 타인의 필요와 복지에 대한 강한 관심을 나타냅니다. 당신은 친절하고, 동정심이 많으며, 협조적인 성향을 가지고 있습니다."
+            }
+          ],
+          "facets": [
+            {
+              "facet": 1,
+              "title": "신뢰",
+              "text": "신뢰 수준이 높은 사람은 대부분의 사람들이 공정하고 정직하며 선한 의도를 가지고 있다고 가정합니다. 반면, 신뢰 수준이 낮은 사람은 타인을 이기적이고 속임수를 쓰며 잠재적으로 위험한 존재로 여깁니다."
+            },
+            {
+              "facet": 2,
+              "title": "도덕성",
+              "text": "이 척도에서 높은 점수를 받은 사람들은 타인을 대할 때 가식이나 조작이 필요 없다고 생각하며, 솔직하고 정직하며 성실합니다. 반면, 낮은 점수를 받은 사람들은 사회적 관계에서 어느 정도의 기만이 필요하다고 믿습니다. 높은 점수를 가진 사람들은 다른 사람들이 쉽게 공감할 수 있는 반면, 낮은 점수를 가진 사람들은 타인과의 관계에서 더 어렵게 느껴질 수 있습니다. 그러나 낮은 점수를 받은 사람들이 원칙이 없거나 비도덕적인 것은 아니며, 단지 더 신중하고 진실을 완전히 공개하는 것을 꺼릴 뿐입니다."
+            },
+            {
+              "facet": 3,
+              "title": "이타심",
+              "text": "이타적인 사람들은 다른 사람을 돕는 것을 진정한 보람으로 여깁니다. 따라서 그들은 도움이 필요한 사람들을 기꺼이 돕습니다. 이타적인 사람들은 타인을 돕는 것이 자기희생이 아니라 자기실현의 한 형태라고 생각합니다. 반면, 이 척도에서 낮은 점수를 받은 사람들은 도움이 필요한 사람들을 돕는 것을 별로 좋아하지 않습니다. 도움 요청을 받으면 그것을 부담스럽게 여기며 기꺼이 돕지 않을 수도 있습니다."
+            },
+            {
+              "facet": 4,
+              "title": "협력",
+              "text": "이 척도에서 높은 점수를 받은 사람들은 대립을 피하는 경향이 있습니다. 그들은 타인과 잘 지내기 위해 기꺼이 타협하거나 자신의 필요를 희생할 수도 있습니다. 반면, 낮은 점수를 받은 사람들은 자신의 방식대로 하기 위해 타인을 압박하는 경향이 있습니다."
+            },
+            {
+              "facet": 5,
+              "title": "겸손",
+              "text": "이 척도에서 높은 점수를 받은 사람들은 자신이 다른 사람들보다 뛰어나다고 주장하는 것을 좋아하지 않습니다. 때로는 이러한 태도가 낮은 자존감에서 비롯될 수도 있지만, 높은 자존감을 가진 사람들도 겸손을 중요하게 여길 수 있습니다. 반면, 자신을 뛰어나다고 표현하는 사람들은 다른 사람들에게 오만하다고 인식될 수 있습니다."
+            },
+            {
+              "facet": 6,
+              "title": "동정심",
+              "text": "이 척도에서 높은 점수를 받은 사람들은 인정이 많고 동정심이 많습니다. 그들은 타인의 고통을 간접적으로 경험하며 쉽게 연민을 느낍니다. 반면, 낮은 점수를 받은 사람들은 인간의 고통에 크게 영향을 받지 않습니다. 그들은 감정보다는 이성과 객관적인 판단을 중시하며, 자비보다 진실과 공정한 정의를 더 중요하게 여깁니다."
+            }
+          ]
+        },
+        {
+          "domain": "C",
+          "title": "성실성",
+          "shortDescription": "성실성은 우리가 충동을 어떻게 통제하고, 조절하며, 방향을 설정하는지를 반영합니다.",
+          "description": "충동 자체가 반드시 나쁜 것은 아닙니다. 때로는 시간 제약으로 인해 즉각적인 결정을 내려야 하며, 첫 번째 충동에 따라 행동하는 것이 효과적인 대응이 될 수도 있습니다. 또한, 놀이의 순간에는 즉흥적으로 행동하는 것이 즐거울 수 있습니다. 충동적인 사람들은 다른 사람들에게 생동감 있고, 재미있으며, 유쾌한 존재로 보일 수 있습니다. <br /><br /> 그러나 충동적으로 행동하는 것은 여러 가지 문제를 초래할 수 있습니다. 일부 충동적인 행동은 반사회적일 수 있으며, 이는 사회 구성원들에게 피해를 줄 뿐만 아니라 그 행동을 한 사람에게도 불이익이 돌아올 수 있습니다. 또 다른 문제는, 충동적인 행동은 즉각적인 보상을 줄 수 있지만 장기적으로는 바람직하지 않은 결과를 초래할 수 있다는 점입니다. 예를 들면, 지나친 사교 활동으로 인해 직장에서 해고되거나, 순간적인 감정으로 모욕적인 말을 해 중요한 관계가 깨지거나, 쾌락을 위해 약물을 사용하다가 건강을 해칠 수도 있습니다. <br /><br /> 심각하게 파괴적이지 않더라도, 충동적인 행동은 개인의 효율성을 저하시킵니다. 충동적으로 행동하면 다양한 선택지를 고려할 기회를 놓칠 수 있으며, 더 나은 대안을 선택할 가능성을 줄어들게 합니다. 또한, 계획적인 단계적 접근이 필요한 프로젝트에서는 충동성이 방해가 될 수 있습니다. 따라서 충동적인 사람들의 성취는 작고, 산발적이며, 일관성이 부족한 경향이 있습니다. <br /><br /> 인간이 지능적이라고 평가받는 중요한 특징 중 하나는, 충동을 실행하기 전에 미래의 결과를 고려할 수 있다는 점입니다. 지능적인 행동은 장기 목표를 설정하고, 그 목표를 달성하기 위한 계획을 세우며, 순간적인 유혹에도 불구하고 목표를 향해 나아가는 것을 포함합니다. 따라서, 충동을 조절하는 능력은 ‘신중함’이라는 단어로 표현될 수 있으며, 이는 성실성의 또 다른 이름입니다. 신중함은 지혜로우면서도 조심스러운 태도를 의미합니다. <br /><br /> 성실성 점수가 높은 사람들은 실제로 다른 사람들에게 지능적인 사람으로 인식됩니다. 성실성이 높은 것은 분명한 장점을 가지고 있습니다. 성실한 사람들은 문제를 피하고, 계획적이며 꾸준한 노력으로 높은 수준의 성취를 이룹니다. 또한, 그들은 다른 사람들에게 신뢰할 수 있고 책임감 있는 사람으로 평가됩니다. 하지만, 단점도 있습니다. 지나치게 성실한 사람들은 강박적인 완벽주의자가 되거나 일중독자가 될 수도 있습니다. 또한, 극도로 성실한 사람들은 경직되거나 지루한 사람으로 보일 수도 있습니다. <br /><br /> 반면, 성실성이 낮은 사람들은 신뢰성이 부족하고, 야망이 없으며, 규칙을 잘 따르지 않는다는 비판을 받을 수 있습니다. 하지만 이들은 순간적인 즐거움을 자주 경험하며, 결코 따분한 사람이라는 말을 듣지는 않을 것입니다.",
+          "results": [
+            {
+              "score": "low",
+              "text": "당신의 성실성 점수가 낮아, 현재 순간을 즐기고 즉각적인 만족을 추구하는 경향이 있습니다. 당신의 일 처리는 대체로 부주의하고 체계적이지 않을 수 있습니다."
+            },
+            {
+              "score": "neutral",
+              "text": "당신의 성실성 점수는 평균적입니다. 이는 당신이 적절히 신뢰할 수 있고, 조직적이며, 자기 통제력이 있음을 의미합니다."
+            },
+            {
+              "score": "high",
+              "text": "당신의 성실성 점수가 높아, 명확한 목표를 설정하고 그것을 꾸준히 추구하는 경향이 있습니다. 사람들은 당신을 신뢰할 수 있으며 성실한 사람으로 평가합니다."
+            }
+          ],
+          "facets": [
+            {
+              "facet": 1,
+              "title": "자기 효능감",
+              "text": "자기 효능감은 자신의 목표를 성취할 수 있다는 자신감을 반영합니다. 높은 점수를 받은 사람들은 자신의 지능(상식), 추진력, 자기 통제력이 성공을 이루는 데 충분하다고 믿습니다. 반면, 낮은 점수를 받은 사람들은 자신의 능력에 대한 확신이 부족하며, 자신의 삶을 통제하지 못한다고 느낄 수 있습니다."
+            },
+            {
+              "facet": 2,
+              "title": "질서감",
+              "text": "질서감 점수가 높은 사람들은 체계적으로 조직된 생활을 합니다. 이들은 루틴과 일정을 따르는 것을 좋아하며, 목록을 만들고 계획을 세우는 경향이 있습니다. 반면, 낮은 점수를 받은 사람들은 체계적이지 않고 산만한 경향이 있습니다."
+            },
+            {
+              "facet": 3,
+              "title": "책임감",
+              "text": "이 척도는 개인의 의무감과 도덕적 책임감을 반영합니다. 높은 점수를 받은 사람들은 강한 도덕적 의무감을 가지고 있습니다. 반면, 낮은 점수를 받은 사람들은 계약, 규칙, 규정을 지나치게 제한적이라고 여기며, 종종 신뢰할 수 없거나 무책임하다는 평가를 받을 수 있습니다."
+            },
+            {
+              "facet": 4,
+              "title": "성취 지향성",
+              "text": "이 척도에서 높은 점수를 받은 사람들은 탁월한 성과를 이루기 위해 열심히 노력합니다. 그들은 성공적인 삶을 위해 목표를 지속적으로 추구하며, 삶의 방향성이 뚜렷합니다. 하지만 극도로 높은 점수를 받은 사람들은 지나치게 목표 중심적이거나 일에 집착할 수도 있습니다. 반면, 낮은 점수를 받은 사람들은 최소한의 노력으로 만족하며, 다른 사람들에게 게으르다는 인식을 받을 수도 있습니다."
+            },
+            {
+              "facet": 5,
+              "title": "자기 절제",
+              "text": "자기 절제(많은 사람들이 '의지력'이라고 부르는 개념)는 어렵거나 불쾌한 작업을 끝까지 해내는 능력을 의미합니다. 자기 절제력이 높은 사람들은 일 시작을 미루지 않고, 방해 요소에도 불구하고 목표를 완수하는 경향이 있습니다. 반면, 자기 절제력이 낮은 사람들은 미루는 습관이 있으며, 종종 원하는 목표를 끝까지 이루지 못하는 경우가 많습니다."
+            },
+            {
+              "facet": 6,
+              "title": "신중함",
+              "text": "신중함은 행동을 결정하기 전에 다양한 가능성을 깊이 고민하는 성향을 반영합니다. 신중함 점수가 높은 사람들은 결정을 내리는 데 시간을 들이며, 대안과 그에 따른 결과를 면밀히 검토합니다. 반면, 낮은 점수를 받은 사람들은 즉각적인 반응을 보이는 경향이 있으며, 행동의 결과를 충분히 고려하지 않을 수 있습니다."
+            }
+          ]
+        },
+        {
+          "domain": "E",
+          "title": "외향성",
+          "shortDescription": "외향성은 외부 세계와의 적극적인 상호작용을 특징으로 합니다.",
+          "description": "외향적인 사람들은 다른 사람들과 함께하는 것을 즐기며, 에너지가 넘치고, 긍정적인 감정을 자주 경험합니다. 그들은 열정적이고 행동 지향적인 성향이 강하며, 새로운 흥미로운 기회에 \"좋아요!\" 또는 \"가보자!\"라고 반응하는 경우가 많습니다. 그룹 내에서 그들은 대화를 주도하고, 자기 주장을 강하게 하며, 사람들의 관심을 끌고자 합니다. <br /><br /> 반면, 내향적인 사람들은 외향적인 사람들에 비해 활력과 활동 수준이 낮은 편입니다. 그들은 조용하고 차분하며, 신중하고 사회적 관계에서 다소 거리를 두는 경향이 있습니다. 하지만 내향적인 성향이 반드시 수줍음이나 우울함을 의미하는 것은 아닙니다. 내향적인 사람들은 단순히 외향적인 사람들보다 자극을 덜 필요로 하며, 혼자 있는 것을 선호할 뿐입니다. <br /><br /> 내향적인 사람들의 독립성과 신중함이 때때로 비우호적이거나 오만하게 보일 수 있습니다. 하지만 친화성이 높은 내향적인 사람들은 먼저 다가가지는 않지만, 다른 사람이 다가왔을 때는 친절하고 호의적으로 반응합니다.",
+          "results": [
+            {
+              "score": "low",
+              "text": "당신의 외향성 점수가 낮아, 내향적이고 차분하며 조용한 성향을 가지고 있습니다. 당신은 혼자 있는 시간을 즐기며, 몇몇 가까운 친구들과의 교류에 만족하는 편입니다."
+            },
+            {
+              "score": "neutral",
+              "text": "당신의 외향성 점수는 평균적입니다. 이는 당신이 지나치게 조용한 은둔형도, 말이 많은 사교형도 아님을 의미합니다. 당신은 사람들과 함께하는 시간을 즐기지만, 혼자 있는 시간도 필요로 합니다."
+            },
+            {
+              "score": "high",
+              "text": "당신의 외향성 점수가 높아, 사교적이고 활발하며 에너지가 넘치는 성향을 가지고 있습니다. 당신은 대부분의 시간을 사람들과 함께하는 것을 선호합니다."
+            }
+          ],
+          "facets": [
+            {
+              "facet": 1,
+              "title": "친화력",
+              "text": "친화력이 높은 사람들은 다른 사람들을 진심으로 좋아하며, 호의적인 감정을 솔직하게 표현합니다. 그들은 친구를 쉽게 사귀며, 친밀한 관계를 맺는 것이 수월합니다. 반면, 친화력이 낮은 사람들은 차갑거나 적대적인 것은 아니지만, 먼저 다가가지는 않으며 다소 거리감이 있어 보일 수 있습니다."
+            },
+            {
+              "facet": 2,
+              "title": "사교성",
+              "text": "사교성이 높은 사람들은 다른 사람들과 함께하는 것을 즐기며, 군중 속에서 활력을 얻습니다. 그들은 대규모 모임과 붐비는 장소에서 긍정적인 자극을 받습니다. 반면, 사교성이 낮은 사람들은 큰 무리 속에서 쉽게 피로감을 느끼며, 조용한 환경에서 더 편안함을 느낍니다."
+            },
+            {
+              "facet": 3,
+              "title": "자기 주장",
+              "text": "자기 주장 점수가 높은 사람들은 말하기를 좋아하고, 리더 역할을 맡으며, 타인의 활동을 조율하려는 경향이 있습니다. 그들은 그룹 내에서 주도권을 잡으려 합니다. 반면, 점수가 낮은 사람들은 말을 많이 하지 않으며, 타인이 그룹 활동을 이끄는 것을 따르는 편입니다."
+            },
+            {
+              "facet": 4,
+              "title": "활동 수준",
+              "text": "활동 수준이 높은 사람들은 빠르게 움직이며, 바쁘고 역동적인 삶을 살아갑니다. 그들은 활기차고 다채로운 활동에 참여하는 것을 선호합니다. 반면, 활동 수준이 낮은 사람들은 느긋하고 여유로운 생활 방식을 즐깁니다."
+            },
+            {
+              "facet": 5,
+              "title": "자극 추구",
+              "text": "자극을 많이 추구하는 사람들은 높은 수준의 자극이 없으면 쉽게 지루함을 느낍니다. 그들은 밝은 조명, 활기찬 분위기, 모험을 즐기며, 위험을 감수하고 스릴을 찾는 경향이 있습니다. 반면, 점수가 낮은 사람들은 시끄러운 환경을 부담스러워하고, 자극적인 활동을 피하는 경향이 있습니다."
+            },
+            {
+              "facet": 6,
+              "title": "쾌활함",
+              "text": "이 척도는 긍정적인 기분과 감정을 측정합니다. 높은 점수를 받은 사람들은 행복감, 열정, 낙관주의, 기쁨을 자주 경험합니다. 반면, 점수가 낮은 사람들은 이러한 긍정적인 감정을 덜 경험하며, 활력이 넘치는 상태보다는 차분하고 조용한 상태를 더 선호하는 경향이 있습니다."
+            }
+          ]
+        },
+        {
+          "domain": "N",
+          "title": "신경증",
+          "shortDescription": "신경증은 부정적인 감정을 경험하는 경향을 의미합니다.",
+          "description": "프로이트는 원래 신경증이라는 용어를 정신적 고통, 감정적 괴로움, 그리고 일상의 요구에 효과적으로 대처하지 못하는 상태를 설명하는 데 사용했습니다. 그는 모든 사람이 어느 정도 신경증적 특징을 보이지만, 고통의 정도와 구체적인 증상은 사람마다 다르다고 보았습니다. 오늘날 신경증은 부정적인 감정을 자주 경험하는 경향을 의미합니다. <br /><br /> 신경증 점수가 높은 사람들은 주로 불안, 분노, 우울감과 같은 특정한 부정적인 감정을 경험할 수도 있지만, 여러 가지 부정적인 감정을 복합적으로 경험하는 경우가 많습니다. <br /><br /> 신경증 점수가 높은 사람들은 감정적으로 민감하며, 대부분의 사람들에게 별 영향을 주지 않을 사건에도 강한 감정적 반응을 보입니다. 그들은 일상적인 상황을 위협적으로 해석하거나, 사소한 좌절에도 쉽게 절망감을 느낄 수 있습니다. <br /><br /> 이러한 부정적인 감정 반응은 평소보다 더 오래 지속되는 경향이 있으며, 이는 신경증적 성향을 가진 사람들이 자주 우울한 기분을 경험하게 만듭니다. 감정 조절의 어려움은 명확한 사고, 의사 결정, 그리고 스트레스에 효과적으로 대처하는 능력을 저하시킬 수 있습니다.",
+          "results": [
+            {
+              "score": "low",
+              "text": "당신의 신경증 점수가 낮아, 극도로 차분하고 안정적인 성향을 보입니다. 스트레스를 받는 상황에서도 감정적으로 크게 동요하지 않으며, 침착함을 유지할 수 있습니다."
+            },
+            {
+              "score": "neutral",
+              "text": "당신의 신경증 점수는 평균적입니다. 이는 일반적인 수준의 감정적 반응을 보이며, 스트레스와 좌절감을 경험할 수 있지만 보통 이를 잘 극복할 수 있음을 의미합니다."
+            },
+            {
+              "score": "high",
+              "text": "당신의 신경증 점수가 높아, 일상의 보통 일들에도 쉽게 감정적으로 동요하는 경향이 있습니다. 사람들은 당신을 감성적이고 민감한 사람으로 여길 수 있습니다."
+            }
+          ],
+          "facets": [
+            {
+              "facet": 1,
+              "title": "불안",
+              "text": "불안이 높은 사람들은 '투쟁-도피(fight-or-flight)' 반응이 과도하게 활성화됩니다. 이들은 자주 긴장하고 초조하며, 막연한 불안감을 느끼거나 특정 상황을 두려워할 수도 있습니다. 반면, 불안이 낮은 사람들은 일반적으로 차분하고 두려움을 잘 느끼지 않습니다."
+            },
+            {
+              "facet": 2,
+              "title": "분노",
+              "text": "분노 점수가 높은 사람들은 자신이 부당한 대우를 받았다고 느낄 때 쉽게 분개하고 억울함을 느낍니다. 그들은 공정한 대우에 민감하며, 속임수를 당하거나 불공정한 대우를 받았다고 생각하면 분노와 원망을 품을 가능성이 큽니다. 반면, 점수가 낮은 사람들은 화를 잘 내지 않으며, 쉽게 분노하지 않습니다."
+            },
+            {
+              "facet": 3,
+              "title": "우울감",
+              "text": "이 척도는 슬픔, 의기소침함, 그리고 낙담을 경험하는 경향을 측정합니다. 우울감이 높은 사람들은 에너지가 부족하고, 새로운 활동을 시작하는 데 어려움을 겪습니다. 반면, 점수가 낮은 사람들은 이러한 우울한 감정을 거의 경험하지 않습니다."
+            },
+            {
+              "facet": 4,
+              "title": "자의식",
+              "text": "자의식이 높은 사람들은 다른 사람들이 자신을 어떻게 생각하는지에 대해 매우 신경을 씁니다. 이들은 거부당하거나 조롱당할까 봐 두려워하며, 타인과 함께 있을 때 불편함을 느낄 수 있습니다. 쉽게 당황하거나 부끄러움을 타는 경향이 있으며, 종종 자신이 남들에게 비판받고 있다고 생각합니다. 반면, 점수가 낮은 사람들은 타인의 시선을 과도하게 의식하지 않으며, 사회적 상황에서 긴장하지 않습니다."
+            },
+            {
+              "facet": 5,
+              "title": "충동성",
+              "text": "충동성이 높은 사람들은 강한 욕구와 충동을 느끼며, 이를 조절하는 데 어려움을 겪습니다. 이들은 단기적인 쾌락과 보상을 장기적인 결과보다 우선시하는 경향이 있습니다. 반면, 점수가 낮은 사람들은 충동적인 욕구를 거의 느끼지 않으며, 과도한 행동을 절제하는 능력이 뛰어납니다."
+            },
+            {
+              "facet": 6,
+              "title": "취약성",
+              "text": "취약성이 높은 사람들은 압박감과 스트레스를 받을 때 혼란스럽고 무력감을 쉽게 느낍니다. 반면, 점수가 낮은 사람들은 스트레스 상황에서도 침착하고 자신감을 유지하며, 명확한 사고를 할 수 있습니다."
+            }
+          ]
+        },
+        {
+          "domain": "O",
+          "title": "경험에 대한 개방성",
+          "shortDescription": "경험에 대한 개방성은 상상력과 창의성이 풍부한 사람과 현실적이고 전통적인 사람을 구별하는 인지 스타일의 차원을 설명합니다.",
+          "description": "경험에 개방적인 사람들은 지적으로 호기심이 많으며, 예술을 감상하고 아름다움을 인식하는 능력이 뛰어납니다. 이들은 폐쇄적인 사람들에 비해 자신의 감정을 더욱 잘 인식하며, 개별적이고 비전통적인 방식으로 사고하고 행동하는 경향이 있습니다. 일반적으로 지적인 사람들은 경험에 대한 개방성 점수가 높으며, 이러한 이유로 이 요인은 ‘문화’ 또는 ‘지적 능력’으로도 불려왔습니다. <br /><br /> 하지만, 지적 능력(Intellect)은 경험에 대한 개방성의 한 측면으로 보는 것이 더 적절합니다. 경험에 대한 개방성 점수는 학력 수준이나 표준 지능 검사 점수와는 다소 낮은 상관관계를 보입니다. <br /><br /> 개방적인 인지 스타일의 또 다른 특징은 현실에서 멀리 떨어진 상징적이고 추상적인 사고를 쉽게 할 수 있다는 점입니다. 개인의 특정한 지적 능력에 따라 이러한 상징적 사고는 수학적, 논리적, 기하학적 사고, 예술적 표현, 은유적 언어 사용, 음악 작곡 또는 연주, 그리고 다양한 시각 및 공연 예술의 형태로 나타날 수 있습니다. <br /><br /> 경험에 대한 개방성 점수가 낮은 사람들은 보통 좁고 평범한 관심사를 가지고 있습니다. 이들은 복잡하고 모호한 것보다는 단순하고 명확한 것을 선호하며, 예술과 과학을 난해하거나 실용성이 없다고 여길 수 있습니다. 폐쇄적인 사람들은 익숙한 것을 새로운 것보다 선호하며, 보수적이고 변화에 저항하는 경향이 있습니다. <br /><br /> 심리학자들은 종종 경험에 대한 개방성을 더 건강하고 성숙한 특성으로 묘사하는데, 이는 심리학자들이 스스로 개방적인 사고를 하는 경우가 많기 때문입니다. 그러나 개방적이고 폐쇄적인 사고 스타일은 각각 다른 환경에서 유용할 수 있습니다. 개방적인 사고 방식은 교수나 연구자에게 유리할 수 있지만, 연구에 따르면 폐쇄적인 사고 방식은 경찰 업무, 영업, 그리고 다양한 서비스 직군에서 더 높은 직무 수행 능력과 관련이 있습니다.",
+          "results": [
+            {
+              "score": "low",
+              "text": "당신의 경험에 대한 개방성 점수는 낮으며, 단순하고 명확한 방식으로 사고하는 것을 선호합니다. 다른 사람들은 당신을 현실적이고 실용적이며 보수적인 사람으로 평가할 수 있습니다."
+            },
+            {
+              "score": "neutral",
+              "text": "당신의 경험에 대한 개방성 점수는 평균적이며, 전통을 중요하게 여기면서도 새로운 것에도 도전하는 태도를 가지고 있습니다. 당신의 사고 방식은 지나치게 단순하지도, 복잡하지도 않으며, 사람들은 당신을 교육 수준이 높은 사람이지만 지나치게 지적인 사람은 아니라고 생각할 수 있습니다."
+            },
+            {
+              "score": "high",
+              "text": "당신의 경험에 대한 개방성 점수는 높으며, 새로운 것과 변화, 다양성을 즐깁니다. 당신은 호기심이 많고, 상상력이 풍부하며 창의적인 성향을 가지고 있습니다."
+            }
+          ],
+          "facets": [
+            {
+              "facet": 1,
+              "title": "상상력",
+              "text": "상상력이 풍부한 사람들에게 현실 세계는 종종 너무 단조롭고 평범하게 느껴질 수 있습니다. 이들은 환상을 통해 더 풍부하고 흥미로운 세계를 만들어냅니다. 반면, 상상력이 낮은 사람들은 공상보다는 현실적인 사실에 더 집중하는 경향이 있습니다."
+            },
+            {
+              "facet": 2,
+              "title": "예술적 관심",
+              "text": "이 척도에서 높은 점수를 받은 사람들은 예술과 자연 속 아름다움을 깊이 감상하고 몰입할 수 있습니다. 이들은 반드시 예술적 재능이나 훈련을 받은 것은 아니지만, 미적 감각과 예술에 대한 관심이 높은 것이 특징입니다. 반면, 점수가 낮은 사람들은 예술적 감수성이 부족하며, 예술에 큰 관심을 두지 않는 경향이 있습니다."
+            },
+            {
+              "facet": 3,
+              "title": "감정 표현",
+              "text": "감정 표현 점수가 높은 사람들은 자신의 감정을 잘 인식하고 이를 자유롭게 표현하는 경향이 있습니다. 반면, 점수가 낮은 사람들은 자신의 감정에 대한 인식이 부족하며, 감정을 솔직하게 표현하는 일이 드문 편입니다."
+            },
+            {
+              "facet": 4,
+              "title": "모험심",
+              "text": "모험심이 높은 사람들은 새로운 활동을 시도하는 것을 즐기며, 외국 여행과 다양한 경험을 선호합니다. 익숙한 일상과 반복적인 루틴을 지루하게 여기며, 단순히 다른 길을 가보기 위해서라도 집으로 가는 길을 바꿀 수 있습니다. 반면, 점수가 낮은 사람들은 변화에 불편함을 느끼며, 익숙한 환경과 일정을 선호하는 경향이 있습니다."
+            },
+            {
+              "facet": 5,
+              "title": "지적 탐구",
+              "text": "지적 탐구와 예술적 관심은 경험에 대한 개방성에서 가장 중요한 두 가지 요소입니다. 지적 탐구 점수가 높은 사람들은 아이디어를 탐구하는 것을 좋아하며, 새로운 개념과 독특한 아이디어에 개방적입니다. 이들은 지적 토론을 즐기고, 수수께끼, 퍼즐, 두뇌 게임을 좋아합니다. 반면, 점수가 낮은 사람들은 사람이나 사물과 직접적으로 관련된 일을 선호하며, 지적인 활동을 시간 낭비로 여길 수도 있습니다. 지적 탐구는 지능과 동일한 개념이 아닙니다. 이는 사고 방식의 차이를 의미하며, 다만 점수가 높은 사람들이 평균적으로 지능 검사에서 약간 더 높은 점수를 받을 가능성이 있습니다."
+            },
+            {
+              "facet": 6,
+              "title": "자유주의적 성향",
+              "text": "심리적 자유주의는 권위, 전통, 사회적 규범에 대한 도전적인 태도를 의미합니다. 극단적인 경우, 이는 규칙에 대한 반감, 법을 어기는 사람들에 대한 동정, 모호함과 혼란, 무질서를 선호하는 경향으로 나타날 수 있습니다. 반면, 심리적 보수주의 성향이 강한 사람들은 전통을 따르는 것이 주는 안정감과 보안을 중요하게 여깁니다. 이러한 자유주의와 보수주의 성향은 정치적 성향과 반드시 일치하지는 않지만, 특정 정치적 이념을 선호하는 경향과 관련이 있을 수 있습니다."
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "type": "OCEAN",
+          "domains": "탐구적, 체계적, 외향적, 동정심 많은, 민감한",
+          "title": "예민한 비전가",
+          "desc": "창의적이고 미래지향적이며 구조와 조직을 유지합니다. 사교적이고 깊이 공감하지만, 비판에 감정적으로 반응할 수 있습니다. 혁신적인 팀 리더십에 능숙하지만 스트레스 관리에 어려움을 겪을 수 있습니다."
+        },
+        {
+          "type": "OCEAn",
+          "domains": "탐구적, 체계적, 외향적, 동정심 많은, 탄력적인",
+          "title": "역동적인 성취자",
+          "desc": "창의성과 체계적인 실행력을 결합합니다. 사교적이고 자신감 있으며 친절한 성향을 가지며 감정적으로 안정적입니다. 다른 사람들에게 영감을 주는 천부적인 리더로, 압박 속에서도 유연하게 대처합니다. 혁신, 조정 및 대인관계 기술이 필요한 역할에서 뛰어납니다."
+        },
+        {
+          "type": "OCEaN",
+          "domains": "탐구적, 체계적, 외향적, 독립적, 민감한",
+          "title": "불안한 조직가",
+          "desc": "혁신적이며 구조적이고 사교적인 자신감을 갖추고 있습니다. 직접적인 의사소통을 선호하며 목표 지향적입니다. 감정적으로 민감하지만 야심 찬 목표를 달성하기 위해 스스로를 밀어붙입니다. 겉으로는 자신감 있어 보이지만 비판을 다루는 데 어려움을 겪을 수 있습니다."
+        },
+        {
+          "type": "OCEan",
+          "domains": "탐구적, 체계적, 외향적, 독립적, 탄력적인",
+          "title": "자신감 있는 감독자",
+          "desc": "비전 있는 리더로 뛰어난 실행 능력을 보유하고 있습니다. 사회적으로 주도적이며 감정적으로 안정적입니다. 감정에 휘둘리지 않고 단호한 결정을 내립니다. 혁신을 주도하는 천부적인 기업가 및 경영자로 활동합니다."
+        },
+        {
+          "type": "OCeAN",
+          "domains": "탐구적, 체계적, 내향적, 동정심 많은, 민감한",
+          "title": "예민한 설계자",
+          "desc": "조용한 혁신가로서 배경에서 일하는 것을 선호합니다. 창의적 사고와 체계적인 접근 방식을 결합합니다. 친절하지만 내성적이며, 사회적 상호작용을 지나치게 고민할 수 있습니다. 깊이 있고 의미 있는 작업이 요구되는 역할에서 뛰어납니다."
+        },
+        {
+          "type": "OCeAn",
+          "domains": "탐구적, 체계적, 내향적, 동정심 많은, 탄력적인",
+          "title": "체계적인 비전가",
+          "desc": "조용한 혁신가이며 강한 실행력을 갖추고 있습니다. 내성적이지만 깊이 배려하는 성향을 가집니다. 감정적으로 안정되어 있어 장기적인 창의적 프로젝트를 꾸준히 추진할 수 있습니다. 훌륭한 연구자, 작가 및 전문적인 전문가로 활동합니다."
+        },
+        {
+          "type": "OCeaN",
+          "domains": "탐구적, 체계적, 내향적, 독립적, 민감한",
+          "title": "집중하는 혁신가",
+          "desc": "창의적 사고를 중시하며 구조와 독립성을 중요하게 여깁니다. 내성적이며 분석적인 성향을 가지며, 자신의 작업에 대한 피드백에 감정적으로 민감할 수 있습니다. 자율적으로 일할 수 있는 기술적 또는 창의적 분야에서 뛰어납니다."
+        },
+        {
+          "type": "OCean",
+          "domains": "탐구적, 체계적, 내향적, 독립적, 탄력적인",
+          "title": "전략적 전문가",
+          "desc": "독립적인 비전가로서 체계적인 실행력을 갖추고 있습니다. 내성적이지만 자신의 능력에 대해 자신감을 가지고 있습니다. 감정적으로 탄력적이어서 비판에도 불구하고 비전 있는 아이디어를 추구할 수 있습니다. 천부적인 연구자 및 전문적인 전문가로 활동합니다."
+        },
+        {
+          "type": "OcEAN",
+          "domains": "탐구적, 유연한, 외향적, 동정심 많은, 민감한",
+          "title": "매력적인 자유로운 영혼",
+          "desc": "즉흥적인 창작자로서 사회적 관계에서 활력을 얻습니다. 적응력이 뛰어나고 공감 능력이 뛰어나지만 감정적으로 민감할 수 있습니다. 타고난 엔터테이너이며 영감을 주는 소통 능력을 보유하고 있지만, 실행력 부족과 감정 조절에 어려움을 겪을 수 있습니다."
+        },
+        {
+          "type": "OcEAn",
+          "domains": "탐구적, 유연한, 외향적, 동정심 많은, 탄력적인",
+          "title": "영감을 주는 연결자",
+          "desc": "창의적이고 적응력이 뛰어나며 사교성이 높습니다. 감정적으로 안정되어 있어 사람들을 혁신적인 아이디어로 연결하는 데 능숙합니다. 타고난 네트워커이며 조정자로서 활동하면서도 침착함을 유지합니다."
+        },
+
+        {
+          "type": "OcEaN",
+          "domains": "탐구적, 유연한, 외향적, 독립적, 민감한",
+          "title": "대담한 실험가",
+          "desc": "강한 사회적 존재감을 가진 혁신적인 위험 감수자입니다. 적응력이 뛰어나며 직설적인 접근 방식을 선호합니다. 감정적 민감성이 창의적 통찰력을 제공하지만, 외적으로 자신감 있어 보이더라도 비판을 개인적으로 받아들일 수 있습니다."
+        },
+        {
+          "type": "OcEan",
+          "domains": "탐구적, 유연한, 외향적, 독립적, 탄력적인",
+          "title": "매력적인 개척자",
+          "desc": "사회적 매력을 지닌 창의적인 선구자로 감정적으로 안정적입니다. 변화와 도전에 강하며 자연스러운 기업가 기질을 가졌습니다. 장애물에 좌우되지 않고 혁신적인 비전을 중심으로 사람들을 결집시키는 데 뛰어납니다."
+        },
+        {
+          "type": "OceAN",
+          "domains": "탐구적, 유연한, 내향적, 동정심 많은, 민감한",
+          "title": "사려 깊은 몽상가",
+          "desc": "풍부한 내면세계를 가진 창의적이고 유연한 성향을 지녔습니다. 내성적이지만 깊이 공감하는 능력을 가지고 있습니다. 감정적 민감성이 창의적 통찰력을 강화하지만, 과도한 생각으로 이어질 수도 있습니다. 예술적 활동이나 깊은 이해가 필요한 역할에서 뛰어납니다."
+        },
+        {
+          "type": "OceAn",
+          "domains": "탐구적, 유연한, 내향적, 동정심 많은, 탄력적인",
+          "title": "온화한 혁신가",
+          "desc": "조용하면서도 창의적이며 적응력이 뛰어나면서 내면의 평온함을 유지합니다. 내성적이지만 배려심이 깊으며, 새로운 관점을 제시하되 강요하지 않습니다. 감정적 안정성이 있어 불확실한 상황에서도 중심을 유지할 수 있습니다."
+        },
+        {
+          "type": "OceaN",
+          "domains": "탐구적, 유연한, 내향적, 독립적, 민감한",
+          "title": "독립적인 비전가",
+          "desc": "자율성을 중요하게 여기는 창의적인 자유사상가입니다. 내성적이며 분석적인 사고와 깊은 감정을 가지고 있습니다. 자신의 독창적인 아이디어가 어떻게 받아들여지는지에 민감할 수 있습니다. 창의성이 중시되는 전문 분야에서 뛰어납니다."
+        },
+        {
+          "type": "Ocean",
+          "domains": "탐구적, 유연한, 내향적, 독립적, 탄력적인",
+          "title": "차분한 탐험가",
+          "desc": "독립적이며 적응력이 뛰어난 사고자로 감정적으로 안정적입니다. 내성적이지만 독특한 관점에 자신감을 가지고 있습니다. 외부의 인정 없이도 자신의 길을 개척할 수 있는 탄력성을 갖추고 있으며, 자연스러운 철학자이자 혁신가입니다."
+        },
+        {
+          "type": "oCEAN",
+          "domains": "실용적, 체계적, 외향적, 동정심 많은, 민감한",
+          "title": "신뢰할 수 있는 호스트",
+          "desc": "전통을 중시하며 강한 조직력을 가진 사교적인 성향입니다. 타인의 감정적 요구를 세심하게 살피고 배려합니다. 사회적 조화를 걱정할 수도 있습니다. 지역 사회 리더십, 환대 산업, 세밀한 조정이 필요한 역할에서 뛰어납니다."
+        },
+        {
+          "type": "oCEAn",
+          "domains": "실용적, 체계적, 외향적, 동정심 많은, 탄력적인",
+          "title": "한결같은 연결자",
+          "desc": "현실적이고 체계적인 사고를 가지며 강한 사회적 기술과 감정적 안정성을 갖춘 인물입니다. 실용적인 접근 방식으로 신뢰할 수 있는 시스템을 구축하여 다른 사람들에게 혜택을 제공합니다. 팀 관리, 커뮤니티 조직, 서비스 중심의 리더십에서 뛰어납니다."
+        },
+        {
+          "type": "oCEaN",
+          "domains": "실용적, 체계적, 외향적, 독립적, 민감한",
+          "title": "단호한 관리자",
+          "desc": "사회적 자신감과 직설적인 태도를 가진 실용적인 관리자로, 구체적인 결과를 중시하면서도 영향력을 고려합니다. 외적으로 자신감 있어 보이지만 비판에 민감할 수 있습니다. 전통적인 비즈니스 환경에서 자연스러운 리더십을 발휘합니다."
+        },
+        {
+          "type": "oCEan",
+          "domains": "실용적, 체계적, 외향적, 독립적, 탄력적인",
+          "title": "효율적인 감독자",
+          "desc": "실용적이고 체계적인 리더로, 사회적으로 주도적이며 감정적으로 안정적입니다. 감정에 휘둘리지 않고 직접적이며 결과 중심적인 결정을 내립니다. 강력한 의사결정과 전통적인 접근 방식이 요구되는 경영진 역할에서 뛰어납니다."
+        },
+
+        {
+          "type": "oCeAN",
+          "domains": "실용적, 체계적, 내향적, 동정심 많은, 민감한",
+          "title": "헌신적인 지원자",
+          "desc": "세심한 전통주의자로 깊은 공감을 지닌 사람들입니다. 내성적이지만 배려심이 깊으며, 다른 사람들을 돕기 위한 시스템을 만듭니다. 완벽하게 해내려는 걱정을 할 수도 있습니다. 일관성과 세심한 배려가 필요한 보조 역할에서 뛰어납니다."
+        },
+        {
+          "type": "oCeAn",
+          "domains": "실용적, 체계적, 내향적, 동정심 많은, 탄력적인",
+          "title": "한결같은 수호자",
+          "desc": "실용적이고 체계적인 사고를 가진 조용한 지원자들입니다. 내성적이지만 신뢰할 수 있으며, 감정적 안정성과 진심 어린 배려를 결합합니다. 인정받으려 하지 않으면서도 지속 가능한 시스템을 만들어 다른 사람들에게 도움을 줍니다."
+        },
+        {
+          "type": "oCeaN",
+          "domains": "실용적, 체계적, 내향적, 독립적, 민감한",
+          "title": "꼼꼼한 전문가",
+          "desc": "구조와 자율성을 중시하는 세밀한 성향을 가진 사람들입니다. 내성적이며 분석적이며, 자신의 작업에 대한 피드백에 민감할 수도 있습니다. 정밀함과 확립된 방법론이 필요한 전문 기술 분야에서 뛰어납니다."
+        },
+        {
+          "type": "oCean",
+          "domains": "실용적, 체계적, 내향적, 독립적, 탄력적인",
+          "title": "실용적인 전문가",
+          "desc": "감정적으로 안정적인 체계적인 전문가입니다. 내성적이지만 자신의 전문 분야에서 확고한 자신감을 가지고 있습니다. 탄력성이 강하여 높은 기준을 유지하면서도 좌절하지 않습니다. 정밀성이 요구되는 기술 분야에서 뛰어납니다."
+        },
+        {
+          "type": "ocEAN",
+          "domains": "실용적, 유연한, 외향적, 동정심 많은, 민감한",
+          "title": "적응력 있는 도우미",
+          "desc": "다른 사람들의 필요에 맞춰 적응하는 사회적 전통주의자입니다. 반응이 빠르고 공감 능력이 뛰어나며, 사회적 조화를 걱정할 수도 있습니다. 유연성과 실용적인 성향 덕분에 변화하는 상황에 맞추는 지원 역할에서 뛰어납니다."
+        },
+        {
+          "type": "ocEAn",
+          "domains": "실용적, 유연한, 외향적, 동정심 많은, 탄력적인",
+          "title": "온화한 조정자",
+          "desc": "사회적 온기와 감정적 균형을 갖춘 실용적이고 적응력이 뛰어난 사람들입니다. 유연성과 현실적인 사고, 사회적 기술을 결합하여 훌륭한 중재자이자 팀 플레이어로서 그룹이 문제를 해결하도록 돕습니다."
+        },
+        {
+          "type": "ocEaN",
+          "domains": "실용적, 유연한, 외향적, 독립적, 민감한",
+          "title": "실용적인 협상가",
+          "desc": "사회적 자신감을 지닌 실용적인 현실주의자입니다. 직설적이지만 상황의 필요에 따라 반응합니다. 겉으로는 자신감 있어 보이지만, 직설적인 태도가 다른 사람에게 미치는 영향을 민감하게 받아들일 수 있습니다. 영업, 협상, 실용적인 문제 해결에서 뛰어납니다."
+        },
+        {
+          "type": "ocEan",
+          "domains": "실용적, 유연한, 외향적, 독립적, 탄력적인",
+          "title": "유연한 실행자",
+          "desc": "사회적 자신감과 감정적 안정성을 갖춘 실용적인 적응형 인물입니다. 직설적이며 즉각적인 필요에 반응하면서도 불확실성에 흔들리지 않습니다. 위기 관리, 영업, 빠르고 실용적인 의사결정이 필요한 역할에서 뛰어납니다."
+        },
+        {
+          "type": "oceAN",
+          "domains": "실용적, 유연한, 내향적, 동정심 많은, 민감한",
+          "title": "온화한 현실주의자",
+          "desc": "배려심 깊은 적응형 전통주의자입니다. 내성적이지만 깊이 공감하며, 다른 사람들의 필요에 맞춰 반응하되 강요하지 않습니다. 다른 사람들의 고통에 감정적으로 영향을 받을 수도 있습니다. 1:1 지원 역할에서 뛰어납니다."
+        },
+        {
+          "type": "oceAn",
+          "domains": "실용적, 유연한, 내향적, 동정심 많은, 탄력적인",
+          "title": "조용한 적응자",
+          "desc": "감정적으로 안정적인 현실적이며 유연한 사람들입니다. 내성적이지만 배려심이 있으며, 변화하는 상황 속에서도 차분함을 유지합니다. 실용성과 유연성을 겸비하여 신뢰할 수 있는 지원 역할을 수행하며, 쉽게 당황하지 않습니다."
+        },
+        {
+          "type": "oceaN",
+          "domains": "실용적, 유연한, 내향적, 독립적, 민감한",
+          "title": "독립적인 실용주의자",
+          "desc": "자율성과 적응력을 중시하는 실용적인 문제 해결사입니다. 내성적이고 분석적이며, 엄격한 시스템 없이 즉각적인 필요에 반응합니다. 독립적이지만 비판에 민감할 수 있습니다. 전문적인 문제 해결이 필요한 분야에서 뛰어납니다."
+        },
+        {
+          "type": "ocean",
+          "domains": "실용적, 유연한, 내향적, 독립적, 탄력적인",
+          "title": "차분한 현실주의자",
+          "desc": "감정적으로 안정적인 현실적이며 유연한 사람들입니다. 내성적이면서도 자립심이 강하며, 상황에 따라 실용적으로 반응합니다. 유연성과 탄력성을 동시에 갖추어 불확실한 상황을 효과적으로 처리하는 데 뛰어납니다."
+        }
+      ]
+    }
+  }
+}
