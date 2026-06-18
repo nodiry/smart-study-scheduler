@@ -62,11 +62,12 @@ The core insight behind it: 30 minutes of extreme focus beats 3 hours of distrac
 ## Tech Stack
 
 ### Server
-- **Runtime:** Bun
-- **Framework:** Express.js
-- **Database:** MongoDB via Mongoose
+- **Language:** Java 21
+- **Framework:** Spring Boot 3.3 (embedded Tomcat)
+- **Database:** MongoDB via Spring Data MongoDB
 - **Auth:** JWT in an httpOnly cookie + device fingerprint (UUID cookie)
-- **Password hashing:** Bun's built-in `Bun.password` (Argon2)
+- **Password hashing:** BCrypt via spring-security-crypto
+- **Build:** Maven
 
 ### Client
 - **Framework:** React 18 (no router — single-page, state-driven)
@@ -107,18 +108,31 @@ smart-scheduler/
 │           ├── sessionStore.ts# localStorage frame recorder + daily summary compressor
 │           └── i18n.ts        # en / ko / ru translation map
 │
-└── server/                  # Bun + Express API
-    ├── index.ts              # App bootstrap, MongoDB connect
-    ├── models/user.ts        # Mongoose user schema
-    ├── plugins/auth.ts       # JWT sign/verify, DID cookie helpers, auth middleware
-    ├── routes/
-    │   ├── auth.ts           # POST /auth/signup · signin · logout
-    │   ├── user.ts           # GET/PUT/DELETE /user/me
-    │   └── test.ts           # GET /test/questions · POST /test/ocean·asrs·mctq
-    └── assets/
-        ├── ocean.json        # OCEAN questions + 32 personality type metadata (en/ko/ru)
-        ├── asrs.json         # ASRS screening questions (en/ko/ru)
-        └── mctq.json         # MCTQ questions (en/ko/ru)
+└── server/                  # Spring Boot 3 Java API
+    ├── pom.xml               # Maven build — Spring Boot, Spring Data MongoDB, JJWT, BCrypt
+    └── src/main/
+        ├── java/com/smartscheduler/
+        │   ├── SmartSchedulerApplication.java   # Entry point
+        │   ├── config/CorsConfig.java           # CORS + BCryptPasswordEncoder bean
+        │   ├── model/
+        │   │   ├── User.java                    # MongoDB document (password @JsonIgnore)
+        │   │   └── Camera.java                  # Embedded camera settings
+        │   ├── repository/UserRepository.java   # Spring Data MongoRepository
+        │   ├── security/
+        │   │   ├── JwtUtil.java                 # HS256 sign / verify (JJWT 0.12)
+        │   │   ├── CookieUtil.java              # Access + DID cookie helpers
+        │   │   └── AuthFilter.java              # OncePerRequestFilter — guards /user & /test
+        │   ├── controller/
+        │   │   ├── AuthController.java          # POST /auth/signup · signin · logout
+        │   │   ├── UserController.java          # GET/PUT/DELETE /user/me
+        │   │   └── TestController.java          # GET /test/questions · POST /test/ocean·asrs·mctq
+        │   └── dto/                             # Request body POJOs
+        └── resources/
+            ├── application.properties           # Port, MongoDB URI, JWT secret, CORS origin
+            └── assets/
+                ├── ocean.json                   # OCEAN questions + 32 personality type metadata (en/ko/ru)
+                ├── asrs.json                    # ASRS screening questions (en/ko/ru)
+                └── mctq.json                    # MCTQ questions (en/ko/ru)
 ```
 
 ---
@@ -126,7 +140,8 @@ smart-scheduler/
 ## Getting Started
 
 ### Prerequisites
-- [Bun](https://bun.sh) ≥ 1.0
+- Java 21+
+- Maven 3.9+ (or use the `./mvnw` wrapper if added)
 - MongoDB running locally or a connection string (Atlas works)
 - Node.js ≥ 18 (for the client Vite build)
 
@@ -141,8 +156,14 @@ cd smart-scheduler
 
 ```bash
 cd server
-bun install
-bun run dev        # watches for changes
+mvn spring-boot:run
+```
+
+Or build a runnable jar:
+
+```bash
+mvn package
+java -jar target/smart-scheduler-server-0.0.1-SNAPSHOT.jar
 ```
 
 The server starts on **port 3003** by default.
@@ -153,8 +174,8 @@ The server starts on **port 3003** by default.
 |---|---|---|
 | `PORT` | `3003` | HTTP port |
 | `MONGO_URI` | `mongodb://localhost:27017/smart-scheduler` | MongoDB connection string |
-| `JWT_SECRET` | `dev-secret-change-in-production` | JWT signing secret — **change this in production** |
-| `ORIGIN` | `http://localhost:5173` | CORS allowed origin |
+| `SAUCE` | `dev-secret-change-in-production` | JWT signing secret — **change this in production** |
+| `ORIGIN` | `http://localhost:5173` | CORS allowed origin (comma-separated for multiple) |
 
 ### 3. Start the client
 
