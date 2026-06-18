@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "SmartScheduler",
+    "slug": "smart-scheduler",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#080b14",
+    "splash": {
+      "backgroundColor": "#080b14"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "SmartScheduler uses your camera to track focus in real time during study sessions."
+        }
+      ],
+      "expo-face-detector",
+      "expo-secure-store"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.smartscheduler.app"
+    },
+    "android": {
+      "package": "com.smartscheduler.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#080b14"
+      }
+    }
+  }
+}

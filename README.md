@@ -68,7 +68,7 @@ The core insight behind it: 30 minutes of extreme focus beats 3 hours of distrac
 - **Auth:** JWT in an httpOnly cookie + device fingerprint (UUID cookie)
 - **Password hashing:** Bun's built-in `Bun.password` (Argon2)
 
-### Client
+### Client (Web)
 - **Framework:** React 18 (no router — single-page, state-driven)
 - **Build:** Vite + TypeScript
 - **Styling:** Tailwind CSS v4 + inline styles (no component library)
@@ -77,13 +77,47 @@ The core insight behind it: 30 minutes of extreme focus beats 3 hours of distrac
 - **Face tracking:** MediaPipe FaceMesh (CDN, loaded via `<script>` in `index.html`)
 - **Persistence:** `localStorage` for session frames, daily summaries, and language preference
 
+### Mobile (iOS & Android)
+- **Framework:** React Native 0.74 via Expo SDK 51
+- **Navigation:** React Navigation 6 (native stack + bottom tabs)
+- **Auth storage:** `expo-secure-store` for JWT token and device ID (header-based, no cookies)
+- **Face tracking:** `expo-face-detector` — eye-open probability + yaw angle via native ML (Apple Vision / MLKit)
+- **2D Owl:** SVG owl built with `react-native-svg`, breathing animation via `Animated`
+- **Session storage:** `@react-native-async-storage/async-storage` for focus frames and summaries
+- **Charts:** `react-native-svg` for the hourly focus bar chart on the Schedule screen
+
 ---
 
 ## Project Structure
 
 ```
 smart-scheduler/
-├── client/                  # React SPA
+├── mobile/                  # React Native app (Expo SDK 51)
+│   ├── App.tsx               # Root — lang init, auth check, navigation container
+│   ├── app.json              # Expo config (camera + face-detector permissions)
+│   ├── package.json          # Expo + React Navigation + react-native-svg deps
+│   └── src/
+│       ├── api.ts            # Header-based auth (Access + deviceid headers, SecureStore)
+│       ├── types.ts          # Shared types (same shape as web)
+│       ├── constants/colors.ts    # Design tokens matching the web palette
+│       ├── navigation/AppNavigator.tsx  # Stack + bottom tab navigator + UserContext
+│       ├── components/OwlCanvas.tsx     # SVG pink owl with gold glasses, animated pupils
+│       ├── screens/
+│       │   ├── LandingScreen.tsx    # Animated hero with floating orbs
+│       │   ├── AuthScreen.tsx       # Sign in / Sign up form
+│       │   ├── SessionScreen.tsx    # Timer · camera · focus score · owl
+│       │   ├── TestsScreen.tsx      # Test list with completion badges
+│       │   ├── OceanTestScreen.tsx  # OCEAN question runner + scoring
+│       │   ├── AsrsTestScreen.tsx   # ASRS question runner + scoring
+│       │   ├── MctqTestScreen.tsx   # MCTQ form (chronotype · sleep times · energy sliders)
+│       │   ├── ScheduleScreen.tsx   # OCEAN bars · focus chart · weekly plan blocks
+│       │   └── ProfileScreen.tsx    # Subjects · days · flows · lang · camera · delete
+│       └── lib/
+│           ├── i18n.ts        # en / ko / ru (AsyncStorage-backed, sync getLang())
+│           ├── schedule.ts    # Client-side schedule generation (same logic as web)
+│           └── sessionStore.ts# AsyncStorage frame recorder + daily summary compressor
+│
+├── client/                  # React SPA (web)
 │   └── src/
 │       ├── App.tsx           # Root — auth gate, user state
 │       ├── api.ts            # Typed fetch wrapper (cookie-based, no token storage)
@@ -129,6 +163,7 @@ smart-scheduler/
 - [Bun](https://bun.sh) ≥ 1.0
 - MongoDB running locally or a connection string (Atlas works)
 - Node.js ≥ 18 (for the client Vite build)
+- For mobile: [Expo CLI](https://docs.expo.dev/get-started/installation/) + physical device or emulator
 
 ### 1. Clone
 
@@ -166,9 +201,25 @@ npm run dev        # Vite dev server on :5173
 
 Open `http://localhost:5173`.
 
-### 4. Sign up
+### 4. Run the mobile app
 
-Create an account from the landing page. No email verification required.
+```bash
+cd mobile
+npm install
+npx expo start       # scan QR with Expo Go, or press 'i'/'a' for simulators
+```
+
+> **Note:** Face detection (`expo-face-detector`) requires a **custom dev build** — it does not work in Expo Go. Run `npx expo run:ios` or `npx expo run:android` to build locally, or use EAS Build.
+
+Set the API URL for your device (replace with your machine's local IP):
+
+```bash
+EXPO_PUBLIC_API_URL=http://192.168.x.x:3003 npx expo start
+```
+
+### 5. Sign up
+
+Create an account from the landing page (web) or landing screen (mobile). No email verification required.
 
 ---
 

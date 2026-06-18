@@ -1,4 +1,5 @@
 import { Router } from "express";
+import jwt from "jsonwebtoken";
 import { User } from "../models/user";
 import {
   checkDID,
@@ -6,6 +7,8 @@ import {
   setCookie,
   setDIDCookie,
 } from "../plugins/auth";
+
+const SECRET = Bun.env.SAUCE ?? "dev-secret-change-in-production";
 
 export const authRoutes = Router();
 
@@ -23,7 +26,8 @@ authRoutes.post("/signup", async (req, res): Promise<void> => {
     const deviceId = setDIDCookie(res);
     const hashed = await Bun.password.hash(password);
     await User.create({ email, password: hashed, deviceId });
-    res.status(201).json({ message: "Account created" });
+    // deviceId included so mobile clients can store it (web uses the Set-Cookie header)
+    res.status(201).json({ message: "Account created", deviceId });
   } catch (err: any) {
     res.status(500).json({ message: err.message });
   }
@@ -49,10 +53,13 @@ authRoutes.post("/signin", async (req, res): Promise<void> => {
     }
     if (!user.deviceId || did !== user.deviceId) setDIDCookie(res);
 
-    setCookie(res, user._id.toString(), user.deviceId || "");
+    const deviceIdForToken = user.deviceId || "";
+    setCookie(res, user._id.toString(), deviceIdForToken);
+    // accessToken included so mobile clients can store it (web uses the Set-Cookie header)
+    const accessToken = jwt.sign({ id: user._id.toString(), did: deviceIdForToken }, SECRET, { expiresIn: "12h" });
 
     const { password: _, ...safeUser } = user.toObject();
-    res.json({ user: safeUser });
+    res.json({ user: safeUser, accessToken });
   } catch (err: any) {
     res.status(500).json({ message: err.message });
   }
