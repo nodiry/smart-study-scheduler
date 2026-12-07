@@ -19,7 +19,7 @@ export function TopBar({
 }) {
   return (
     <header className="sticky top-0 z-30 flex h-14 shrink-0 items-center justify-between gap-2 border-b border-(--border) bg-(--bg)/80 px-4 text-sm backdrop-blur-md">
-      <a href="https://glasscube.uz" className="flex min-w-0 items-center gap-2">
+      <a href="/" className="flex min-w-0 items-center gap-2">
         <img src="/favicon.png" alt="" className="size-7 shrink-0" />
         <span className="truncate font-bold tracking-tight text-(--text-primary)">
           glasscube <span className="font-medium text-(--text-secondary)">Study</span>
@@ -46,12 +46,10 @@ export function Cooked({ lang }: { lang: Lang }) {
     <p>
       {before}
       <a
-        href="https://github.com/nodiry"
-        target="_blank"
-        rel="noreferrer"
+        href="https://glasscube.uz"
         className="text-(--text-primary) underline underline-offset-4 hover:text-[#4f8ef7]"
       >
-        Nodiry
+        glasscube
       </a>
       {after}
     </p>

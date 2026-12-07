@@ -8,8 +8,8 @@ export const LANG_NAMES: Record<Lang, string> = {
 };
 
 export const COOKED: Record<Lang, [string, string]> = {
-  en: ["Cooked in Glasscube kitchen with love by ", " (chef) ♥️"],
-  ko: ["Glasscube 키친에서 ", " (셰프)가 사랑을 담아 요리했습니다 ♥️"],
-  ru: ["Приготовлено с любовью на кухне Glasscube от ", " (шеф) ♥️"],
-  uz: ["Glasscube oshxonasida ", " (oshpaz) tomonidan mehr bilan pishirildi ♥️"],
+  en: ["Cooked with love by ", " ♥️"],
+  ko: ["", "가 사랑을 담아 요리했어요 ♥️"],
+  ru: ["Приготовлено с любовью в ", " ♥️"],
+  uz: ["", " tomonidan mehr bilan tayyorlandi ♥️"],
 };
