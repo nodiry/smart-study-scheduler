@@ -1,12 +1,10 @@
+import { t } from "../lib/i18n";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   Brain,
   CalendarDays,
   User,
   LogOut,
-  BrainCircuit,
-  Globe,
-  GitBranch,
 } from "lucide-react";
 import { api } from "../api";
 import { toast } from "sonner";
@@ -30,7 +28,7 @@ export default function Sidebar({ active, onSelect, onLogout }: Props) {
       await api.auth.logout();
       onLogout();
     } catch {
-      toast.error("Logout failed");
+      toast.error(t("Logout failed"));
     }
   };
 
@@ -38,18 +36,10 @@ export default function Sidebar({ active, onSelect, onLogout }: Props) {
     <aside
       className="relative flex w-16 shrink-0 flex-col items-center py-4"
       style={{
-        background: "#0a0e1a",
-        borderRight: "1px solid rgba(255,255,255,0.05)",
+        background: "var(--surface)",
+        borderRight: "1px solid rgb(var(--ink) / 0.05)",
       }}
     >
-      {/* Logo */}
-      <div
-        className="mb-6 flex size-9 shrink-0 items-center justify-center rounded-xl text-white"
-        style={{ background: "linear-gradient(135deg, #4f8ef7, #7c6af5)" }}
-      >
-        <img src="/favicon.png" className="size-10" />
-      </div>
-
       {/* Main Panel Nav */}
       <nav className="flex flex-1 flex-col gap-1">
         {NAV.map(({ id, icon: Icon, label }) => (
@@ -58,13 +48,13 @@ export default function Sidebar({ active, onSelect, onLogout }: Props) {
               onClick={() => onSelect(active === id ? null : id)}
               className="relative flex size-10 items-center justify-center rounded-xl transition-all"
               style={{
-                color: active === id ? "#4f8ef7" : "#8899bb",
+                color: active === id ? "#4f8ef7" : "var(--text-secondary)",
                 background:
                   active === id ? "rgba(79,142,247,0.12)" : "transparent",
               }}
               onMouseEnter={(e) => {
                 if (active !== id)
-                  e.currentTarget.style.background = "rgba(255,255,255,0.05)";
+                  e.currentTarget.style.background = "rgb(var(--ink) / 0.05)";
               }}
               onMouseLeave={(e) => {
                 if (active !== id)
@@ -89,82 +79,16 @@ export default function Sidebar({ active, onSelect, onLogout }: Props) {
             <span
               className="pointer-events-none absolute left-full top-1/2 ml-2.5 -translate-y-1/2 whitespace-nowrap rounded-lg border px-2.5 py-1.5 text-xs font-medium text-white opacity-0 transition-opacity group-hover:opacity-100"
               style={{
-                background: "#131b2e",
-                borderColor: "rgba(255,255,255,0.08)",
+                background: "var(--elevated)",
+                borderColor: "rgb(var(--ink) / 0.08)",
                 zIndex: 100,
               }}
             >
-              {label}
+              {t(label)}
             </span>
           </div>
         ))}
 
-        {/* Separator */}
-        <div
-          className="my-2 h-px w-8 self-center"
-          style={{ background: "rgba(255,255,255,0.06)" }}
-        />
-
-        {/* Project Context Links */}
-        <div className="group relative">
-          <a
-            href="https://glasscube.uz"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex size-10 items-center justify-center rounded-xl transition-all"
-            style={{ color: "#8899bb" }}
-            onMouseEnter={(e) => {
-              e.currentTarget.style.background = "rgba(255,255,255,0.05)";
-              e.currentTarget.style.color = "#ffffff";
-            }}
-            onMouseLeave={(e) => {
-              e.currentTarget.style.background = "transparent";
-              e.currentTarget.style.color = "#8899bb";
-            }}
-          >
-            <Globe className="size-4.5" />
-          </a>
-          <span
-            className="pointer-events-none absolute left-full top-1/2 ml-2.5 -translate-y-1/2 whitespace-nowrap rounded-lg border px-2.5 py-1.5 text-xs font-medium text-white opacity-0 transition-opacity group-hover:opacity-100"
-            style={{
-              background: "#131b2e",
-              borderColor: "rgba(255,255,255,0.08)",
-              zIndex: 100,
-            }}
-          >
-            glasscube.uz
-          </span>
-        </div>
-
-        <div className="group relative">
-          <a
-            href="https://github.com/glasscubeio/smart-study-scheduler.git"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex size-10 items-center justify-center rounded-xl transition-all"
-            style={{ color: "#8899bb" }}
-            onMouseEnter={(e) => {
-              e.currentTarget.style.background = "rgba(255,255,255,0.05)";
-              e.currentTarget.style.color = "#ffffff";
-            }}
-            onMouseLeave={(e) => {
-              e.currentTarget.style.background = "transparent";
-              e.currentTarget.style.color = "#8899bb";
-            }}
-          >
-            <GitBranch className="size-4.5" />
-          </a>
-          <span
-            className="pointer-events-none absolute left-full top-1/2 ml-2.5 -translate-y-1/2 whitespace-nowrap rounded-lg border px-2.5 py-1.5 text-xs font-medium text-white opacity-0 transition-opacity group-hover:opacity-100"
-            style={{
-              background: "#131b2e",
-              borderColor: "rgba(255,255,255,0.08)",
-              zIndex: 100,
-            }}
-          >
-            View Repository
-          </span>
-        </div>
       </nav>
 
       {/* Logout */}
@@ -172,14 +96,14 @@ export default function Sidebar({ active, onSelect, onLogout }: Props) {
         <button
           onClick={handleLogout}
           className="flex size-10 items-center justify-center rounded-xl transition-all"
-          style={{ color: "#8899bb" }}
+          style={{ color: "var(--text-secondary)" }}
           onMouseEnter={(e) => {
             e.currentTarget.style.background = "rgba(255,77,106,0.1)";
             e.currentTarget.style.color = "#ff4d6a";
           }}
           onMouseLeave={(e) => {
             e.currentTarget.style.background = "transparent";
-            e.currentTarget.style.color = "#8899bb";
+            e.currentTarget.style.color = "var(--text-secondary)";
           }}
         >
           <LogOut className="size-4.5" />
@@ -187,12 +111,12 @@ export default function Sidebar({ active, onSelect, onLogout }: Props) {
         <span
           className="pointer-events-none absolute left-full top-1/2 ml-2.5 -translate-y-1/2 whitespace-nowrap rounded-lg border px-2.5 py-1.5 text-xs font-medium text-white opacity-0 transition-opacity group-hover:opacity-100"
           style={{
-            background: "#131b2e",
-            borderColor: "rgba(255,255,255,0.08)",
+            background: "var(--elevated)",
+            borderColor: "rgb(var(--ink) / 0.08)",
             zIndex: 100,
           }}
         >
-          Logout
+          {t("Logout")}
         </span>
       </div>
     </aside>

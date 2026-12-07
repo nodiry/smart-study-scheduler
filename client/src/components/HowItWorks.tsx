@@ -1,3 +1,4 @@
+import { t } from "../lib/i18n";
 import { useEffect, useRef, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { X } from "lucide-react";
@@ -83,11 +84,11 @@ function Engine({ active }: { active: boolean }) {
       {/* Core orb */}
       <motion.circle
         cx={0} cy={0} r={22}
-        fill="#0f1628"
+        fill="var(--card)"
         stroke="#4f8ef7"
         strokeWidth={2}
         animate={active ? {
-          fill: ["#0f1628", "#141e3a", "#0f1628"],
+          fill: ["var(--card)", "#141e3a", "var(--card)"],
           strokeOpacity: [0.8, 1, 0.8],
         } : {}}
         transition={{ duration: 1.5, repeat: Infinity }}
@@ -145,7 +146,7 @@ export default function HowItWorks({ onClose }: { onClose: () => void }) {
       {/* Card */}
       <motion.div
         className="relative z-10 w-full max-w-4xl overflow-hidden rounded-2xl border shadow-2xl shadow-black/70"
-        style={{ background: "#080b14", borderColor: "rgba(79,142,247,0.2)" }}
+        style={{ background: "var(--bg)", borderColor: "rgba(79,142,247,0.2)" }}
         initial={{ scale: 0.9, opacity: 0, y: 24 }}
         animate={{ scale: 1, opacity: 1, y: 0 }}
         exit={{ scale: 0.9, opacity: 0, y: 24 }}
@@ -153,11 +154,11 @@ export default function HowItWorks({ onClose }: { onClose: () => void }) {
       >
         {/* Header */}
         <div className="flex items-center justify-between px-6 py-5"
-          style={{ borderBottom: "1px solid rgba(255,255,255,0.06)" }}>
+          style={{ borderBottom: "1px solid rgb(var(--ink) / 0.06)" }}>
           <div>
-            <h2 className="text-xl font-bold text-white">How SmartScheduler Works</h2>
-            <p className="mt-0.5 text-xs" style={{ color: "#8899bb" }}>
-              Real-time data flows into the algorithm — your schedule adapts continuously
+            <h2 className="text-xl font-bold text-white">{t("How it works")}</h2>
+            <p className="mt-0.5 text-xs" style={{ color: "var(--text-secondary)" }}>
+              {t("Real-time data flows into the algorithm, and your schedule adapts continuously")}
             </p>
           </div>
           <button onClick={onClose}
@@ -241,8 +242,8 @@ export default function HowItWorks({ onClose }: { onClose: () => void }) {
 
             {/* Engine label */}
             <text x={ENGINE_X} y={ENGINE_Y + 72} textAnchor="middle"
-              fontSize={10} fill="#8899bb" fontFamily="sans-serif">
-              ADAPTIVE ENGINE
+              fontSize={10} fill="var(--text-secondary)" fontFamily="sans-serif">
+              {t("ADAPTIVE ENGINE")}
             </text>
           </svg>
 
@@ -263,9 +264,9 @@ export default function HowItWorks({ onClose }: { onClose: () => void }) {
               >
                 <span className="text-base">{inp.emoji}</span>
                 <div>
-                  <p className="text-xs font-semibold text-white leading-tight">{inp.label}</p>
+                  <p className="text-xs font-semibold text-white leading-tight">{t(inp.label)}</p>
                   <p className="text-[10px] leading-tight" style={{ color: inp.color + "bb" }}>
-                    {inp.sub}
+                    {t(inp.sub)}
                   </p>
                 </div>
               </motion.div>
@@ -281,14 +282,14 @@ export default function HowItWorks({ onClose }: { onClose: () => void }) {
                 initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}
               >
                 <p className="text-[10px] uppercase tracking-widest" style={{ color: "#4f8ef7" }}>
-                  processing
+                  {t("processing")}
                 </p>
                 <motion.p
                   className="text-xs font-medium text-white mt-0.5"
                   animate={{ opacity: [0.5, 1, 0.5] }}
                   transition={{ duration: 1.5, repeat: Infinity }}
                 >
-                  {["Correlating...", "Learning...", "Optimizing..."][phase % 3]}
+                  {t(["Correlating...", "Learning...", "Optimizing..."][phase % 3])}
                 </motion.p>
               </motion.div>
             )}
@@ -311,16 +312,16 @@ export default function HowItWorks({ onClose }: { onClose: () => void }) {
               >
                 <div className="flex items-center gap-1.5 mb-0.5">
                   <div className="size-1.5 rounded-full" style={{ background: out.color }} />
-                  <p className="text-xs font-semibold text-white">{out.label}</p>
+                  <p className="text-xs font-semibold text-white">{t(out.label)}</p>
                 </div>
-                <p className="text-[10px]" style={{ color: "#8899bb" }}>{out.sub}</p>
+                <p className="text-[10px]" style={{ color: "var(--text-secondary)" }}>{t(out.sub)}</p>
               </motion.div>
             ))}
           </div>
         </div>
 
         {/* Bottom legend */}
-        <div className="px-6 pb-5 pt-2" style={{ borderTop: "1px solid rgba(255,255,255,0.05)" }}>
+        <div className="px-6 pb-5 pt-2" style={{ borderTop: "1px solid rgb(var(--ink) / 0.05)" }}>
           <div className="flex flex-wrap gap-x-6 gap-y-1.5">
             {[
               { label: "Optical data updates every second during sessions", color: "#4f8ef7" },
@@ -329,7 +330,7 @@ export default function HowItWorks({ onClose }: { onClose: () => void }) {
             ].map((item) => (
               <div key={item.label} className="flex items-center gap-2">
                 <div className="size-1.5 rounded-full shrink-0" style={{ background: item.color }} />
-                <span className="text-[11px]" style={{ color: "#8899bb" }}>{item.label}</span>
+                <span className="text-[11px]" style={{ color: "var(--text-secondary)" }}>{t(item.label)}</span>
               </div>
             ))}
           </div>

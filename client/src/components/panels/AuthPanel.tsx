@@ -1,3 +1,4 @@
+import { t } from "../../lib/i18n";
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { X, Mail, Lock, Loader2 } from "lucide-react";
@@ -39,7 +40,7 @@ export default function AuthPanel({
     try {
       if (mode === "signup") {
         await api.auth.signup(data.email, data.password);
-        toast.success("Account created — sign in to continue");
+        toast.success(t("Account created, sign in to continue"));
         onModeChange("signin");
       } else {
         const { user } = await api.auth.signin(data.email, data.password);
@@ -65,7 +66,7 @@ export default function AuthPanel({
       />
       <motion.div
         className="relative z-10 w-full max-w-sm rounded-2xl border p-8 shadow-2xl shadow-black/60"
-        style={{ background: "#0f1628", borderColor: "rgba(255,255,255,0.08)" }}
+        style={{ background: "var(--card)", borderColor: "rgb(var(--ink) / 0.08)" }}
         initial={{ scale: 0.92, opacity: 0 }}
         animate={{ scale: 1, opacity: 1 }}
         exit={{ scale: 0.92, opacity: 0 }}
@@ -79,12 +80,12 @@ export default function AuthPanel({
         </button>
 
         <h2 className="mb-1 text-2xl font-bold text-white">
-          {mode === "signin" ? "Welcome back" : "Create account"}
+          {mode === "signin" ? t("Welcome back") : t("Create account")}
         </h2>
-        <p className="mb-7 text-sm" style={{ color: "#8899bb" }}>
+        <p className="mb-7 text-sm" style={{ color: "var(--text-secondary)" }}>
           {mode === "signin"
-            ? "Sign in to your study space"
-            : "Start your smarter study journey"}
+            ? t("Sign in to your study space")
+            : t("Start your smarter study journey")}
         </p>
 
         <form onSubmit={handleSubmit(onSubmit)} className="space-y-4">
@@ -92,28 +93,28 @@ export default function AuthPanel({
             <div className="relative">
               <Mail
                 className="absolute left-3 top-1/2 -translate-y-1/2 size-4"
-                style={{ color: "#8899bb" }}
+                style={{ color: "var(--text-secondary)" }}
               />
               <input
                 {...register("email")}
                 type="email"
-                placeholder="Email"
-                className="w-full rounded-xl py-3 pl-10 pr-4 text-white placeholder-[#8899bb] transition-colors focus:outline-none"
+                placeholder={t("Email")}
+                className="w-full rounded-xl py-3 pl-10 pr-4 text-white placeholder-(--text-secondary) transition-colors focus:outline-none"
                 style={{
-                  background: "rgba(255,255,255,0.04)",
-                  border: "1px solid rgba(255,255,255,0.08)",
+                  background: "rgb(var(--ink) / 0.04)",
+                  border: "1px solid rgb(var(--ink) / 0.08)",
                 }}
                 onFocus={(e) =>
                   (e.currentTarget.style.borderColor = "rgba(79,142,247,0.5)")
                 }
                 onBlur={(e) =>
-                  (e.currentTarget.style.borderColor = "rgba(255,255,255,0.08)")
+                  (e.currentTarget.style.borderColor = "rgb(var(--ink) / 0.08)")
                 }
               />
             </div>
             {errors.email && (
               <p className="mt-1 text-xs text-red-400">
-                {errors.email.message}
+                {t(errors.email.message ?? "")}
               </p>
             )}
           </div>
@@ -122,28 +123,28 @@ export default function AuthPanel({
             <div className="relative">
               <Lock
                 className="absolute left-3 top-1/2 -translate-y-1/2 size-4"
-                style={{ color: "#8899bb" }}
+                style={{ color: "var(--text-secondary)" }}
               />
               <input
                 {...register("password")}
                 type="password"
-                placeholder="Password"
-                className="w-full rounded-xl py-3 pl-10 pr-4 text-white placeholder-[#8899bb] transition-colors focus:outline-none"
+                placeholder={t("Password")}
+                className="w-full rounded-xl py-3 pl-10 pr-4 text-white placeholder-(--text-secondary) transition-colors focus:outline-none"
                 style={{
-                  background: "rgba(255,255,255,0.04)",
-                  border: "1px solid rgba(255,255,255,0.08)",
+                  background: "rgb(var(--ink) / 0.04)",
+                  border: "1px solid rgb(var(--ink) / 0.08)",
                 }}
                 onFocus={(e) =>
                   (e.currentTarget.style.borderColor = "rgba(79,142,247,0.5)")
                 }
                 onBlur={(e) =>
-                  (e.currentTarget.style.borderColor = "rgba(255,255,255,0.08)")
+                  (e.currentTarget.style.borderColor = "rgb(var(--ink) / 0.08)")
                 }
               />
             </div>
             {errors.password && (
               <p className="mt-1 text-xs text-red-400">
-                {errors.password.message}
+                {t(errors.password.message ?? "")}
               </p>
             )}
           </div>
@@ -151,18 +152,18 @@ export default function AuthPanel({
           <button
             type="submit"
             disabled={loading}
-            className="mt-2 flex w-full items-center justify-center gap-2 rounded-xl py-3 font-semibold text-white transition-all disabled:opacity-50"
+            className="mt-2 flex w-full items-center justify-center gap-2 rounded-xl py-3 font-semibold text-[#fff] transition-all disabled:opacity-50"
             style={{
               background: "linear-gradient(135deg, #4f8ef7, #7c6af5)",
             }}
           >
             {loading && <Loader2 className="size-4 animate-spin" />}
-            {mode === "signin" ? "Sign In" : "Create Account"}
+            {mode === "signin" ? t("Sign In") : t("Create Account")}
           </button>
         </form>
 
-        <p className="mt-5 text-center text-sm" style={{ color: "#8899bb" }}>
-          {mode === "signin" ? "No account? " : "Have an account? "}
+        <p className="mt-5 text-center text-sm" style={{ color: "var(--text-secondary)" }}>
+          {mode === "signin" ? t("No account?") : t("Have an account?")}{" "}
           <button
             onClick={() =>
               onModeChange(mode === "signin" ? "signup" : "signin")
@@ -170,7 +171,7 @@ export default function AuthPanel({
             className="font-medium transition-colors hover:opacity-80"
             style={{ color: "#4f8ef7" }}
           >
-            {mode === "signin" ? "Sign up" : "Sign in"}
+            {mode === "signin" ? t("Sign up") : t("Sign in")}
           </button>
         </p>
       </motion.div>

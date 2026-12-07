@@ -151,7 +151,7 @@ function QuestionRunner({
       <div className="px-5 pt-4 pb-2">
         <div
           className="mb-1.5 flex justify-between text-xs"
-          style={{ color: "#8899bb" }}
+          style={{ color: "var(--text-secondary)" }}
         >
           <span>{title}</span>
           <span>
@@ -160,7 +160,7 @@ function QuestionRunner({
         </div>
         <div
           className="h-1 overflow-hidden rounded-full"
-          style={{ background: "rgba(255,255,255,0.08)" }}
+          style={{ background: "rgb(var(--ink) / 0.08)" }}
         >
           <motion.div
             className="h-full rounded-full"
@@ -191,18 +191,18 @@ function QuestionRunner({
                   onClick={() => answer(c.score)}
                   className="w-full rounded-xl px-4 py-3 text-left text-sm transition-all"
                   style={{
-                    background: "rgba(255,255,255,0.04)",
-                    border: "1px solid rgba(255,255,255,0.07)",
-                    color: "#e0e8ff",
+                    background: "rgb(var(--ink) / 0.04)",
+                    border: "1px solid rgb(var(--ink) / 0.07)",
+                    color: "var(--text-primary)",
                   }}
                   onMouseEnter={(e) => {
                     e.currentTarget.style.background = `${color}18`;
                     e.currentTarget.style.borderColor = `${color}35`;
                   }}
                   onMouseLeave={(e) => {
-                    e.currentTarget.style.background = "rgba(255,255,255,0.04)";
+                    e.currentTarget.style.background = "rgb(var(--ink) / 0.04)";
                     e.currentTarget.style.borderColor =
-                      "rgba(255,255,255,0.07)";
+                      "rgb(var(--ink) / 0.07)";
                   }}
                 >
                   {c.text}
@@ -216,22 +216,22 @@ function QuestionRunner({
       {/* Nav */}
       <div
         className="flex items-center gap-3 px-5 py-4"
-        style={{ borderTop: "1px solid rgba(255,255,255,0.06)" }}
+        style={{ borderTop: "1px solid rgb(var(--ink) / 0.06)" }}
       >
         <button
           onClick={() => (current > 0 ? setCurrent((c) => c - 1) : onBack())}
           className="flex items-center gap-1.5 rounded-xl px-4 py-2.5 text-sm font-medium transition-all"
           style={{
-            background: "rgba(255,255,255,0.05)",
-            color: "#8899bb",
+            background: "rgb(var(--ink) / 0.05)",
+            color: "var(--text-secondary)",
           }}
         >
           <ChevronLeft className="size-4" />
-          Back
+          {t("Back")}
         </button>
         <div
           className="flex-1 text-center text-xs"
-          style={{ color: "#8899bb" }}
+          style={{ color: "var(--text-secondary)" }}
         >
           {questions.length - current - 1} remaining
         </div>
@@ -296,8 +296,8 @@ function MctqForm({
   const inputCls =
     "w-full rounded-xl px-3 py-2.5 text-sm text-white focus:outline-none";
   const inputStyle = {
-    background: "rgba(255,255,255,0.04)",
-    border: "1px solid rgba(255,255,255,0.08)",
+    background: "rgb(var(--ink) / 0.04)",
+    border: "1px solid rgb(var(--ink) / 0.08)",
   };
 
   return (
@@ -306,7 +306,7 @@ function MctqForm({
         {/* Chronotype */}
         <div>
           <p className="mb-2 text-sm font-medium text-white">
-            I am naturally a…
+            {t("I am naturally a…")}
           </p>
           <div className="space-y-2">
             {(
@@ -320,18 +320,18 @@ function MctqForm({
                   background:
                     chronotype === c
                       ? "rgba(16,217,160,0.12)"
-                      : "rgba(255,255,255,0.04)",
+                      : "rgb(var(--ink) / 0.04)",
                   border:
                     chronotype === c
                       ? "1px solid rgba(16,217,160,0.3)"
-                      : "1px solid rgba(255,255,255,0.07)",
-                  color: chronotype === c ? "#10d9a0" : "#e0e8ff",
+                      : "1px solid rgb(var(--ink) / 0.07)",
+                  color: chronotype === c ? "#10d9a0" : "var(--text-primary)",
                 }}
               >
                 <div
                   className="size-4 rounded-full border-2 flex items-center justify-center"
                   style={{
-                    borderColor: chronotype === c ? "#10d9a0" : "#8899bb",
+                    borderColor: chronotype === c ? "#10d9a0" : "var(--text-secondary)",
                   }}
                 >
                   {chronotype === c && (
@@ -341,7 +341,7 @@ function MctqForm({
                     />
                   )}
                 </div>
-                {c}
+                {t(c)}
               </button>
             ))}
           </div>
@@ -350,7 +350,7 @@ function MctqForm({
         {/* Sleep schedule */}
         <div>
           <p className="mb-2 text-sm font-medium text-white">
-            Work day sleep schedule
+            {t("Work day sleep schedule")}
           </p>
           <div className="grid grid-cols-2 gap-3">
             {[
@@ -360,9 +360,9 @@ function MctqForm({
               <div key={label}>
                 <label
                   className="mb-1 block text-xs"
-                  style={{ color: "#8899bb" }}
+                  style={{ color: "var(--text-secondary)" }}
                 >
-                  {label}
+                  {t(label)}
                 </label>
                 <input
                   type="time"
@@ -378,7 +378,7 @@ function MctqForm({
 
         <div>
           <p className="mb-2 text-sm font-medium text-white">
-            Free day sleep schedule
+            {t("Free day sleep schedule")}
           </p>
           <div className="grid grid-cols-2 gap-3">
             {[
@@ -388,9 +388,9 @@ function MctqForm({
               <div key={label}>
                 <label
                   className="mb-1 block text-xs"
-                  style={{ color: "#8899bb" }}
+                  style={{ color: "var(--text-secondary)" }}
                 >
-                  {label}
+                  {t(label)}
                 </label>
                 <input
                   type="time"
@@ -407,7 +407,7 @@ function MctqForm({
         {/* Energy levels */}
         <div>
           <p className="mb-2 text-sm font-medium text-white">
-            Typical energy levels (1–10)
+            {t("Typical energy levels (1–10)")}
           </p>
           {[
             {
@@ -424,7 +424,7 @@ function MctqForm({
           ].map(({ label, value, onChange }) => (
             <div key={label} className="mb-3">
               <div className="flex justify-between text-xs mb-1.5">
-                <span style={{ color: "#8899bb" }}>{label}</span>
+                <span style={{ color: "var(--text-secondary)" }}>{t(label)}</span>
                 <span className="text-white font-medium">{value}</span>
               </div>
               <input
@@ -442,22 +442,22 @@ function MctqForm({
 
       <div
         className="flex gap-3 px-5 py-4"
-        style={{ borderTop: "1px solid rgba(255,255,255,0.06)" }}
+        style={{ borderTop: "1px solid rgb(var(--ink) / 0.06)" }}
       >
         <button
           onClick={onBack}
           className="flex items-center gap-1.5 rounded-xl px-4 py-2.5 text-sm font-medium transition-all"
-          style={{ background: "rgba(255,255,255,0.05)", color: "#8899bb" }}
+          style={{ background: "rgb(var(--ink) / 0.05)", color: "var(--text-secondary)" }}
         >
           <ChevronLeft className="size-4" />
-          Back
+          {t("Back")}
         </button>
         <button
           onClick={submit}
-          className="flex flex-1 items-center justify-center gap-2 rounded-xl py-2.5 text-sm font-semibold text-white transition-all"
+          className="flex flex-1 items-center justify-center gap-2 rounded-xl py-2.5 text-sm font-semibold text-[#fff] transition-all"
           style={{ background: "linear-gradient(135deg, #10d9a0, #4f8ef7)" }}
         >
-          Save Results
+          {t("Save Results")}
           <ChevronRight className="size-4" />
         </button>
       </div>
@@ -540,14 +540,14 @@ export default function TestPanel({ user, onUserChange, onClose }: Props) {
     }
   };
 
-  const testInfo = TESTS.find((t) => t.id === active);
+  const testInfo = TESTS.find((test) => test.id === active);
 
   return (
     <motion.div
       className="absolute inset-y-0 right-0 z-20 flex w-96 flex-col shadow-2xl shadow-black/50"
       style={{
-        background: "#0f1628",
-        borderLeft: "1px solid rgba(255,255,255,0.07)",
+        background: "var(--card)",
+        borderLeft: "1px solid rgb(var(--ink) / 0.07)",
       }}
       initial={{ x: "100%" }}
       animate={{ x: 0 }}
@@ -557,12 +557,12 @@ export default function TestPanel({ user, onUserChange, onClose }: Props) {
       {/* Header */}
       <div
         className="flex items-center justify-between px-5 py-4"
-        style={{ borderBottom: "1px solid rgba(255,255,255,0.06)" }}
+        style={{ borderBottom: "1px solid rgb(var(--ink) / 0.06)" }}
       >
         <div className="flex items-center gap-2.5">
           <Brain className="size-5" style={{ color: "#4f8ef7" }} />
           <h2 className="font-semibold text-white">
-            {active ? testInfo?.title : t("personalityTests")}
+            {active ? t(testInfo?.title ?? "") : t("Personality Tests")}
           </h2>
         </div>
         <button
@@ -578,25 +578,25 @@ export default function TestPanel({ user, onUserChange, onClose }: Props) {
         {saving && (
           <motion.div
             className="absolute inset-0 z-30 flex flex-col items-center justify-center gap-3"
-            style={{ background: "#0f1628" }}
+            style={{ background: "var(--card)" }}
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
           >
             <Loader2 className="size-8 animate-spin" style={{ color: "#4f8ef7" }} />
-            <p className="text-sm" style={{ color: "#8899bb" }}>{t("saving")}</p>
+            <p className="text-sm" style={{ color: "var(--text-secondary)" }}>{t("Saving results…")}</p>
           </motion.div>
         )}
         {done && (
           <motion.div
             className="absolute inset-0 z-30 flex flex-col items-center justify-center gap-3"
-            style={{ background: "#0f1628" }}
+            style={{ background: "var(--card)" }}
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0 }}
           >
             <CheckCircle2 className="size-12" style={{ color: "#10d9a0" }} />
-            <p className="text-base font-semibold text-white">{t("resultsSaved")}</p>
+            <p className="text-base font-semibold text-white">{t("Results saved!")}</p>
           </motion.div>
         )}
       </AnimatePresence>
@@ -604,43 +604,42 @@ export default function TestPanel({ user, onUserChange, onClose }: Props) {
       {/* Content */}
       {!active ? (
         <div className="flex-1 overflow-y-auto p-5 space-y-3">
-          <p className="text-xs" style={{ color: "#8899bb" }}>
-            Complete these tests to unlock your personalized schedule. Your
-            results improve over time.
+          <p className="text-xs" style={{ color: "var(--text-secondary)" }}>
+            {t("Complete these tests to unlock your personalized schedule. Your results improve over time.")}
           </p>
-          {TESTS.map((t) => {
-            const completed = t.hasResult(user);
+          {TESTS.map((test) => {
+            const completed = test.hasResult(user);
             return (
               <button
-                key={t.id!}
-                onClick={() => startTest(t.id!)}
+                key={test.id!}
+                onClick={() => startTest(test.id!)}
                 disabled={loadingQ}
                 className="flex w-full items-start gap-4 rounded-xl p-4 text-left transition-all disabled:opacity-50"
                 style={{
-                  background: "rgba(255,255,255,0.03)",
-                  border: "1px solid rgba(255,255,255,0.07)",
+                  background: "rgb(var(--ink) / 0.03)",
+                  border: "1px solid rgb(var(--ink) / 0.07)",
                 }}
                 onMouseEnter={(e) => {
-                  e.currentTarget.style.background = `${t.color}0d`;
-                  e.currentTarget.style.borderColor = `${t.color}25`;
+                  e.currentTarget.style.background = `${test.color}0d`;
+                  e.currentTarget.style.borderColor = `${test.color}25`;
                 }}
                 onMouseLeave={(e) => {
-                  e.currentTarget.style.background = "rgba(255,255,255,0.03)";
-                  e.currentTarget.style.borderColor = "rgba(255,255,255,0.07)";
+                  e.currentTarget.style.background = "rgb(var(--ink) / 0.03)";
+                  e.currentTarget.style.borderColor = "rgb(var(--ink) / 0.07)";
                 }}
               >
                 <div
                   className="flex size-10 shrink-0 items-center justify-center rounded-xl"
                   style={{
-                    background: `${t.color}18`,
-                    border: `1px solid ${t.color}30`,
+                    background: `${test.color}18`,
+                    border: `1px solid ${test.color}30`,
                   }}
                 >
-                  <Brain className="size-5" style={{ color: t.color }} />
+                  <Brain className="size-5" style={{ color: test.color }} />
                 </div>
                 <div className="flex-1 min-w-0">
                   <div className="flex items-center gap-2">
-                    <p className="font-medium text-white">{t.title}</p>
+                    <p className="font-medium text-white">{t(test.title)}</p>
                     {completed && (
                       <CheckCircle2
                         className="size-3.5 shrink-0"
@@ -648,16 +647,16 @@ export default function TestPanel({ user, onUserChange, onClose }: Props) {
                       />
                     )}
                   </div>
-                  <p className="mt-0.5 text-xs" style={{ color: "#8899bb" }}>
-                    {t.desc}
+                  <p className="mt-0.5 text-xs" style={{ color: "var(--text-secondary)" }}>
+                    {t(test.desc)}
                   </p>
-                  <p className="mt-1.5 text-xs" style={{ color: t.color }}>
-                    {t.time} · {completed ? "Retake" : "Start"}
+                  <p className="mt-1.5 text-xs" style={{ color: test.color }}>
+                    {test.time} · {completed ? t("Retake") : t("Start")}
                   </p>
                 </div>
                 <ChevronRight
                   className="size-4 shrink-0 mt-1"
-                  style={{ color: "#8899bb" }}
+                  style={{ color: "var(--text-secondary)" }}
                 />
               </button>
             );
@@ -680,7 +679,7 @@ export default function TestPanel({ user, onUserChange, onClose }: Props) {
           }
           onDone={handleDone}
           onBack={() => setActive(null)}
-          title={testInfo?.title ?? ""}
+          title={t(testInfo?.title ?? "")}
           color={testInfo?.color ?? "#4f8ef7"}
         />
       ) : (

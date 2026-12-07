@@ -88,13 +88,13 @@ export default function Session({ user }: { user: User }) {
   const focusColor = focusScore > 70 ? "#10d9a0" : focusScore > 40 ? "#f7a14f" : "#ff4d6a";
 
   return (
-    <div className="flex h-full flex-col" style={{ background: "#080b14" }}>
+    <div className="flex h-full flex-col" style={{ background: "var(--bg)" }}>
       {/* Top bar */}
       <div className="flex items-center justify-between px-6 py-3"
-        style={{ borderBottom: "1px solid rgba(255,255,255,0.05)" }}>
+        style={{ borderBottom: "1px solid rgb(var(--ink) / 0.05)" }}>
         <div className="flex items-center gap-3">
-          <BookOpen className="size-4" style={{ color: "#8899bb" }} />
-          <span className="text-sm font-medium text-white">{t("studySession")}</span>
+          <BookOpen className="size-4" style={{ color: "var(--text-secondary)" }} />
+          <span className="text-sm font-medium text-white">{t("Study Session")}</span>
           {running && (
             <motion.span
               className="flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-medium"
@@ -102,7 +102,7 @@ export default function Session({ user }: { user: User }) {
               initial={{ opacity: 0, scale: 0.9 }} animate={{ opacity: 1, scale: 1 }}
             >
               <span className="size-1.5 rounded-full animate-pulse" style={{ background: "#10d9a0" }} />
-              {t("active")}
+              {t("Active")}
             </motion.span>
           )}
         </div>
@@ -111,9 +111,9 @@ export default function Session({ user }: { user: User }) {
           <button onClick={toggleCamera}
             className="flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-medium transition-all"
             style={{
-              color: cameraOn ? "#4f8ef7" : "#8899bb",
-              background: cameraOn ? "rgba(79,142,247,0.1)" : "rgba(255,255,255,0.04)",
-              border: "1px solid rgba(255,255,255,0.06)",
+              color: cameraOn ? "#4f8ef7" : "var(--text-secondary)",
+              background: cameraOn ? "rgba(79,142,247,0.1)" : "rgb(var(--ink) / 0.04)",
+              border: "1px solid rgb(var(--ink) / 0.06)",
             }}
           >
             {cameraOn ? <Camera className="size-3.5" /> : <CameraOff className="size-3.5" />}
@@ -124,12 +124,12 @@ export default function Session({ user }: { user: User }) {
             <button onClick={() => setShowFeed((v) => !v)}
               className="rounded-lg px-3 py-1.5 text-xs font-medium transition-all"
               style={{
-                color: showFeed ? "#7c6af5" : "#8899bb",
-                background: showFeed ? "rgba(124,106,245,0.1)" : "rgba(255,255,255,0.04)",
-                border: "1px solid rgba(255,255,255,0.06)",
+                color: showFeed ? "#7c6af5" : "var(--text-secondary)",
+                background: showFeed ? "rgba(124,106,245,0.1)" : "rgb(var(--ink) / 0.04)",
+                border: "1px solid rgb(var(--ink) / 0.06)",
               }}
             >
-              {showFeed ? "Hide feed" : "Show feed"}
+              {showFeed ? t("Hide feed") : t("Show feed")}
             </button>
           )}
         </div>
@@ -141,16 +141,16 @@ export default function Session({ user }: { user: User }) {
         <div className="relative">
           <button onClick={() => setShowPicker((v) => !v)}
             className="flex items-center gap-2 rounded-xl px-5 py-2.5 font-medium text-white transition-all"
-            style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.08)" }}
+            style={{ background: "rgb(var(--ink) / 0.04)", border: "1px solid rgb(var(--ink) / 0.08)" }}
           >
-            {subject || t("selectSubject")}
-            <ChevronDown className="size-4" style={{ color: "#8899bb" }} />
+            {subject || t("Select subject")}
+            <ChevronDown className="size-4" style={{ color: "var(--text-secondary)" }} />
           </button>
           <AnimatePresence>
             {showPicker && user.subjects?.length > 0 && (
               <motion.div
                 className="absolute left-0 top-full z-20 mt-2 overflow-hidden rounded-xl border"
-                style={{ background: "#131b2e", borderColor: "rgba(255,255,255,0.08)", minWidth: 180 }}
+                style={{ background: "var(--elevated)", borderColor: "rgb(var(--ink) / 0.08)", minWidth: 180 }}
                 initial={{ opacity: 0, y: -8, scale: 0.97 }}
                 animate={{ opacity: 1, y: 0, scale: 1 }}
                 exit={{ opacity: 0, y: -8, scale: 0.97 }}
@@ -188,16 +188,16 @@ export default function Session({ user }: { user: User }) {
             {fmt(elapsed)}
           </div>
           {running && (
-            <motion.p className="mt-2 text-sm" style={{ color: "#8899bb" }}
+            <motion.p className="mt-2 text-sm" style={{ color: "var(--text-secondary)" }}
               initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
-              {t("stayFocused")}
+              {t("Stay focused. You're doing great.")}
             </motion.p>
           )}
         </div>
 
         {/* Start / Stop */}
         <motion.button onClick={toggleSession}
-          className="flex size-14 items-center justify-center rounded-full text-white shadow-lg"
+          className="flex size-14 items-center justify-center rounded-full text-[#fff] shadow-lg"
           style={{
             background: running ? "rgba(255,77,106,0.15)" : "linear-gradient(135deg, #4f8ef7, #7c6af5)",
             border: running ? "1px solid rgba(255,77,106,0.3)" : "none",
@@ -225,7 +225,7 @@ export default function Session({ user }: { user: User }) {
             width: showFeed ? 200 : 2,
             height: showFeed ? 150 : 2,
             opacity: showFeed ? 1 : 0,
-            border: showFeed ? "1px solid rgba(255,255,255,0.1)" : "none",
+            border: showFeed ? "1px solid rgb(var(--ink) / 0.1)" : "none",
             transition: "all 0.35s ease",
             zIndex: 20,
             pointerEvents: showFeed ? "auto" : "none",
@@ -243,7 +243,7 @@ export default function Session({ user }: { user: User }) {
             initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}
           >
             {cameraError ? (
-              <p className="text-xs px-3" style={{ color: "#8899bb" }}>{t("cameraUnavailable")}</p>
+              <p className="text-xs px-3" style={{ color: "var(--text-secondary)" }}>{t("Camera unavailable")}</p>
             ) : (
               <div className="size-5 animate-spin rounded-full border-2"
                 style={{ borderColor: "rgba(79,142,247,0.2)", borderTopColor: "#4f8ef7" }} />

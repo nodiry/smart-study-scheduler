@@ -4,10 +4,17 @@ import Landing from "./components/Landing";
 import StudyApp from "./components/StudyApp";
 import { api } from "./api";
 import type { User } from "./types";
+import { getLang, setLang } from "./lib/i18n";
+import type { Lang } from "./lib/lang";
 
 export default function App() {
   const [user, setUser] = useState<User | null>(null);
   const [loading, setLoading] = useState(true);
+  const [lang, setLangState] = useState<Lang>(getLang);
+  const changeLang = (l: Lang) => {
+    setLang(l);
+    setLangState(l);
+  };
 
   useEffect(() => {
     api.user
@@ -17,14 +24,7 @@ export default function App() {
       .finally(() => setLoading(false));
   }, []);
 
-  useEffect(() => {
-    const theme = "dark";
-    const isDark =
-      theme === "dark" ||
-      (theme === "system" &&
-        window.matchMedia("(prefers-color-scheme: dark)").matches);
-    document.documentElement.classList.toggle("dark", isDark);
-  });
+
 
   const handleLogin = (u: User) => setUser(u);
 
@@ -35,7 +35,7 @@ export default function App() {
 
   if (loading) {
     return (
-      <div className="flex h-screen items-center justify-center bg-[#080b14]">
+      <div className="flex h-dvh items-center justify-center bg-(--bg)">
         <div className="size-9 rounded-full border-2 border-blue-500/20 border-t-blue-500 animate-spin" />
       </div>
     );
@@ -43,9 +43,11 @@ export default function App() {
 
   return (
     <>
-      <Toaster position="bottom-right" theme="dark" richColors />
+      <Toaster position="bottom-right" theme="system" richColors />
       {user ? (
         <StudyApp
+          lang={lang}
+          setLang={changeLang}
           user={user}
           onUserChange={(u) => {
             if (!u) handleLogout();
@@ -53,7 +55,7 @@ export default function App() {
           }}
         />
       ) : (
-        <Landing onLogin={handleLogin} />
+        <Landing onLogin={handleLogin} lang={lang} setLang={changeLang} />
       )}
     </>
   );

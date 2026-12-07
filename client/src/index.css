@@ -1,6 +1,8 @@
 @import "tailwindcss";
 
 :root {
+  color-scheme: dark;
+  --ink: 255 255 255;
   --bg: #080b14;
   --surface: #0a0e1a;
   --card: #0f1628;
@@ -14,8 +16,29 @@
   --text-secondary: #8899bb;
 }
 
+@media (prefers-color-scheme: light) {
+  :root {
+    color-scheme: light;
+    --ink: 15 23 42;
+    --bg: #f4f6fb;
+    --surface: #ffffff;
+    --card: #ffffff;
+    --elevated: #eef1f8;
+    --border: rgba(15, 23, 42, 0.08);
+    --text-primary: #0f172a;
+    --text-secondary: #55617d;
+    --color-white: #0f172a;
+  }
+}
+
 * {
   box-sizing: border-box;
+}
+
+html,
+body {
+  background: var(--bg);
+  overscroll-behavior: none;
 }
 
 body {
@@ -34,7 +57,7 @@ body {
   background: transparent;
 }
 ::-webkit-scrollbar-thumb {
-  background: rgba(255, 255, 255, 0.1);
+  background: rgb(var(--ink) / 0.1);
   border-radius: 2px;
 }
 

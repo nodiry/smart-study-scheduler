@@ -1,3 +1,4 @@
+import { t } from "../../lib/i18n";
 import { motion } from "framer-motion";
 import { X, CalendarDays, Clock, Sparkles, BarChart2 } from "lucide-react";
 import {
@@ -35,8 +36,8 @@ export default function SchedulePanel({ user, onClose }: Props) {
     <motion.div
       className="absolute inset-y-0 right-0 z-20 flex w-96 flex-col shadow-2xl shadow-black/50"
       style={{
-        background: "#0f1628",
-        borderLeft: "1px solid rgba(255,255,255,0.07)",
+        background: "var(--card)",
+        borderLeft: "1px solid rgb(var(--ink) / 0.07)",
       }}
       initial={{ x: "100%" }}
       animate={{ x: 0 }}
@@ -46,11 +47,11 @@ export default function SchedulePanel({ user, onClose }: Props) {
       {/* Header */}
       <div
         className="flex items-center justify-between px-5 py-4"
-        style={{ borderBottom: "1px solid rgba(255,255,255,0.06)" }}
+        style={{ borderBottom: "1px solid rgb(var(--ink) / 0.06)" }}
       >
         <div className="flex items-center gap-2.5">
           <CalendarDays className="size-5" style={{ color: "#4f8ef7" }} />
-          <h2 className="font-semibold text-white">Schedule</h2>
+          <h2 className="font-semibold text-white">{t("Schedule")}</h2>
         </div>
         <button
           onClick={onClose}
@@ -71,26 +72,26 @@ export default function SchedulePanel({ user, onClose }: Props) {
         >
           <div className="flex items-center gap-2">
             <Sparkles className="size-4" style={{ color: "#4f8ef7" }} />
-            <span className="text-sm font-medium text-white">Your Profile</span>
+            <span className="text-sm font-medium text-white">{t("Your Profile")}</span>
           </div>
           <div className="grid grid-cols-2 gap-2 text-xs">
             <div
               className="rounded-lg p-2.5"
-              style={{ background: "rgba(255,255,255,0.04)" }}
+              style={{ background: "rgb(var(--ink) / 0.04)" }}
             >
-              <p style={{ color: "#8899bb" }}>Chronotype</p>
-              <p className="mt-0.5 font-medium text-white">{chronotype}</p>
+              <p style={{ color: "var(--text-secondary)" }}>{t("Chronotype")}</p>
+              <p className="mt-0.5 font-medium text-white">{t(chronotype)}</p>
             </div>
             <div
               className="rounded-lg p-2.5"
-              style={{ background: "rgba(255,255,255,0.04)" }}
+              style={{ background: "rgb(var(--ink) / 0.04)" }}
             >
               <div
                 className="flex items-center gap-1"
-                style={{ color: "#8899bb" }}
+                style={{ color: "var(--text-secondary)" }}
               >
                 <Clock className="size-3" />
-                <span>Peak Hours</span>
+                <span>{t("Peak Hours")}</span>
               </div>
               <p className="mt-0.5 font-medium text-white">{peaks}</p>
             </div>
@@ -100,12 +101,12 @@ export default function SchedulePanel({ user, onClose }: Props) {
             <div className="space-y-1.5">
               {ocean.map(({ label, score }) => (
                 <div key={label} className="flex items-center gap-2">
-                  <span className="w-24 text-xs" style={{ color: "#8899bb" }}>
-                    {label}
+                  <span className="w-24 text-xs" style={{ color: "var(--text-secondary)" }}>
+                    {t(label)}
                   </span>
                   <div
                     className="h-1.5 flex-1 overflow-hidden rounded-full"
-                    style={{ background: "rgba(255,255,255,0.08)" }}
+                    style={{ background: "rgb(var(--ink) / 0.08)" }}
                   >
                     <motion.div
                       className="h-full rounded-full"
@@ -131,9 +132,9 @@ export default function SchedulePanel({ user, onClose }: Props) {
         {user.subjects?.length === 0 && (
           <div
             className="rounded-xl p-4 text-center text-sm"
-            style={{ color: "#8899bb" }}
+            style={{ color: "var(--text-secondary)" }}
           >
-            Add subjects in Profile to see schedule suggestions.
+            {t("Add subjects in Profile to see schedule suggestions.")}
           </div>
         )}
 
@@ -147,7 +148,7 @@ export default function SchedulePanel({ user, onClose }: Props) {
               color: "#f7a14f",
             }}
           >
-            Take the MCTQ test to unlock accurate schedule suggestions.
+            {t("Take the MCTQ test to unlock accurate schedule suggestions.")}
           </div>
         )}
 
@@ -157,21 +158,21 @@ export default function SchedulePanel({ user, onClose }: Props) {
             <BarChart2 className="size-4" style={{ color: "#10d9a0" }} />
             <p
               className="text-xs font-medium uppercase tracking-wider"
-              style={{ color: "#8899bb" }}
+              style={{ color: "var(--text-secondary)" }}
             >
-              Focus History
+              {t("Focus History")}
             </p>
           </div>
           {insights.length === 0 ? (
             <div
               className="rounded-xl p-4 text-center text-xs"
               style={{
-                color: "#8899bb",
-                background: "rgba(255,255,255,0.03)",
-                border: "1px solid rgba(255,255,255,0.06)",
+                color: "var(--text-secondary)",
+                background: "rgb(var(--ink) / 0.03)",
+                border: "1px solid rgb(var(--ink) / 0.06)",
               }}
             >
-              Start a session to see your focus patterns here.
+              {t("Start a session to see your focus patterns here.")}
             </div>
           ) : (
             <div
@@ -197,7 +198,7 @@ export default function SchedulePanel({ user, onClose }: Props) {
                       y1={y}
                       x2="320"
                       y2={y}
-                      stroke="rgba(255,255,255,0.06)"
+                      stroke="rgb(var(--ink) / 0.06)"
                       strokeWidth="1"
                     />
                   );
@@ -249,7 +250,7 @@ export default function SchedulePanel({ user, onClose }: Props) {
               </svg>
               <p
                 className="mt-1 text-center text-xs"
-                style={{ color: "#8899bb" }}
+                style={{ color: "var(--text-secondary)" }}
               >
                 Peak:{" "}
                 <span style={{ color: "#10d9a0" }}>
@@ -276,22 +277,22 @@ export default function SchedulePanel({ user, onClose }: Props) {
           <div className="space-y-3">
             <p
               className="text-xs font-medium uppercase tracking-wider"
-              style={{ color: "#8899bb" }}
+              style={{ color: "var(--text-secondary)" }}
             >
-              Suggested Weekly Plan
+              {t("Suggested Weekly Plan")}
             </p>
             {DAYS.map((day) => {
               const dayBlocks = byDay[day];
               if (!dayBlocks.length) return null;
               return (
                 <div key={day}>
-                  <p className="mb-1.5 text-xs font-medium text-white">{day}</p>
+                  <p className="mb-1.5 text-xs font-medium text-white">{t(day)}</p>
                   <div className="space-y-1.5">
                     {dayBlocks.map((b, i) => (
                       <motion.div
                         key={i}
                         className="flex items-center gap-3 rounded-lg px-3 py-2.5"
-                        style={{ background: "rgba(255,255,255,0.04)" }}
+                        style={{ background: "rgb(var(--ink) / 0.04)" }}
                         initial={{ opacity: 0, x: -8 }}
                         animate={{ opacity: 1, x: 0 }}
                         transition={{ delay: i * 0.05 }}
@@ -306,14 +307,14 @@ export default function SchedulePanel({ user, onClose }: Props) {
                           </p>
                           <p
                             className="text-xs capitalize"
-                            style={{ color: "#8899bb" }}
+                            style={{ color: "var(--text-secondary)" }}
                           >
-                            {b.type}
+                            {t(b.type)}
                           </p>
                         </div>
                         <span
                           className="text-xs tabular-nums"
-                          style={{ color: "#8899bb" }}
+                          style={{ color: "var(--text-secondary)" }}
                         >
                           {b.start}
                         </span>

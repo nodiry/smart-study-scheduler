@@ -6,18 +6,24 @@ import TestPanel from "./panels/TestPanel";
 import SchedulePanel from "./panels/SchedulePanel";
 import ProfilePanel from "./panels/ProfilePanel";
 import type { User, Panel } from "../types";
+import type { Lang } from "../lib/lang";
+import { TopBar } from "./Brand";
 
 interface Props {
+  lang: Lang;
+  setLang: (lang: Lang) => void;
   user: User;
   onUserChange: (user: User | null) => void;
 }
 
-export default function StudyApp({ user, onUserChange }: Props) {
+export default function StudyApp({ lang, setLang, user, onUserChange }: Props) {
   const [activePanel, setActivePanel] = useState<Panel>(null);
   const toggle = (p: Panel) => setActivePanel((prev) => (prev === p ? null : p));
 
   return (
-    <div className="flex h-screen overflow-hidden" style={{ background: "#080b14" }}>
+    <div className="flex h-dvh flex-col overflow-hidden" style={{ background: "var(--bg)" }}>
+      <TopBar lang={lang} setLang={setLang} />
+      <div className="flex min-h-0 flex-1">
       <Sidebar active={activePanel} onSelect={toggle} onLogout={() => onUserChange(null)} />
       <main className="relative flex-1 overflow-hidden">
         <Session user={user} />
@@ -33,6 +39,7 @@ export default function StudyApp({ user, onUserChange }: Props) {
           )}
         </AnimatePresence>
       </main>
+      </div>
     </div>
   );
 }
