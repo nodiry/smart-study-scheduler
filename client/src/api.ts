@@ -1,5 +1,6 @@
 import type { User } from "./types";
 import { getLang } from "./lib/i18n";
+import { pageFor, showStatus } from "./lib/status";
 
 const BASE = import.meta.env.VITE_API_URL ?? "http://localhost:3003";
 
@@ -20,8 +21,14 @@ async function req<T = unknown>(
     headers: { "Content-Type": "application/json" },
     credentials: "include",
     body: body !== undefined ? JSON.stringify(body) : undefined,
-  });
-  const data = await res.json();
+  }).catch(() => null);
+  if (method === "GET") {
+    const code = pageFor(res?.status);
+    const signedOut = path === "/user/me" && (code === 401 || code === 403);
+    if (code && !signedOut) showStatus(code);
+  }
+  if (!res) throw new Error("Can't reach the server");
+  const data = await res.json().catch(() => ({}));
   if (!res.ok) throw new Error(data.message ?? "Request failed");
   return data as T;
 }
