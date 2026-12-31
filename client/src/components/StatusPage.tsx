@@ -1,5 +1,6 @@
-import { Component, type CSSProperties, type ReactNode } from "react";
-import { STATUS_EVENT, type StatusCode } from "../lib/status";
+import { Component, useEffect, type CSSProperties, type ReactNode } from "react";
+import { StatusArt } from "./StatusArt";
+import { STATUS_BACKGROUND, STATUS_EVENT, type StatusCode } from "../lib/status";
 
 type Text = Record<StatusCode, [title: string, text: string]> & { home: string; retry: string };
 
@@ -10,6 +11,8 @@ const TEXT: Record<string, Text> = {
     404: ["Page not found", "The link is wrong, or the page was moved."],
     429: ["Too many requests", "Wait half a minute, then try again."],
     500: ["Something broke", "It's our fault, not yours. Try again in a moment."],
+    503: ["Back soon", "The server is resting or being updated. This page will try again by itself."],
+    offline: ["You're offline", "Check your internet. This page will reload when you're back."],
     home: "Go home",
     retry: "Try again",
   },
@@ -19,6 +22,8 @@ const TEXT: Record<string, Text> = {
     404: ["페이지를 찾을 수 없어요", "링크가 잘못되었거나 페이지가 이동했어요."],
     429: ["요청이 너무 많아요", "30초 정도 기다린 뒤 다시 시도해 주세요."],
     500: ["문제가 생겼어요", "저희 쪽 문제예요. 잠시 후 다시 시도해 주세요."],
+    503: ["곧 돌아올게요", "서버가 잠시 쉬고 있거나 업데이트 중이에요. 자동으로 다시 시도할게요."],
+    offline: ["인터넷이 끊겼어요", "인터넷 연결을 확인해 주세요. 다시 연결되면 자동으로 열려요."],
     home: "홈으로",
     retry: "다시 시도",
   },
@@ -28,6 +33,8 @@ const TEXT: Record<string, Text> = {
     404: ["Страница не найдена", "Ссылка неверна, или страницу перенесли."],
     429: ["Слишком много запросов", "Подождите полминуты и попробуйте снова."],
     500: ["Что-то сломалось", "Это наша ошибка, не ваша. Попробуйте чуть позже."],
+    503: ["Скоро вернёмся", "Сервер отдыхает или обновляется. Страница сама попробует снова."],
+    offline: ["Нет интернета", "Проверьте подключение. Страница откроется, когда связь вернётся."],
     home: "На главную",
     retry: "Попробовать снова",
   },
@@ -37,17 +44,25 @@ const TEXT: Record<string, Text> = {
     404: ["Sahifa topilmadi", "Havola noto'g'ri yoki sahifa ko'chirilgan."],
     429: ["So'rovlar juda ko'p", "Yarim daqiqa kuting va qayta urinib ko'ring."],
     500: ["Nimadir buzildi", "Bu bizning xatomiz. Birozdan keyin qayta urinib ko'ring."],
+    503: ["Tez orada qaytamiz", "Server dam olmoqda yoki yangilanmoqda. Sahifa o'zi qayta urinadi."],
+    offline: ["Internet yo'q", "Internetni tekshiring. Aloqa qaytsa, sahifa o'zi ochiladi."],
     home: "Bosh sahifa",
     retry: "Qayta urinish",
   },
 };
 
 const page: CSSProperties = {
-  minHeight: "100dvh",
+  position: "fixed",
+  inset: 0,
+  zIndex: 100,
+  overflow: "auto",
+  background: STATUS_BACKGROUND,
+  color: "#e6edf3",
+  colorScheme: "dark",
   display: "flex",
   flexDirection: "column",
   alignItems: "center",
-  justifyContent: "center",
+  justifyContent: "safe center",
   gap: 12,
   padding: 24,
   textAlign: "center",
@@ -70,17 +85,34 @@ function getText(): Text {
   return TEXT[lang] ?? TEXT.en!;
 }
 
-/** `art` replaces the big number, for an illustration or animation. */
-export function StatusPage({ code, art }: { code: StatusCode; art?: ReactNode }) {
+const PREVIEW = /^\/(?:status\/)?(401|403|404|429|500|503|offline)$/;
+
+function useReload(code: StatusCode) {
+  useEffect(() => {
+    if (PREVIEW.test(location.pathname)) return;
+    const reload = () => location.reload();
+    if (code === "offline") {
+      window.addEventListener("online", reload);
+      return () => window.removeEventListener("online", reload);
+    }
+    if (code !== 503) return;
+    // Spread out, so everyone doesn't come back in the same second
+    const id = setTimeout(reload, 30_000 + Math.random() * 15_000);
+    return () => clearTimeout(id);
+  }, [code]);
+}
+
+export function StatusPage({ code }: { code: StatusCode }) {
+  useReload(code);
   const text = getText();
   const [title, body] = text[code];
   return (
     <main style={page}>
-      {art ?? <p style={{ margin: 0, fontSize: 96, fontWeight: 800, lineHeight: 1, opacity: 0.25 }}>{code}</p>}
+      <StatusArt code={code} />
       <h1 style={{ margin: 0, fontSize: 24, fontWeight: 700 }}>{title}</h1>
       <p style={{ margin: 0, maxWidth: 360, opacity: 0.7 }}>{body}</p>
       <div style={{ display: "flex", gap: 10, marginTop: 12 }}>
-        {(code === 429 || code === 500) && (
+        {(code === "offline" || code >= 429) && (
           <button type="button" style={button} onClick={() => location.reload()}>
             {text.retry}
           </button>
@@ -94,8 +126,8 @@ export function StatusPage({ code, art }: { code: StatusCode; art?: ReactNode })
 }
 
 function codeFromPath(known?: RegExp): StatusCode | null {
-  const preview = location.pathname.match(/^\/status\/(401|403|404|429|500)$/);
-  if (preview) return Number(preview[1]) as StatusCode;
+  const preview = location.pathname.match(PREVIEW)?.[1];
+  if (preview) return preview === "offline" ? preview : (Number(preview) as StatusCode);
   return known && !known.test(location.pathname) ? 404 : null;
 }
 
@@ -105,12 +137,12 @@ interface Props {
   known?: RegExp;
 }
 
-/** Shows a status page for showStatus(), a crash while rendering, an unknown path, or /status/<code>. */
+/** Shows a status page for showStatus(), a crash while rendering, an unknown path, or /<code>. */
 export class StatusGate extends Component<Props, { code: StatusCode | null }> {
   override state = { code: codeFromPath(this.props.known) };
 
   static getDerivedStateFromError(): { code: StatusCode } {
-    return { code: 500 };
+    return { code: navigator.onLine ? 500 : "offline" };
   }
 
   private onStatus = (e: Event) => this.setState({ code: (e as CustomEvent<StatusCode>).detail });
