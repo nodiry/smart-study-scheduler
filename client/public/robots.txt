@@ -1,5 +1,0 @@
-User-agent: *
-Allow: /
-Allow: /privacy.html
-
-Sitemap: https://study.glasscube.io/sitemap.xml

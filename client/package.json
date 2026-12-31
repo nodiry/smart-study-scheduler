@@ -4,6 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "check:brand": "sh scripts/check-brand.sh",
     "dev": "vite",
     "build": "tsc -b && vite build",
     "preview": "vite preview"

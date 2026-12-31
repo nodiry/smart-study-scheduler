@@ -172,6 +172,27 @@ Create an account from the landing page. No email verification required.
 
 ---
 
+## Make it yours
+
+1. Clone it and copy `client/.env.example` to `client/.env`. On Vercel, add the same names in the project settings.
+2. Fill in the values. They are read at build time, so rebuild after a change:
+
+| Variable | What it changes |
+|---|---|
+| `VITE_API_URL` | Address of your API |
+| `VITE_APP_NAME` | Product name, in the header and the page title |
+| `VITE_COMPANY_NAME` | Name before the product name and in the footer. Empty hides the footer |
+| `VITE_COMPANY_URL` | Link to your main site. Empty hides it |
+| `VITE_REPO_URL` | GitHub link in the header. Empty hides it |
+| `VITE_LOGO_URL` | Logo and tab icon. Empty uses `client/public/logo.svg` |
+| `VITE_SITE_URL` | Public address of the UI, for search engines and link previews |
+| `VITE_ANALYTICS_URL` | Address of an analytics script. Empty loads nothing |
+| `VITE_CONTACT_EMAIL`, `VITE_CONTACT_ADDRESS` | Contact details on `/privacy.html` |
+
+Read `client/privacy.html` before you go live, the policy text is written for the original app.
+
+`cd client && bun run check:brand` builds the app as "Acme" and fails if the original brand is still in it.
+
 ## How the Focus Score Works
 
 Every second during a session, `useFaceTracking` runs three checks on the live camera frame:
@@ -221,3 +242,7 @@ All components use inline styles and Tailwind arbitrary values. No shadcn, no co
 This project exists because conventional advice — study more, study harder — doesn't account for the individual. SmartScheduler is built on the opposite premise: learn when your brain peaks, study in the style that matches your personality, and let the data tell you when you're actually focused vs. when you're just sitting at a desk.
 
 The platform watches. It learns. It adapts.
+
+## License
+
+MIT

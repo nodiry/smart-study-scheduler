@@ -13,11 +13,11 @@ export const DICT: Record<string, Entry> = {
   },
   "Study Smart.": { ko: "똑똑하게 공부하고,", ru: "Учитесь с умом,", uz: "Aqlli o'qing," },
   "Not Hard.": { ko: "무리하지 마세요.", ru: "а не через силу.", uz: "zo'riqmasdan." },
-  "Your brain has a rhythm. glasscube Study learns it by tracking your focus, running personality tests, and building a study plan that actually fits you.":
+  "Your brain has a rhythm. {app} learns it by tracking your focus, running personality tests, and building a study plan that actually fits you.":
     {
-      ko: "뇌에는 리듬이 있습니다. glasscube Study는 집중도를 추적하고 성격 테스트를 진행해 이 리듬을 배우고, 나에게 꼭 맞는 학습 계획을 만들어 줍니다.",
-      ru: "У мозга есть свой ритм. glasscube Study изучает его: отслеживает концентрацию, проводит тесты личности и строит учебный план, который подходит именно вам.",
-      uz: "Miyaning o'z ritmi bor. glasscube Study uni o'rganadi: diqqatingizni kuzatadi, shaxsiyat testlarini o'tkazadi va aynan sizga mos o'quv rejasini tuzadi.",
+      ko: "뇌에는 리듬이 있습니다. {app}에서는 집중도를 추적하고 성격 테스트를 진행해 이 리듬을 배우고, 나에게 꼭 맞는 학습 계획을 만들어 줍니다.",
+      ru: "У мозга есть свой ритм. {app} изучает его: отслеживает концентрацию, проводит тесты личности и строит учебный план, который подходит именно вам.",
+      uz: "Miyaning o'z ritmi bor. {app} uni o'rganadi: diqqatingizni kuzatadi, shaxsiyat testlarini o'tkazadi va aynan sizga mos o'quv rejasini tuzadi.",
     },
   "Start Learning": { ko: "학습 시작", ru: "Начать учиться", uz: "O'qishni boshlash" },
   "How It Works →": { ko: "작동 방식 →", ru: "Как это работает →", uz: "Qanday ishlaydi →" },

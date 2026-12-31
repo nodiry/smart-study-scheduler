@@ -109,7 +109,7 @@ export default function Landing({ onLogin, lang, setLang }: Props) {
           className="mx-auto mb-12 max-w-xl text-lg leading-relaxed"
           style={{ color: "var(--text-secondary)" }}
         >
-          {t("Your brain has a rhythm. glasscube Study learns it by tracking your focus, running personality tests, and building a study plan that actually fits you.")}
+          {t("Your brain has a rhythm. {app} learns it by tracking your focus, running personality tests, and building a study plan that actually fits you.").replace("{app}", import.meta.env.VITE_TITLE)}
         </p>
 
         <div className="flex flex-wrap items-center justify-center gap-4">
